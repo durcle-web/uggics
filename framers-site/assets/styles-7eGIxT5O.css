@@ -5,3 +5,4 @@
 .vt-card{flex:0 0 68%;max-width:260px;scroll-snap-align:center;margin:0}
 .vt-video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:1rem;border:1px solid rgba(0,0,0,.12);background:#000}
 @media(min-width:1024px){.vt-row{justify-content:center;overflow:visible}.vt-card{flex:1 1 0}}
+.theme-wise h2.vt-bonus{font-size:clamp(1.25rem,5vw,1.9rem);line-height:1.3}
