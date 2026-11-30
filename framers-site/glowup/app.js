@@ -11,7 +11,7 @@
   var PIXELS = ["2102244953731891", "1817580416258631", "1525335515584061"];
 
   // API de Conversões (servidor). Vazio = desligada. Depois de publicar a função
-  // `api/capi.js` e preencher as variáveis (veja CAPI.md), troque por "/api/capi".
+  // `netlify/functions/capi.mjs` e preencher as variáveis (veja CAPI.md), troque por "/api/capi".
   var CAPI_ENDPOINT = "";
   var CHECKOUT = "https://pay.hotmart.com/X105105907P?checkoutMode=2&off=lkpibdcw";
   var CONTENT = {

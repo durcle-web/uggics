@@ -1,6 +1,10 @@
 [build]
   publish = "."
 
+# API de Conversões da Meta (funções no servidor). Veja CAPI.md.
+[functions]
+  directory = "netlify/functions"
+
 # Pretty URLs do Netlify já servem /es a partir de /es/index.html.
 # A barra no final não é obrigatória; o site no ar hoje redireciona /es/ para /es.
 

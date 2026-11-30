@@ -1,49 +1,54 @@
-// POST /api/hotmart-webhook — a Hotmart avisa aqui quando uma compra é aprovada,
+// POST /api/hotmart-webhook (encaminhado pelo _redirects) — a Hotmart avisa aqui quando uma compra é aprovada,
 // e este endpoint envia o evento "Purchase" à API de Conversões da Meta.
 //
 // É o jeito mais confiável de contar vendas: vem direto da Hotmart (servidor para
 // servidor), não depende do navegador do cliente.
 //
-// Para ligar: preencha HOTMART_HOTTOK e as variáveis da Meta (.env.example) e
-// cadastre a URL deste endpoint na Hotmart (veja CAPI.md).
+// Para ligar: preencha HOTMART_HOTTOK e as variáveis da Meta na Netlify
+// (.env.example) e cadastre a URL deste endpoint na Hotmart (veja CAPI.md).
 
-const { isConfigured, sha256, hashPhone, safeEqual, compact, sendToMeta } = require("./_meta");
-
-const HOTTOK = process.env.HOTMART_HOTTOK; // token secreto que a Hotmart envia em cada aviso
+import { isConfigured, sha256, hashPhone, safeEqual, compact, sendToMeta, json } from "../lib/meta.mjs";
 
 // === PREENCHA/CONFIRA ======================================================
-// Página que será registrada como origem da venda.
+// Página registrada como origem da venda.
 const SITE_URL = process.env.SITE_URL || "https://durcle.com/";
 // Eventos da Hotmart que contam como compra.
 const PURCHASE_EVENTS = new Set(["PURCHASE_APPROVED"]);
-// Os nomes dos campos abaixo seguem o formato do webhook da Hotmart. CONFIRE no
+// Os nomes dos campos abaixo seguem o formato do webhook da Hotmart. CONFIRA no
 // painel da Hotmart (Ferramentas > Webhook > ver exemplo de payload) e ajuste se
 // a sua versão tiver nomes diferentes.
 // ===========================================================================
 
-function pick(obj, path) {
-  return path.split(".").reduce((o, k) => (o && typeof o === "object" ? o[k] : undefined), obj);
-}
+const pick = (obj, path) => path.split(".").reduce((o, k) => (o && typeof o === "object" ? o[k] : undefined), obj);
 
-module.exports = async function handler(req, res) {
-  if (req.method !== "POST") return res.status(405).json({ error: "method_not_allowed" });
-  if (!HOTTOK || !isConfigured()) return res.status(503).json({ error: "not_configured" });
+export default async (req) => {
+  const HOTTOK = process.env.HOTMART_HOTTOK; // token secreto que a Hotmart envia em cada aviso
+
+  if (req.method !== "POST") return json(405, { error: "method_not_allowed" });
+  if (!HOTTOK || !isConfigured()) return json(503, { error: "not_configured" });
+
+  let body;
+  try {
+    const text = await req.text();
+    if (text.length > 100000) return json(400, { error: "bad_body" });
+    body = JSON.parse(text);
+  } catch (e) {
+    return json(400, { error: "bad_body" });
+  }
+  if (!body || typeof body !== "object") return json(400, { error: "bad_body" });
 
   // 1) Autenticação: só aceita avisos com o token certo.
-  const header = req.headers["x-hotmart-hottok"];
-  const sent = (Array.isArray(header) ? header[0] : header) || (req.body && req.body.hottok);
-  if (!safeEqual(String(sent || ""), HOTTOK)) return res.status(401).json({ error: "unauthorized" });
+  const sent = req.headers.get("x-hotmart-hottok") || body.hottok;
+  if (!safeEqual(String(sent || ""), HOTTOK)) return json(401, { error: "unauthorized" });
 
-  const body = req.body && typeof req.body === "object" ? req.body : {};
-
-  // 2) Só compra aprovada vira "Purchase". O resto é ignorado (responde 200 para a Hotmart não reenviar).
-  if (!PURCHASE_EVENTS.has(String(body.event || ""))) return res.status(200).json({ ignored: true });
+  // 2) Só compra aprovada vira "Purchase". O resto é ignorado (200 para a Hotmart não reenviar).
+  if (!PURCHASE_EVENTS.has(String(body.event || ""))) return json(200, { ignored: true });
 
   const buyer = pick(body, "data.buyer") || {};
   const transaction = pick(body, "data.purchase.transaction");
   const value = Number(pick(body, "data.purchase.price.value"));
   const currency = pick(body, "data.purchase.price.currency_value") || pick(body, "data.purchase.price.currency_code");
-  if (!transaction) return res.status(400).json({ error: "no_transaction" });
+  if (!transaction) return json(400, { error: "no_transaction" });
 
   const [firstName, ...rest] = String(buyer.name || "").trim().split(/\s+/);
 
@@ -75,10 +80,10 @@ module.exports = async function handler(req, res) {
 
   try {
     await sendToMeta([event]);
-    return res.status(200).json({ ok: true });
+    return json(200, { ok: true });
   } catch (err) {
     console.error("hotmart_webhook_error", err && err.status ? err.status : "network");
     // 5xx faz a Hotmart tentar de novo mais tarde.
-    return res.status(502).json({ error: "upstream_error" });
+    return json(502, { error: "upstream_error" });
   }
 };

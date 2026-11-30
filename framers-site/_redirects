@@ -1,3 +1,12 @@
+# API de Conversões (funções da Netlify). Estas regras vêm ANTES da regra de 404 abaixo.
+/api/capi              /.netlify/functions/capi              200
+/api/hotmart-webhook   /.netlify/functions/hotmart-webhook   200
+
+# Arquivos internos que não devem ficar públicos (código das funções e guia).
+/netlify/*             /404.html   404!
+/CAPI.md               /404.html   404!
+/.env.example          /404.html   404!
+
 # Cloudflare Pages e Netlify: as pastas /es, /en, /uk, /it, /in, /clips, /es2 e /store
 # já abrem via index.html. Nao precisa de rewrite de SPA.
 # Rotas desconhecidas caem no 404.html (configurado abaixo só no Netlify/CF):
