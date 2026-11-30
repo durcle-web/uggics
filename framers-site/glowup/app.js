@@ -10,9 +10,9 @@
   // Para enviar o Glow Up só ao pixel novo, deixe apenas o primeiro na lista.
   var PIXELS = ["2102244953731891", "1817580416258631", "1525335515584061"];
 
-  // API de Conversões (servidor). Vazio = desligada. Depois de publicar a função
-  // `netlify/functions/capi.mjs` e preencher as variáveis (veja CAPI.md), troque por "/api/capi".
-  var CAPI_ENDPOINT = "";
+  // API de Conversões (servidor). Vazio = desligada. Ligada: enquanto as variáveis não
+  // estiverem na Netlify (veja CAPI.md), o servidor responde 503 e o site segue normal.
+  var CAPI_ENDPOINT = "/api/capi";
   var CHECKOUT = "https://pay.hotmart.com/X105105907P?checkoutMode=2&off=lkpibdcw";
   var CONTENT = {
     content_name: "Glow Up Challenge",
