@@ -1,0 +1,15 @@
+[build]
+  publish = "."
+
+# Pretty URLs do Netlify já servem /es a partir de /es/index.html.
+# A barra no final não é obrigatória; o site no ar hoje redireciona /es/ para /es.
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/__l5e/assets-v1/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

@@ -1,0 +1,4 @@
+# Cloudflare Pages e Netlify: as pastas /es, /en, /uk, /it, /in, /clips, /es2 e /store
+# já abrem via index.html. Nao precisa de rewrite de SPA.
+# Rotas desconhecidas caem no 404.html (configurado abaixo só no Netlify/CF):
+/*    /404.html   404
