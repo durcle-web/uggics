@@ -6,7 +6,13 @@
 (function () {
   "use strict";
 
-  var PIXELS = ["1817580416258631", "1525335515584061"];
+  // Pixels do navegador. O primeiro é o novo (2102244953731891); os outros dois são os de antes.
+  // Para enviar o Glow Up só ao pixel novo, deixe apenas o primeiro na lista.
+  var PIXELS = ["2102244953731891", "1817580416258631", "1525335515584061"];
+
+  // API de Conversões (servidor). Vazio = desligada. Depois de publicar a função
+  // `api/capi.js` e preencher as variáveis (veja CAPI.md), troque por "/api/capi".
+  var CAPI_ENDPOINT = "";
   var CHECKOUT = "https://pay.hotmart.com/X105105907P?checkoutMode=2&off=lkpibdcw";
   var CONTENT = {
     content_name: "Glow Up Challenge",
@@ -35,8 +41,54 @@
   PIXELS.forEach(function (id) {
     window.fbq("init", id);
   });
-  window.fbq("track", "PageView");
-  window.fbq("track", "ViewContent", CONTENT);
+
+  /* event_id único por evento: o mesmo id vai ao navegador e ao servidor,
+     e a Meta deduplica (conta uma vez só). */
+  function newEventId() {
+    try {
+      return crypto.randomUUID();
+    } catch (e) {
+      return Date.now() + "-" + Math.random().toString(36).slice(2);
+    }
+  }
+  function readCookie(name) {
+    var m = document.cookie.match(new RegExp("(?:^|; )" + name + "=([^;]*)"));
+    return m ? decodeURIComponent(m[1]) : "";
+  }
+  function fbcFromUrl() {
+    var id = new URLSearchParams(location.search).get("fbclid");
+    return id ? "fb.1." + Date.now() + "." + id : "";
+  }
+  function sendCapi(name, eventId, params) {
+    if (!CAPI_ENDPOINT) return;
+    try {
+      fetch(CAPI_ENDPOINT, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        credentials: "omit",
+        keepalive: true,
+        body: JSON.stringify({
+          event_name: name,
+          event_id: eventId,
+          event_time: Math.floor(Date.now() / 1000),
+          event_source_url: location.href,
+          fbp: readCookie("_fbp"),
+          fbc: readCookie("_fbc") || fbcFromUrl(),
+          custom_data: params || {},
+        }),
+      }).catch(function () {});
+    } catch (e) {}
+  }
+  /* Evento padrão (track) ou personalizado (trackCustom), com event_id e envio ao servidor. */
+  function send(name, params, custom) {
+    var id = newEventId();
+    window.fbq(custom ? "trackCustom" : "track", name, params || {}, { eventID: id });
+    sendCapi(name, id, params);
+    return id;
+  }
+
+  send("PageView");
+  send("ViewContent", CONTENT);
 
   var fired = {};
   function once(key, name) {
@@ -166,7 +218,7 @@
           afterLoad: function () {
             if (counted) return;
             counted = true;
-            window.fbq("track", "InitiateCheckout", Object.assign({ cta_location: loc }, CONTENT));
+            send("InitiateCheckout", Object.assign({ cta_location: loc }, CONTENT));
           },
           toolbar: false,
           smallBtn: true,
@@ -186,7 +238,7 @@
     if (!a) return;
     ev.preventDefault();
     var loc = (document.documentElement.lang || "") + ":cta";
-    window.fbq("trackCustom", "ClickCTA", Object.assign({ cta_location: loc }, CONTENT));
+    send("ClickCTA", Object.assign({ cta_location: loc }, CONTENT), true);
     openCheckout(loc);
   });
 })();

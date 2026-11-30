@@ -4,3 +4,8 @@ Thumbs.db
 .vercel
 .netlify
 .node-version
+
+# Segredos: nunca no Git
+.env
+.env.*
+!.env.example
