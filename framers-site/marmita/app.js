@@ -15,9 +15,7 @@
     // Enquanto for "[PIXEL_ID]", nenhum script da Meta é carregado.
     PIXEL_ID: "[PIXEL_ID]",
 
-    // Opcionais. Enquanto forem placeholder (começam com "["), o item fica escondido na página.
-    SUPPORT_EMAIL: "[EMAIL DE SUPORTE A DEFINIR]",
-    COMPANY: "[NOME DA EMPRESA OU CNPJ A DEFINIR]",
+    // Opcional. Enquanto for placeholder (começa com "["), o item fica escondido na página.
     PRICE_END_DATE: "[DATA REAL A DEFINIR]", // ex.: "15/12/2026". Só preencha se o fim do preço for real.
 
     // Links do rodapé. "#" até as páginas existirem.
@@ -42,19 +40,6 @@
   }
 
   /* ---------- Campos opcionais ---------- */
-  if (isSet(CONFIG.COMPANY)) {
-    var c = $("#company");
-    if (c) c.textContent = CONFIG.COMPANY;
-  }
-  if (isSet(CONFIG.SUPPORT_EMAIL)) {
-    var line = $("#support-line"),
-      mail = $("#support-mail");
-    if (line && mail) {
-      mail.textContent = CONFIG.SUPPORT_EMAIL;
-      mail.href = "mailto:" + CONFIG.SUPPORT_EMAIL;
-      line.hidden = false;
-    }
-  }
   if (isSet(CONFIG.PRICE_END_DATE)) {
     var until = $("#price-until");
     if (until) {

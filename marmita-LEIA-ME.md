@@ -47,8 +47,6 @@ Os campos opcionais ficam **escondidos** na página enquanto forem placeholder (
 | Campo | Onde aparece | Hoje |
 |---|---|---|
 | `PIXEL_ID` | Pixel da Meta | `[PIXEL_ID]` (pixel desligado) |
-| `SUPPORT_EMAIL` | Linha de contato no bloco de garantia | `[EMAIL DE SUPORTE A DEFINIR]` (linha escondida) |
-| `COMPANY` | Rodapé: © 2026 ... | `[NOME DA EMPRESA OU CNPJ A DEFINIR]` (mostra "Marmita na Cesta") |
 | `PRICE_END_DATE` | Linha "Preço de lançamento até ..." na oferta | `[DATA REAL A DEFINIR]` (linha escondida). Só preencha se o fim do preço for real. |
 | `TERMS_URL`, `PRIVACY_URL` | Links do rodapé | `#` (**não abrem nada ainda**) |
 
@@ -105,7 +103,7 @@ Sempre confira: nenhuma letra na imagem, comida com aspecto real, nenhuma pessoa
 5. **Tabela comparativa**: colunas "Marmita na Cesta | Delivery todo dia | Cozinhar do zero todo dia", com cinco linhas que são fatos por definição (cardápio pronto, lista pronta, preparo em um dia, comida feita em casa, não exige cozinhar todo dia). Não cita marcas nem números.
 6. **Ilustração do hero**: no lugar do "Dia 1 / Dia 30", um bloco em HTML com "Domingo, 1 tarde de preparo" e "Seg a sex, 5 almoços prontos", com legenda dizendo que é uma ilustração.
 7. **Os botões recebem o link por JavaScript.** O `href` no HTML é `#offer`, e o `app.js` troca pelo checkout. Assim o link existe em um só lugar.
-8. **Garantia**: bloco próprio antes da tabela comparativa, com o texto base do briefing. O contato só aparece quando `SUPPORT_EMAIL` for preenchido.
+8. **Garantia**: bloco próprio antes da tabela comparativa, com o texto base do briefing. Sem e-mail de suporte nem CNPJ: a página não tem nenhum campo para isso. O texto não diz por onde pedir o reembolso.
 
 ## Regras do briefing, conferidas
 
@@ -117,7 +115,6 @@ Conferi por script no texto visível e nos arquivos: nenhum travessão (nem curt
 - [ ] A oferta `gurj44tu` na Hotmart entrega esse produto e cobra R$27,90
 - [ ] Criar o pixel e colocar o ID em `CONFIG.PIXEL_ID`
 - [ ] Criar as páginas de termos e de privacidade e preencher `TERMS_URL` e `PRIVACY_URL`
-- [ ] Definir e-mail de suporte e empresa ou CNPJ
 - [ ] Definir o domínio, e então canonical, `og:url` e `og:image`
 - [ ] Remover o `noindex` se quiser a página nos buscadores
 - [ ] Trocar as imagens por fotos reais, se possível
