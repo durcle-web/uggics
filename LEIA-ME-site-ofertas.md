@@ -1,6 +1,6 @@
 # Site do grupo de ofertas
 
-Página de **uma tela só** (cabeçalho e hero, sem seções abaixo), estática, no visual do context.dev (fundo branco, azul #2563eb, matriz de pontos), com o GIF da forja como fundo do hero e as bordas em gradiente até o branco.
+Página de **uma tela só**, estática, com a estética idêntica ao hero do context.dev: barra de anúncio cinza, cabeçalho com duas pílulas, título preto em peso normal, faixas de pontos azuis nas laterais (geradas pelo `app.js`) e o painel azul com cartão branco. O GIF da forja fica dentro do painel azul, no lugar da água animada do original, com as bordas esfumadas no azul. O campo do cartão virou o botão "Entrar no WhatsApp - Grátis".
 
 Para ver: dê dois cliques em `index.html` (ou rode `python3 -m http.server` nesta pasta).
 
@@ -17,7 +17,7 @@ Para ver: dê dois cliques em `index.html` (ou rode `python3 -m http.server` nes
 |---|---|
 | `WHATSAPP_URL` | Link de convite do grupo. Hoje é `https://chat.whatsapp.com/SEU_CODIGO_AQUI`, que não funciona. Vale para todos os botões "Entrar" |
 | `PALAVRAS` | Palavras que giram no título "As melhores promoções de ..." |
-| `ONLINE` | O "47 pessoas online agora". É um número fixo, sem variação automática. Use um número real ou `null` para esconder |
+| `TEXTO_ABAS` | Texto do campo do painel para cada aba (Games, Eletrônicos, Smartphones, Cupons). Hoje todas dizem "Entrar no WhatsApp - Grátis" |
 
 No HTML, troque "Grupo de Ofertas" pelo nome do grupo (title e cabeçalho).
 
@@ -30,9 +30,8 @@ Onde a marca aparece (troque tudo junto se o nome mudar):
 
 ## Pontos de atenção
 
-- **"Online agora".** Se o número não for real, coloque `ONLINE: null`. Número inventado em página de venda engana o visitante.
 - **Fontes.** Rethink Sans e Doto vêm do Google Fonts. Sem internet, aparece uma fonte substituta.
 
 ## Tela única
 
-A página tem só o cabeçalho e o hero. Os três botões ("Entrar grátis", "Entrar no WhatsApp - Grátis" e "Ver últimas ofertas") abrem o grupo. Não há menu, rodapé nem botão fixo. O hero ocupa a altura da tela; só em celulares bem pequenos (375x667) sobra uma rolagem curta.
+A página tem a barra de anúncio, o cabeçalho e o hero. Todos os botões ("Ver ofertas", "Entrar grátis", "Entrar no WhatsApp - Grátis", "Ver últimas ofertas" e o campo do painel) abrem o grupo. O menu do topo (Games, Eletrônicos, Smartphones, Cupons) só troca a aba ativa do painel, porque não há seções abaixo. Não há rodapé. A tela cabe sem rolagem em 1440x900, 1366x700, 390x844 e 375x667.

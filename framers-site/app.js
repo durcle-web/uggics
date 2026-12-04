@@ -11,33 +11,47 @@
     // Palavras que giram no título "As melhores promoções de ..."
     PALAVRAS: ["games", "eletrônicos", "smartphones", "notebooks", "casa"],
 
-    // "47 pessoas online agora". Use um número real. Coloque null para esconder.
-    ONLINE: 47,
+    // Texto do campo do painel para cada aba (Games, Eletrônicos, Smartphones, Cupons)
+    TEXTO_ABAS: [
+      "Entrar no WhatsApp - Grátis",
+      "Entrar no WhatsApp - Grátis",
+      "Entrar no WhatsApp - Grátis",
+      "Entrar no WhatsApp - Grátis",
+    ],
   };
 
   function $(s) { return document.querySelector(s); }
-  function el(tag, cls, txt) {
-    var e = document.createElement(tag);
-    if (cls) e.className = cls;
-    if (txt != null) e.textContent = txt;
-    return e;
-  }
-  var linkGrupo = CONFIG.WHATSAPP_URL;
+  function $$(s) { return Array.prototype.slice.call(document.querySelectorAll(s)); }
+  var reduz = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   /* Botões do WhatsApp */
-  document.querySelectorAll("[data-wpp]").forEach(function (a) {
-    a.href = linkGrupo;
+  $$("[data-wpp]").forEach(function (a) {
+    a.href = CONFIG.WHATSAPP_URL;
     a.target = "_blank";
     a.rel = "noopener";
   });
 
+  /* Abas do painel (o menu do topo também seleciona a aba) */
+  var abas = $$(".abas [data-aba]");
+  var texto = $(".entrada-texto");
+  function escolhe(n) {
+    abas.forEach(function (b, i) {
+      var on = i === n;
+      b.classList.toggle("ativa", on);
+      b.setAttribute("aria-selected", on ? "true" : "false");
+    });
+    if (texto && CONFIG.TEXTO_ABAS[n]) texto.textContent = CONFIG.TEXTO_ABAS[n];
+  }
+  $$("[data-aba]").forEach(function (b) {
+    b.addEventListener("click", function () { escolhe(+b.getAttribute("data-aba")); });
+  });
+  escolhe(0);
+
   /* Palavra que gira no título (digitando e apagando) */
   var giro = $("#giro");
-  var reduz = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (giro && CONFIG.PALAVRAS.length > 1 && !reduz) {
     var i = 0, j = CONFIG.PALAVRAS[0].length, apagando = true;
     var passo = function () {
-      var w = CONFIG.PALAVRAS[i];
       if (apagando) {
         j--;
         if (j <= 0) { apagando = false; i = (i + 1) % CONFIG.PALAVRAS.length; j = 0; }
@@ -51,11 +65,58 @@
     setTimeout(passo, 1800);
   }
 
-  /* Pessoas online (número fixo vindo do CONFIG; sem variação inventada) */
-  var on = $("#online");
-  if (on) {
-    if (CONFIG.ONLINE == null) on.hidden = true;
-    else $("#online-n").textContent = CONFIG.ONLINE;
+  /* Faixas de pontos nas laterais (geradas aqui, sem imagem) */
+  var svg = $("#pontos");
+  if (svg) {
+    var NS = "http://www.w3.org/2000/svg";
+    var semente = 7;
+    var rnd = function () { semente = (semente * 16807) % 2147483647; return (semente - 1) / 2147483646; };
+    // Faixas diagonais em frações da área (x1,y1 -> x2,y2, largura em px)
+    var FAIXAS = [
+      [0.05, 0.02, 0.21, 0.30, 40],
+      [0.00, 0.40, 0.19, 0.68, 48],
+      [0.21, 0.78, 0.00, 1.02, 56],
+      [0.89, 0.02, 0.80, 0.18, 34],
+      [1.00, 0.18, 0.80, 0.42, 52],
+      [1.00, 0.55, 0.80, 0.82, 48],
+      [0.80, 0.86, 0.97, 1.02, 50],
+    ];
+    var desenha = function () {
+      var w = svg.clientWidth, h = svg.clientHeight;
+      while (svg.firstChild) svg.removeChild(svg.firstChild);
+      semente = 7;
+      var celula = 12, frag = document.createDocumentFragment();
+      var celulaMob = w < 640;
+      for (var y = 6; y < h; y += celula) {
+        for (var x = 6; x < w; x += celula) {
+          // fora das laterais não desenha (o centro fica limpo)
+          if (!celulaMob && x > w * 0.24 && x < w * 0.76) { continue; }
+          var melhor = 1e9, larg = 40;
+          for (var k = 0; k < FAIXAS.length; k++) {
+            var f = FAIXAS[k];
+            var ax = f[0] * w, ay = f[1] * h, bx = f[2] * w, by = f[3] * h;
+            var dx = bx - ax, dy = by - ay;
+            var t = Math.max(0, Math.min(1, ((x - ax) * dx + (y - ay) * dy) / (dx * dx + dy * dy)));
+            var d = Math.hypot(x - ax - t * dx, y - ay - t * dy) / f[4];
+            if (d < melhor) { melhor = d; }
+          }
+          var r = rnd();
+          if (melhor > 1 || r > (1 - melhor) * 0.85) continue;
+          var tipo = rnd();
+          var c = document.createElementNS(NS, "circle");
+          c.setAttribute("cx", x); c.setAttribute("cy", y); c.setAttribute("r", 3.34);
+          c.setAttribute("fill", "currentColor"); c.setAttribute("stroke", "currentColor"); c.setAttribute("stroke-width", 1);
+          if (tipo < 0.45) { c.setAttribute("fill-opacity", 0); c.setAttribute("stroke-opacity", 0.55); }
+          else if (tipo < 0.85) { c.setAttribute("fill-opacity", 0.14); c.setAttribute("stroke-opacity", 0); }
+          else { c.setAttribute("fill-opacity", 0.9); c.setAttribute("stroke-opacity", 0); }
+          c.setAttribute("opacity", (0.7 + rnd() * 0.12).toFixed(2));
+          frag.appendChild(c);
+        }
+      }
+      svg.appendChild(frag);
+    };
+    desenha();
+    var espera;
+    window.addEventListener("resize", function () { clearTimeout(espera); espera = setTimeout(desenha, 150); });
   }
-
 })();
