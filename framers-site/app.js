@@ -8,6 +8,9 @@
     // Link de convite do grupo no WhatsApp. Usado em TODOS os botões "Entrar".
     WHATSAPP_URL: "https://chat.whatsapp.com/HeQzS5ygR9GFyJ5KQo7a5X?mode=gi_t",
 
+    // ID do pixel da Meta. Dispara PageView ao abrir e Lead ao clicar em qualquer botão do WhatsApp.
+    PIXEL_ID: "1931454464880959",
+
     // Palavras que giram no título "As melhores promoções de ..."
     PALAVRAS: ["games", "eletrônicos", "smartphones", "notebooks", "casa"],
 
@@ -24,11 +27,25 @@
   function $$(s) { return Array.prototype.slice.call(document.querySelectorAll(s)); }
   var reduz = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  /* Botões do WhatsApp */
+  /* Pixel da Meta */
+  if (CONFIG.PIXEL_ID) {
+    !function (f, b, e, v, n, t, s) {
+      if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
+      if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = "2.0"; n.queue = [];
+      t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s);
+    }(window, document, "script", "https://connect.facebook.net/en_US/fbevents.js");
+    window.fbq("init", CONFIG.PIXEL_ID);
+    window.fbq("track", "PageView");
+  }
+
+  /* Botões do WhatsApp (cada clique conta como Lead no pixel) */
   $$("[data-wpp]").forEach(function (a) {
     a.href = CONFIG.WHATSAPP_URL;
     a.target = "_blank";
     a.rel = "noopener";
+    a.addEventListener("click", function () {
+      if (window.fbq) window.fbq("track", "Lead", { content_name: "Grupo WhatsApp" });
+    });
   });
 
   /* Abas do painel (o menu do topo também seleciona a aba) */
