@@ -27,16 +27,11 @@
       <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#2563eb"/><g fill="#fff"><circle cx="10" cy="10" r="2.6"/><circle cx="16" cy="10" r="2.6"/><circle cx="22" cy="10" r="2.6"/><circle cx="10" cy="16" r="2.6"/><circle cx="22" cy="16" r="2.6"/><circle cx="10" cy="22" r="2.6"/><circle cx="16" cy="22" r="2.6"/><circle cx="22" cy="22" r="2.6"/></g></svg>
       Grupo de Ofertas
     </a>
-    <nav class="nav">
-      <a href="#como-funciona">Como funciona</a>
-      <a href="#vantagens">Por que nós</a>
-      <a href="#ofertas">Ofertas</a>
-    </nav>
     <a class="btn btn-preto" href="#" data-wpp>Entrar grátis</a>
   </div>
 </header>
 
-<!-- 1 a 5. Hero com o GIF de fundo -->
+<!-- Tela única: hero com o GIF de fundo -->
 <section class="hero">
   <div class="hero-fundo" aria-hidden="true">
     <div class="quadro"><img src="img/hero.gif" width="640" height="480" alt=""/></div>
@@ -54,7 +49,7 @@
         </div>
         <div class="acoes">
           <a class="btn btn-azul btn-grande" href="#" data-wpp><svg width="22" height="22"><use href="#wpp"/></svg>Entrar no WhatsApp - Grátis</a>
-          <a class="btn btn-claro btn-grande" href="#ofertas">Ver últimas ofertas</a>
+          <a class="btn btn-claro btn-grande" href="#" data-wpp>Ver últimas ofertas</a>
         </div>
       </div>
     </div>
@@ -67,89 +62,6 @@
     <div class="online" id="online"><span class="ponto" aria-hidden="true"></span><span><b id="online-n">47</b> pessoas online agora</span></div>
   </div>
 </section>
-
-<!-- 6. Veja como funciona -->
-<section class="secao" id="como-funciona">
-  <div class="wrap">
-    <span class="rotulo pontos">● COMO FUNCIONA</span>
-    <h2 class="titulo">Veja como funciona</h2>
-    <p class="intro">Três passos, e as ofertas começam a chegar no seu celular.</p>
-    <div class="passos">
-      <div class="passo"><svg class="ico-pontos" data-ico="porta"></svg><span class="n pontos">01</span><h3>Entre no grupo</h3><p>Toque em "Entrar no WhatsApp" e participe pelo link. Não custa nada.</p></div>
-      <div class="passo"><svg class="ico-pontos" data-ico="sino"></svg><span class="n pontos">02</span><h3>Receba as ofertas</h3><p>As promoções chegam no grupo, com o preço e o link da loja.</p></div>
-      <div class="passo"><svg class="ico-pontos" data-ico="sacola"></svg><span class="n pontos">03</span><h3>Compre na loja</h3><p>Você compra direto no site da loja. Se cansar, sai do grupo quando quiser.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- 7. Por que nos escolher -->
-<section class="secao cinza" id="vantagens">
-  <div class="wrap">
-    <span class="rotulo pontos">● VANTAGENS</span>
-    <h2 class="titulo">Por que nos escolher?</h2>
-    <div class="vantagens">
-      <div class="vantagem"><svg class="ico-pontos" data-ico="check"></svg><h3>Ofertas Verificadas</h3><p>Cada oferta é conferida antes de ir para o grupo.</p></div>
-      <div class="vantagem"><svg class="ico-pontos" data-ico="telas"></svg><h3>Multiplataforma</h3><p>Ofertas de várias lojas e plataformas, reunidas em um só lugar.</p></div>
-      <div class="vantagem"><svg class="ico-pontos" data-ico="pessoa"></svg><h3>Moderadores Dedicados</h3><p>Uma equipe acompanha o grupo e mantém o foco nas ofertas.</p></div>
-      <div class="vantagem"><svg class="ico-pontos" data-ico="cupom"></svg><h3>Cupons Exclusivos</h3><p>Cupons de desconto compartilhados no grupo quando as lojas liberam.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- 8. Estatísticas (valores no CONFIG do app.js) -->
-<section class="secao">
-  <div class="wrap centro">
-    <span class="rotulo pontos">● EM NÚMEROS</span>
-    <h2 class="titulo">Ofertas para todo mundo</h2>
-    <div class="numeros" id="numeros"></div>
-  </div>
-</section>
-
-<!-- 9. Lojas parceiras -->
-<section class="secao cinza">
-  <div class="wrap centro">
-    <span class="rotulo pontos">● LOJAS</span>
-    <h2 class="titulo">Lojas parceiras</h2>
-    <p class="intro">Ofertas das lojas que você já conhece.</p>
-    <div class="lojas" id="lojas"></div>
-  </div>
-</section>
-
-<!-- 10. Últimas ofertas publicadas (lista no app.js) -->
-<section class="secao" id="ofertas">
-  <div class="wrap">
-    <span class="rotulo pontos">● NO GRUPO</span>
-    <h2 class="titulo">Últimas ofertas publicadas</h2>
-    <p class="intro">Algumas das ofertas que passaram pelo grupo.</p>
-    <div class="ofertas" id="lista-ofertas"></div>
-    <p class="aviso-precos">Preços e estoque mudam rápido. Confira o valor final na loja antes de comprar.</p>
-  </div>
-</section>
-
-<!-- CTA final -->
-<section class="secao cinza final">
-  <div class="wrap estreito centro">
-    <h2 class="titulo">Comece a receber as ofertas hoje</h2>
-    <div class="painel">
-      <div class="cartao">
-        <p>Entre no grupo pelo WhatsApp. É grátis e você sai quando quiser.</p>
-        <a class="btn btn-azul btn-grande" href="#" data-wpp><svg width="22" height="22"><use href="#wpp"/></svg>Entrar no WhatsApp - Grátis</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">
-    <strong style="color:var(--texto)">Grupo de Ofertas</strong>
-    <p>Os preços e a disponibilidade são definidos pelas lojas e podem mudar a qualquer momento.</p>
-    <p>WhatsApp é marca da Meta. As marcas das lojas citadas pertencem aos seus donos.</p>
-    <p>© 2026 Grupo de Ofertas</p>
-  </div>
-</footer>
-
-<!-- Botão fixo no celular -->
-<div class="fixo" id="fixo"><a class="btn btn-azul btn-grande" href="#" data-wpp><svg width="22" height="22"><use href="#wpp"/></svg>Entrar no WhatsApp - Grátis</a></div>
 
 <script src="app.js" defer></script>
 </body>

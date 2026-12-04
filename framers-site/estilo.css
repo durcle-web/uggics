@@ -50,7 +50,7 @@ a { color: inherit; }
 .btn-grande { min-height: 56px; font-size: 17px; padding: 14px 26px; }
 
 /* ===== Hero com o GIF de fundo ===== */
-.hero { position: relative; min-height: min(92vh, 860px); display: flex; align-items: center; padding: 72px 0 64px; overflow: hidden; isolation: isolate; }
+.hero { position: relative; min-height: calc(100vh - 65px); min-height: calc(100svh - 65px); display: flex; align-items: center; padding: 72px 0 64px; overflow: hidden; isolation: isolate; }
 .hero-fundo { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
 .hero-fundo .quadro {
   position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
@@ -168,4 +168,24 @@ footer .wrap { display: grid; gap: 10px; }
 @media (prefers-reduced-motion: reduce) {
   .cursor, .online .ponto { animation: none; }
   .btn, .vantagem, .fixo { transition: none; }
+}
+
+/* Tela única: em telas baixas, aperta os espaços para o hero caber sem rolar */
+@media (max-height: 820px) {
+  .hero { padding: 28px 0 24px; }
+  .hero h1 { margin-top: 12px; font-size: clamp(32px, 6vw, 60px); }
+  .hero .sub { margin-top: 12px; }
+  .painel { margin-top: 20px; padding: 16px; }
+  .selos { margin-top: 14px; }
+  .online { margin-top: 10px; }
+}
+@media (max-width: 640px) {
+  .hero { padding: 20px 0 20px; }
+  .selo-topo { font-size: 12px; }
+  .hero .sub { font-size: 16px; }
+  .painel { padding: 12px; border-radius: 26px; }
+  .painel .cartao { padding: 10px; }
+  .abas span { padding: 6px 9px; font-size: 13px; }
+  .btn-grande { min-height: 50px; font-size: 16px; }
+  .selos { gap: 6px 14px; font-size: 13px; }
 }
