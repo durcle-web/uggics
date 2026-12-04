@@ -6,7 +6,7 @@
 
   var CONFIG = {
     // Link de convite do grupo no WhatsApp. Usado em TODOS os botões "Entrar".
-    WHATSAPP_URL: "https://chat.whatsapp.com/SEU_CODIGO_AQUI",
+    WHATSAPP_URL: "https://chat.whatsapp.com/HeQzS5ygR9GFyJ5KQo7a5X?mode=gi_t",
 
     // Palavras que giram no título "As melhores promoções de ..."
     PALAVRAS: ["games", "eletrônicos", "smartphones", "notebooks", "casa"],

@@ -15,7 +15,7 @@ Para ver: dê dois cliques em `index.html` (ou rode `python3 -m http.server` nes
 
 | Campo | O que é |
 |---|---|
-| `WHATSAPP_URL` | Link de convite do grupo. Hoje é `https://chat.whatsapp.com/SEU_CODIGO_AQUI`, que não funciona. Vale para todos os botões "Entrar" |
+| `WHATSAPP_URL` | Link de convite do grupo. Hoje é `https://chat.whatsapp.com/HeQzS5ygR9GFyJ5KQo7a5X?mode=gi_t`. Vale para todos os botões "Entrar" |
 | `PALAVRAS` | Palavras que giram no título "As melhores promoções de ..." |
 | `TEXTO_ABAS` | Texto do campo do painel para cada aba (Games, Eletrônicos, Smartphones, Cupons). Hoje todas dizem "Entrar no WhatsApp - Grátis" |
 
