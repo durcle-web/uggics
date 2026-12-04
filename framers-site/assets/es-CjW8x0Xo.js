@@ -1,1 +1,0 @@
-import{s as e}from"./index-yeB4BbIo.js";import{t}from"./LandingPage-BfkF3qgj.js";var n=e();function r(){return(0,n.jsx)(t,{lang:`es`})}export{r as component};

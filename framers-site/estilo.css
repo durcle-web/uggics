@@ -1,0 +1,171 @@
+/* Visual inspirado no context.dev: fundo branco, azul #2563eb, matriz de pontos,
+   Rethink Sans no texto e Doto (fonte de pontos) nos detalhes. */
+:root {
+  --azul: #2563eb;
+  --azul-escuro: #1d4ed8;
+  --preto: #0a0a0a;
+  --texto: #18181b;
+  --cinza: #52525b;
+  --cinza-claro: #a1a1aa;
+  --linha: #e6e6e6;
+  --fundo: #ffffff;
+  --suave: #f8f8f8;
+  --verde: #22c55e;
+  --raio: 20px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--fundo); color: var(--texto);
+  font-family: "Rethink Sans", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  font-size: 16px; line-height: 1.55; -webkit-font-smoothing: antialiased; overflow-x: hidden;
+}
+img { display: block; max-width: 100%; }
+h1, h2, h3, p, ul { margin: 0; }
+ul { padding: 0; list-style: none; }
+a { color: inherit; }
+.pontos { font-family: "Doto", ui-monospace, monospace; font-weight: 700; letter-spacing: 0.02em; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+.estreito { max-width: 760px; }
+
+/* Cabeçalho */
+.topo { position: sticky; top: 0; z-index: 50; background: rgba(255, 255, 255, 0.86); backdrop-filter: blur(10px); border-bottom: 1px solid var(--linha); }
+.topo .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+.marca { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; text-decoration: none; }
+.marca svg { flex: none; }
+.nav { display: none; gap: 28px; font-size: 15px; color: var(--cinza); }
+.nav a { text-decoration: none; }
+.nav a:hover { color: var(--texto); }
+@media (min-width: 860px) { .nav { display: flex; } }
+
+/* Botões */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 48px; padding: 12px 22px; border-radius: 999px; font-weight: 700; font-size: 15px; text-decoration: none; transition: transform 0.15s, background 0.15s, box-shadow 0.15s; cursor: pointer; border: 0; }
+.btn:hover { transform: translateY(-1px); }
+.btn:focus-visible { outline: 3px solid var(--azul); outline-offset: 3px; }
+.btn-preto { background: var(--preto); color: #fff; }
+.btn-azul { background: var(--azul); color: #fff; border-radius: 12px; box-shadow: 0 6px 16px rgba(37, 99, 235, 0.35); }
+.btn-azul:hover { background: var(--azul-escuro); }
+.btn-claro { background: #fff; color: var(--azul); border: 1.5px solid #c7d7fb; border-radius: 12px; }
+.btn-claro:hover { background: #f1f5ff; }
+.btn-grande { min-height: 56px; font-size: 17px; padding: 14px 26px; }
+
+/* ===== Hero com o GIF de fundo ===== */
+.hero { position: relative; min-height: min(92vh, 860px); display: flex; align-items: center; padding: 72px 0 64px; overflow: hidden; isolation: isolate; }
+.hero-fundo { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+.hero-fundo .quadro {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  width: min(1180px, 100vw); aspect-ratio: 4 / 3;
+  /* bordas do GIF em gradiente até o branco da página */
+  -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 55%, rgba(0, 0, 0, 0.6) 74%, transparent 100%);
+          mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 55%, rgba(0, 0, 0, 0.6) 74%, transparent 100%);
+}
+.hero-fundo img { width: 100%; height: 100%; object-fit: cover; image-rendering: pixelated; }
+/* escurece o miolo para o texto branco ler bem */
+.hero-fundo .quadro::after { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse 48% 48% at 50% 50%, rgba(5, 8, 20, 0.5), rgba(5, 8, 20, 0.28) 70%, rgba(5, 8, 20, 0) 100%); }
+/* No celular o texto é mais alto que a cena: o GIF cobre a altura do hero e corta as laterais. */
+@media (max-width: 860px) {
+  .hero-fundo .quadro { width: auto; height: 100%; }
+}
+.hero .conteudo { position: relative; text-align: center; color: #fff; width: 100%; }
+.selo-topo { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; background: rgba(255, 255, 255, 0.12); border: 1px solid rgba(255, 255, 255, 0.28); font-size: 13px; font-weight: 600; backdrop-filter: blur(6px); }
+.hero h1 { margin: 18px auto 0; max-width: 900px; font-size: clamp(36px, 7vw, 72px); line-height: 1.04; font-weight: 800; letter-spacing: -0.02em; text-shadow: 0 2px 24px rgba(0, 0, 0, 0.45); }
+.hero h1 .giro { display: inline-block; color: #93b4ff; min-width: 2ch; }
+.hero h1 .giro .pontos { font-size: 1.04em; }
+.cursor { display: inline-block; width: 0.08em; height: 0.9em; margin-left: 4px; background: #93b4ff; vertical-align: -0.08em; animation: pisca 1s steps(1) infinite; }
+@keyframes pisca { 50% { opacity: 0; } }
+.hero .sub { margin: 18px auto 0; max-width: 640px; font-size: clamp(17px, 2.3vw, 20px); color: rgba(255, 255, 255, 0.9); text-shadow: 0 1px 12px rgba(0, 0, 0, 0.5); }
+
+/* Painel azul com pontos (no lugar da caixa de chat do context.dev) */
+.painel { position: relative; margin: 32px auto 0; max-width: 760px; padding: 22px; border-radius: 34px; background-color: var(--azul);
+  background-image: radial-gradient(circle, transparent 2.6px, rgba(255, 255, 255, 0.32) 3px, rgba(255, 255, 255, 0.32) 3.7px, transparent 4.1px);
+  background-size: 14px 14px; box-shadow: 0 0 0 6px rgba(37, 99, 235, 0.14), 0 24px 60px rgba(10, 20, 60, 0.35); }
+.painel .cartao { background: #fff; border-radius: 22px; padding: 14px; text-align: left; color: var(--texto); box-shadow: 0 0 0 4px rgba(147, 180, 255, 0.45); }
+.abas { display: flex; flex-wrap: wrap; gap: 6px; padding: 4px; background: var(--suave); border-radius: 12px; }
+.abas span { display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border-radius: 9px; font-size: 14px; color: var(--cinza); }
+.abas span.ativa { background: #fff; color: var(--texto); box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08); }
+.acoes { display: grid; gap: 10px; margin-top: 14px; }
+@media (min-width: 640px) { .acoes { grid-template-columns: 1.4fr 1fr; } }
+.acoes .btn { width: 100%; }
+
+.selos { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 22px; margin-top: 22px; font-size: 14px; font-weight: 600; color: #fff; }
+.selos li { display: inline-flex; align-items: center; gap: 7px; text-shadow: 0 1px 8px rgba(0, 0, 0, 0.6); }
+.online { display: inline-flex; align-items: center; gap: 8px; margin-top: 16px; padding: 6px 14px; border-radius: 999px; background: rgba(0, 0, 0, 0.35); font-size: 14px; font-weight: 600; }
+.online .ponto { width: 9px; height: 9px; border-radius: 50%; background: var(--verde); box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7); animation: pulso 1.8s infinite; }
+@keyframes pulso { 70% { box-shadow: 0 0 0 9px rgba(34, 197, 94, 0); } 100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); } }
+
+/* Seções */
+.secao { padding: 88px 0; }
+.secao.cinza { background: var(--suave); border-top: 1px solid var(--linha); border-bottom: 1px solid var(--linha); }
+.rotulo { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--azul); }
+.titulo { margin-top: 10px; font-size: clamp(30px, 4.6vw, 46px); line-height: 1.1; font-weight: 800; letter-spacing: -0.02em; }
+.intro { margin-top: 12px; max-width: 620px; color: var(--cinza); font-size: 18px; }
+.centro { text-align: center; }
+.centro .intro { margin-left: auto; margin-right: auto; }
+
+/* Ícone em matriz de pontos (desenhado pelo app.js) */
+.ico-pontos { width: 56px; height: 56px; }
+.ico-pontos circle { fill: var(--azul); }
+.ico-pontos circle.vazio { fill: none; stroke: #bcd0fb; stroke-width: 1.2; }
+
+/* Como funciona */
+.passos { margin-top: 44px; display: grid; gap: 16px; }
+@media (min-width: 860px) { .passos { grid-template-columns: repeat(3, 1fr); } }
+.passo { position: relative; background: #fff; border: 1px solid var(--linha); border-radius: var(--raio); padding: 26px; }
+.passo .n { position: absolute; top: 20px; right: 22px; font-size: 28px; color: #c7d7fb; }
+.passo h3 { margin-top: 16px; font-size: 20px; }
+.passo p { margin-top: 6px; color: var(--cinza); }
+
+/* Vantagens */
+.vantagens { margin-top: 44px; display: grid; gap: 16px; }
+@media (min-width: 700px) { .vantagens { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1000px) { .vantagens { grid-template-columns: repeat(4, 1fr); } }
+.vantagem { background: #fff; border: 1px solid var(--linha); border-radius: var(--raio); padding: 24px; transition: border-color 0.2s, transform 0.2s; }
+.vantagem:hover { border-color: #c7d7fb; transform: translateY(-2px); }
+.vantagem h3 { margin-top: 14px; font-size: 18px; }
+.vantagem p { margin-top: 6px; color: var(--cinza); font-size: 15px; }
+
+/* Números */
+.numeros { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--linha); border: 1px solid var(--linha); border-radius: var(--raio); overflow: hidden; margin-top: 40px; }
+@media (min-width: 860px) { .numeros { grid-template-columns: repeat(4, 1fr); } }
+.numero { background: #fff; padding: 28px 20px; text-align: center; }
+.numero .valor { font-size: clamp(34px, 5vw, 52px); color: var(--azul); line-height: 1; }
+.numero .nome { margin-top: 10px; color: var(--cinza); font-size: 15px; }
+
+/* Lojas */
+.lojas { margin-top: 34px; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.loja { display: inline-flex; align-items: center; justify-content: center; min-width: 140px; height: 60px; padding: 0 22px; background: #fff; border: 1px solid var(--linha); border-radius: 14px; font-weight: 800; font-size: 19px; letter-spacing: -0.01em; color: #3f3f46; filter: grayscale(1); opacity: 0.85; transition: filter 0.2s, opacity 0.2s; }
+.loja:hover { filter: none; opacity: 1; }
+
+/* Ofertas */
+.ofertas { margin-top: 40px; display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+.oferta { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--linha); border-radius: var(--raio); padding: 18px; transition: border-color 0.2s, box-shadow 0.2s; }
+.oferta:hover { border-color: #c7d7fb; box-shadow: 0 10px 30px rgba(37, 99, 235, 0.08); }
+.oferta .loja-tag { align-self: flex-start; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; background: var(--suave); color: var(--cinza); }
+.oferta h3 { margin-top: 12px; font-size: 16px; line-height: 1.35; font-weight: 700; flex: 1; }
+.oferta .preco { margin-top: 14px; font-size: 26px; font-weight: 800; color: var(--texto); }
+.oferta .preco small { font-size: 13px; font-weight: 600; color: var(--cinza); }
+.oferta .sem-preco { margin-top: 14px; font-size: 15px; font-weight: 700; color: var(--azul); }
+.oferta .btn { margin-top: 14px; width: 100%; min-height: 44px; font-size: 14px; }
+.aviso-precos { margin-top: 18px; font-size: 13px; color: var(--cinza-claro); text-align: center; }
+
+/* CTA final */
+.final .painel { margin-top: 30px; }
+.final .cartao { text-align: center; padding: 26px 18px; }
+.final .cartao p { color: var(--cinza); }
+.final .cartao .btn { margin-top: 16px; }
+
+/* Rodapé */
+footer { border-top: 1px solid var(--linha); padding: 36px 0 110px; color: var(--cinza); font-size: 14px; }
+footer .wrap { display: grid; gap: 10px; }
+@media (min-width: 860px) { footer { padding-bottom: 36px; } }
+
+/* Botão fixo no celular */
+.fixo { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 60; transform: translateY(140%); transition: transform 0.25s; }
+.fixo.mostra { transform: none; }
+.fixo .btn { width: 100%; box-shadow: 0 10px 30px rgba(37, 99, 235, 0.45); }
+@media (min-width: 860px) { .fixo { display: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor, .online .ponto { animation: none; }
+  .btn, .vantagem, .fixo { transition: none; }
+}
