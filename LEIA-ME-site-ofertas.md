@@ -36,3 +36,16 @@ Onde a marca aparece (troque tudo junto se o nome mudar):
 ## Tela única
 
 A página tem a barra de anúncio, o cabeçalho e o hero. Todos os botões ("Ver ofertas", "Entrar grátis", "Entrar no WhatsApp - Grátis", "Ver últimas ofertas" e o campo do painel) abrem o grupo. O menu do topo (Games, Eletrônicos, Smartphones, Cupons) só troca a aba ativa do painel, porque não há seções abaixo. Não há rodapé. A tela cabe sem rolagem em 1440x900, 1366x700, 390x844 e 375x667.
+
+## API de Conversões (CAPI)
+
+Cada evento (PageView ao abrir e Lead no clique do WhatsApp) é enviado duas vezes, com o mesmo `event_id`: pelo pixel no navegador e pela função `framers-site/netlify/functions/capi.mjs` no servidor. A Meta junta os dois e conta uma vez só.
+
+O token **não fica no código**. Para ligar:
+
+1. Netlify → o site do durcle.com → **Site configuration → Environment variables → Add a variable**.
+2. Nome: `META_CAPI_TOKEN`. Valor: o token gerado no Gerenciador de Eventos (pixel 1931454464880959 → Configurações → API de Conversões → Gerar token de acesso). Marque como segredo, se a opção aparecer.
+3. **Deploys → Trigger deploy → Deploy site** para a função ler a variável.
+4. Teste em Gerenciador de Eventos → Testar eventos. Opcional: crie `META_TEST_EVENT_CODE` com o código de teste e apague depois.
+
+Sem o token, a função responde 503 e só o pixel do navegador funciona. Variáveis opcionais: `META_PIXEL_ID` (padrão 1931454464880959) e `ALLOWED_ORIGINS` (padrão `https://durcle.com,https://www.durcle.com`).

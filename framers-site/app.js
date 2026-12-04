@@ -11,6 +11,9 @@
     // ID do pixel da Meta. Dispara PageView ao abrir e Lead ao clicar em qualquer botão do WhatsApp.
     PIXEL_ID: "1931454464880959",
 
+    // Endpoint da API de Conversões (função da Netlify). O token fica só na Netlify. "" desliga.
+    CAPI_ENDPOINT: "/.netlify/functions/capi",
+
     // Palavras que giram no título "As melhores promoções de ..."
     PALAVRAS: ["games", "eletrônicos", "smartphones", "notebooks", "casa"],
 
@@ -35,8 +38,43 @@
       t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s);
     }(window, document, "script", "https://connect.facebook.net/en_US/fbevents.js");
     window.fbq("init", CONFIG.PIXEL_ID);
-    window.fbq("track", "PageView");
   }
+
+  /* Evento no pixel (navegador) e na API de Conversões (servidor), com o mesmo
+   * event_id para a Meta contar uma vez só. */
+  function cookie(n) {
+    var m = document.cookie.match(new RegExp("(?:^|; )" + n + "=([^;]*)"));
+    return m ? decodeURIComponent(m[1]) : "";
+  }
+  function fbc() {
+    var c = cookie("_fbc");
+    if (c) return c;
+    var id = new URLSearchParams(location.search).get("fbclid");
+    return id ? "fb.1." + Date.now() + "." + id : "";
+  }
+  function evento(nome, dados) {
+    var id = nome + "." + Date.now().toString(36) + "." + Math.random().toString(36).slice(2, 10);
+    if (window.fbq) window.fbq("track", nome, dados || {}, { eventID: id });
+    if (!CONFIG.CAPI_ENDPOINT) return;
+    try {
+      fetch(CONFIG.CAPI_ENDPOINT, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        keepalive: true,
+        body: JSON.stringify({
+          event_name: nome,
+          event_id: id,
+          event_time: Math.floor(Date.now() / 1000),
+          event_source_url: location.href,
+          fbp: cookie("_fbp"),
+          fbc: fbc(),
+          custom_data: dados || {},
+        }),
+      }).catch(function () {});
+    } catch (e) {}
+  }
+  // Pequena espera para o pixel criar o cookie _fbp antes do envio ao servidor.
+  setTimeout(function () { evento("PageView"); }, 300);
 
   /* Botões do WhatsApp (cada clique conta como Lead no pixel) */
   $$("[data-wpp]").forEach(function (a) {
@@ -44,7 +82,7 @@
     a.target = "_blank";
     a.rel = "noopener";
     a.addEventListener("click", function () {
-      if (window.fbq) window.fbq("track", "Lead", { content_name: "Grupo WhatsApp" });
+      evento("Lead", { content_name: "Grupo WhatsApp" });
     });
   });
 

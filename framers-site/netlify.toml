@@ -1,2 +1,6 @@
 [build]
   publish = "."
+
+# API de Conversões da Meta. O token fica só na variável META_CAPI_TOKEN do painel da Netlify.
+[functions]
+  directory = "netlify/functions"
