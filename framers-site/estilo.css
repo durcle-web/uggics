@@ -216,3 +216,8 @@ section.faixa-frase+section{border-top:0}
   .oferta .papel,.faq{max-width:680px;margin-left:auto;margin-right:auto}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important;animation:none!important}}
+
+/* botões de checkout no meio da página */
+.cta-meio{max-width:460px;margin:40px auto 0;padding:0 4px;text-align:center}
+.cta-meio .btn{margin-top:0}
+.mar .cta-meio{padding:0 16px;margin-top:48px}
