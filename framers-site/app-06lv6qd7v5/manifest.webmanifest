@@ -1,0 +1,15 @@
+{
+  "name": "Vital App",
+  "short_name": "Vital",
+  "description": "Daily routine, water, real-food meals, gut and sleep.",
+  "start_url": "/app-06lv6qd7v5",
+  "scope": "/app-06lv6qd7v5",
+  "display": "standalone",
+  "background_color": "#f6efdc",
+  "theme_color": "#f07a1f",
+  "icons": [
+    { "src": "/app-06lv6qd7v5/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/app-06lv6qd7v5/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/app-06lv6qd7v5/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

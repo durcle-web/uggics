@@ -35,3 +35,22 @@ Página de vendas **em inglês**, no molde do Swipe For Lazy (mesma ordem de se�
 - A landing é a página principal do durcle.com (pasta `framers-site/`, branch de deploy `claude/hopeful-feynman-v3zgmn`).
 - O site do grupo de ofertas saiu da raiz e foi para durcle.com/ofertas (pasta `framers-site/ofertas/`). Ele continua com o pixel 1931454464880959 e a API de Conversões.
 - O 404 agora tem a cara do Vital App e leva para a página principal.
+
+## Entrega do app (link escondido)
+- **Link do app:** https://durcle.com/app-06lv6qd7v5
+- Pasta: `framers-site/app-06lv6qd7v5/` (o `index.html` é o Vital_App.html, mais ícone, manifest e modo offline).
+- O endereço não aparece no site, no sitemap nem no robots.txt, e a página manda o Google não indexar.
+- **Ponto fraco:** quem tiver o link pode repassar. Se vazar, crie uma pasta com outro nome, apague a antiga e troque o link no e-mail de entrega.
+
+### Texto sugerido para o e-mail de entrega (checkout)
+> Welcome to Vital App! Open your app here: https://durcle.com/app-06lv6qd7v5
+>
+> Add it to your home screen so it works like a regular app:
+> - iPhone (Safari): tap Share, then "Add to Home Screen".
+> - Android (Chrome): tap the ⋮ menu, then "Add to Home screen" or "Install app".
+>
+> Your progress is saved on your phone. Use the same phone and browser to keep your history.
+
+### Bom saber
+- O progresso fica salvo no aparelho (no navegador). Trocar de celular ou de navegador começa do zero.
+- Depois da primeira visita, o app abre mesmo sem internet.

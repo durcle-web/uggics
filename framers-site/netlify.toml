@@ -4,3 +4,17 @@
 # API de Conversões da Meta. O token fica só na variável META_CAPI_TOKEN do painel da Netlify.
 [functions]
   directory = "netlify/functions"
+
+# App do Vital (link escondido de entrega): fora do Google e sempre atualizado.
+[[headers]]
+  for = "/app-06lv6qd7v5/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    Cache-Control = "no-cache"
+    Service-Worker-Allowed = "/app-06lv6qd7v5"
+
+[[headers]]
+  for = "/app-06lv6qd7v5"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    Cache-Control = "no-cache"
