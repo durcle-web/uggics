@@ -57,3 +57,10 @@ Página de vendas **em inglês**, no molde do Swipe For Lazy (mesma ordem de se�
 
 ## Histórico de publicação
 - 10/12/2026: deploy refeito depois da recarga de créditos na Netlify (os deploys anteriores ficaram parados por falta de créditos e foram apagados). Cada deploy de produção custa 15 créditos: junte as mudanças antes de publicar.
+
+## Imagens do Vital Club (`framers-site/img/vc/`)
+- `pintura-fundo.webp` (fundo do topo) e `sol-pintado.webp` (sol do topo e do selo da oferta)
+- `sol-laranja.webp`: sol laranja da faixa "It's not about avoiding calories"
+- `faixa-comida`, `faixa-intestino`, `faixa-sono`: topo dos banners de módulo do Vital Club, recortados sem o texto em português
+- `jantar.webp`, `postal-tutto-passa.webp`, `postal-paisagem.webp`: galeria "Eat well, sleep well, live well" e selo postal da oferta
+- Não usadas: as fotos de antes/depois do João (o Meta restringe antes/depois em anúncios e elas são de outro produto), o logo "Vital Club comunidade" e o banner "Hormônios" (o app não tem esse tema).

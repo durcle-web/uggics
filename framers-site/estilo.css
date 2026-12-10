@@ -19,7 +19,7 @@ a{color:inherit}
 
 /* ===== HERO ===== */
 .hero{position:relative;overflow:hidden;background:var(--or);min-height:min(980px,calc(100svh + 40px));padding:0 0 40px}
-.ceu{position:absolute;inset:-4%;width:108%;height:108%}
+.ceu{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;max-width:none}
 .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,28,58,0) 30%,rgba(16,28,58,.55) 58%,var(--bg) 96%);pointer-events:none}
 .sol-grande{position:absolute;left:50%;top:21%;width:min(62vw,300px);transform:translate(-50%,-50%);overflow:visible;filter:drop-shadow(0 18px 30px rgba(16,28,58,.25))}
 .barra0{position:relative;z-index:3;display:flex;justify-content:space-between;align-items:center;padding:16px max(20px,env(safe-area-inset-right,0px)) 0 max(20px,env(safe-area-inset-left,0px));max-width:1200px;width:100%;margin:0 auto}
@@ -138,11 +138,43 @@ h2{font-size:clamp(28px,7.4vw,44px);margin-top:18px;color:var(--ink)}
 .fixa small{font-size:12px;color:#4b5573}
 .btn-mini{margin:0;padding:12px 18px 10px;font-size:14px;border-width:2px;box-shadow:0 3px 0 var(--navy);white-space:nowrap}
 
+/* ===== IMAGENS (Vital Club) ===== */
+.sol-grande{height:auto;animation:gira 90s linear infinite}
+@keyframes gira{to{rotate:360deg}}
+
+/* faixa da frase */
+.faixa-frase{padding-block:20px 56px}
+section.faixa-frase+section{border-top:0}
+.frase{position:relative;overflow:hidden;border-radius:28px;background:linear-gradient(120deg,var(--yel) 30%,#f6a53a 110%);color:var(--navy);padding:34px 26px;text-align:left;box-shadow:0 22px 50px rgba(0,0,0,.4)}
+.frase p{position:relative;font-size:clamp(26px,7.4vw,40px);line-height:1.04;text-transform:none;max-width:14em}
+.frase p span{color:#c2410c}
+.frase-sol{position:absolute;right:-22%;top:50%;width:min(85%,420px);transform:translateY(-50%);opacity:.95;animation:gira 120s linear infinite}
+
+/* cartas com foto */
+.carta.com-foto{padding-top:0;overflow:hidden}
+.carta-foto{display:block;width:calc(100% + 44px);max-width:none;margin:0 -22px 18px;aspect-ratio:1080/235;object-fit:cover;height:auto}
+
+/* galeria polaroide */
+.galeria{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:40px;align-items:start}
+.pol{background:var(--paper);padding:7px 7px 0;box-shadow:0 18px 40px rgba(0,0,0,.5);border-radius:3px}
+.pol img{width:100%;aspect-ratio:3/4.4;object-fit:cover;border-radius:2px}
+.pol figcaption{font:400 clamp(16px,4.6vw,26px)/1 "Mrs Saint Delafield",cursive;color:var(--or2);padding:8px 2px 10px;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pol-1{transform:rotate(-4deg) translateY(10px)}
+.pol-2{transform:rotate(2deg);z-index:1}
+.pol-3{transform:rotate(5deg) translateY(16px)}
+
+/* selo postal na oferta */
+.papel{position:relative}
+.selo-postal{position:relative;width:132px;margin:-74px auto 18px;padding:9px;background:radial-gradient(circle at 6px 6px,transparent 4px,var(--paper) 4.5px) -6px -6px/12px 12px;transform:rotate(-5deg);filter:drop-shadow(0 12px 22px rgba(0,0,0,.35))}
+.selo-postal img:first-child{width:100%;aspect-ratio:3/3.6;object-fit:cover}
+.selo-sol{position:absolute;right:-6px;bottom:-6px;width:46px;height:46px}
+.oferta{padding-top:110px}
+
 /* ===== DESKTOP ===== */
 @media (min-width:960px){
   .hero{min-height:820px;display:flex;flex-direction:column}
   .hero:after{background:linear-gradient(90deg,rgba(16,28,58,.82) 0%,rgba(16,28,58,.45) 42%,rgba(16,28,58,0) 62%),linear-gradient(180deg,rgba(16,28,58,0) 70%,var(--bg) 99%)}
-  .sol-grande{left:auto;right:6%;top:46%;width:460px;transform:translateY(-50%)}
+  .sol-grande{left:auto;right:4%;top:44%;width:520px;transform:translateY(-50%)}
   .principal{max-width:1200px;width:100%;padding:90px 40px 0}
   .principal>*{max-width:580px}
   h1{font-size:64px}
@@ -155,7 +187,11 @@ h2{font-size:clamp(28px,7.4vw,44px);margin-top:18px;color:var(--ink)}
   .trilho{justify-content:center;margin:34px 0 0;overflow:visible}
   .trilho figure{flex:0 0 190px}
   .dica{display:none}
+  .frase{padding:56px 60px}
+  .frase-sol{right:-6%;width:400px}
+  .galeria{gap:28px}
+  .selo-postal{width:150px}
   .numeros b{font-size:52px}
   .oferta .papel,.faq{max-width:680px;margin-left:auto;margin-right:auto}
 }
-@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important;animation:none!important}}

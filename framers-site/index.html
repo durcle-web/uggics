@@ -23,18 +23,8 @@
 
 <!-- HERO -->
 <header class="hero">
-  <svg class="ceu" viewBox="0 0 400 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-    <g filter="url(#paint)">
-      <rect x="-40" y="-40" width="480" height="440" fill="#f07a1f"/>
-      <ellipse cx="200" cy="180" rx="230" ry="160" fill="#f6a53a"/>
-      <ellipse cx="190" cy="200" rx="160" ry="120" fill="#f8c74e"/>
-      <ellipse cx="210" cy="190" rx="90" ry="80" fill="#f8db6b"/>
-      <ellipse cx="40" cy="30" rx="120" ry="70" fill="#e65d1c"/>
-      <ellipse cx="380" cy="340" rx="120" ry="70" fill="#e8621d"/>
-    </g>
-    <rect width="400" height="360" filter="url(#impasto)" style="mix-blend-mode:soft-light" opacity=".9"/>
-  </svg>
-  <svg class="sol-grande" viewBox="-50 -50 100 100" aria-hidden="true"><g filter="url(#brush)"><use href="#sun" fill="#1f45b3"/><use href="#sun" fill="#3a6fd8" transform="scale(.86) rotate(9)" opacity=".85"/><circle r="15" fill="#2a56c6"/></g></svg>
+  <img class="ceu" src="img/vc/pintura-fundo.webp" width="1800" height="1125" alt="" aria-hidden="true" fetchpriority="high"/>
+  <img class="sol-grande" src="img/vc/sol-pintado.webp" width="640" height="640" alt="" aria-hidden="true"/>
 
   <div class="barra0">
     <span class="marca"><svg viewBox="-50 -50 100 100" aria-hidden="true"><use href="#sun"/></svg>Vital App</span>
@@ -76,6 +66,14 @@
     </div>
   </div>
   <p class="p p-pequeno">That's what Vital organizes: your whole day on one screen, with a sun to light up for every thing you do.</p>
+</section>
+
+<!-- Quote banner -->
+<section class="w faixa-frase">
+  <div class="frase">
+    <img class="frase-sol" src="img/vc/sol-laranja.webp" width="700" height="700" alt="" aria-hidden="true" loading="lazy"/>
+    <p class="A">It's not about avoiding calories.<br/>It's about knowing <span>the good ones.</span></p>
+  </div>
 </section>
 
 <!-- 2. What you open when you wake up -->
@@ -120,20 +118,32 @@
       <article class="carta"><b>9</b><h3 class="A">timed habits</h3>
         <p>Morning sunlight, water before coffee, first coffee after 9, a walk after meals, screens off at 9:30 pm.</p>
         <ul><li>A sun lights up for every habit done</li><li>Your daily progress in the big sun</li><li>Day streak and 14-day history</li></ul></article>
-      <article class="carta"><b>28</b><h3 class="A">meals a week</h3>
+      <article class="carta com-foto"><img class="carta-foto" src="img/vc/faixa-comida.webp" width="1080" height="235" alt="" loading="lazy"/><b>28</b><h3 class="A">meals a week</h3>
         <p>Breakfast, lunch, snack and dinner, Monday to Sunday. Eggs, rice, beans, fish, chicken, fruit. Food you already know.</p>
         <ul><li>An "eaten" button on every meal of the day</li><li>Build your plate: half vegetables, a quarter protein, a quarter carbs</li></ul></article>
-      <article class="carta"><b>30</b><h3 class="A">plants a week</h3>
+      <article class="carta com-foto"><img class="carta-foto" src="img/vc/faixa-intestino.webp" width="1080" height="235" alt="" loading="lazy"/><b>30</b><h3 class="A">plants a week</h3>
         <p>Variety feeds your gut. Fruit, veg, grains, beans, nuts, seeds and spices: they all count.</p>
         <ul><li>A ring that fills with every new plant</li><li>Quick picks for common plants, plus a field to add your own</li></ul></article>
       <article class="carta"><b>7</b><h3 class="A">easy swaps</h3>
         <p>Ultra-processed out, real food in. Soda becomes sparkling water and lime. Instant noodles become rice and eggs.</p></article>
-      <article class="carta"><b>6</b><h3 class="A">sleep times</h3>
+      <article class="carta com-foto"><img class="carta-foto" src="img/vc/faixa-sono.webp" width="1080" height="235" alt="" loading="lazy"/><b>6</b><h3 class="A">sleep times</h3>
         <p>Choose when you wake up and the app plans your evening: last coffee, last meal, screens off, in bed and lights out.</p>
         <ul><li>Log how many hours you slept</li><li>A chart of the last 7 days</li></ul></article>
       <article class="carta"><b>8</b><h3 class="A">glasses of water</h3>
         <p>Tap a glass every time you drink one. That simple.</p></article>
     </div>
+  </div>
+</section>
+
+<!-- Lifestyle gallery -->
+<section class="w galeria-sec">
+  <p class="lab mono">The life it builds</p>
+  <h2 class="A">Eat well, sleep well, <span class="or">live well.</span></h2>
+  <p class="p">A good body is just the side effect. What matters is energy: giving your body the lifestyle it always asked for. The rest passes.</p>
+  <div class="galeria">
+    <figure class="pol pol-1"><img src="img/vc/jantar.webp" width="800" height="1049" alt="A table of real food: pasta, oysters, bread and steak tartare" loading="lazy"/><figcaption>Real food.</figcaption></figure>
+    <figure class="pol pol-2"><img src="img/vc/postal-tutto-passa.webp" width="600" height="1066" alt="Painted postcard of an old man by the sea with the words Tutto Passa" loading="lazy"/><figcaption>Tutto passa.</figcaption></figure>
+    <figure class="pol pol-3"><img src="img/vc/postal-paisagem.webp" width="600" height="1066" alt="Painted Mediterranean coast with white houses and a sailboat" loading="lazy"/><figcaption>Every summer.</figcaption></figure>
   </div>
 </section>
 
@@ -151,6 +161,7 @@
 <!-- 6. Offer -->
 <section class="w oferta" id="oferta">
   <div class="papel">
+    <figure class="selo-postal" aria-hidden="true"><img src="img/vc/postal-paisagem.webp" width="600" height="1066" alt="" loading="lazy"/><img class="selo-sol" src="img/vc/sol-pintado.webp" width="640" height="640" alt=""/></figure>
     <p class="lab mono">Your access</p>
     <h2 class="A">Stop starting on Monday.</h2>
     <ul class="itens">
