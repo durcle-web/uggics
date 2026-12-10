@@ -61,6 +61,7 @@ Página de vendas **em inglês**, no molde do Swipe For Lazy (mesma ordem de se�
 ## Imagens do Vital Club (`framers-site/img/vc/`)
 - `pintura-fundo.webp` (fundo do topo) e `sol-pintado.webp` (sol do topo e do selo da oferta)
 - `sol-laranja.webp`: sol laranja da faixa "It's not about avoiding calories"
-- `faixa-comida`, `faixa-intestino`, `faixa-sono`: topo dos banners de módulo do Vital Club, recortados sem o texto em português
+- `banner-comida`, `banner-intestino`, `banner-sono`: banners de módulo do Vital Club com o texto em português apagado (inpainting); os títulos em inglês ficam no HTML. Aparecem grandes em "What's in the app", com bordas em degradê para o fundo azul e animação de pixels surgindo (app.js, `[data-pixel]`). Quem pede menos movimento no sistema vê a foto direto.
+- `faixa-*`: versões antigas em faixa, não usadas mais
 - `jantar.webp`, `postal-tutto-passa.webp`, `postal-paisagem.webp`: galeria "Eat well, sleep well, live well" e selo postal da oferta
 - Não usadas: as fotos de antes/depois do João (o Meta restringe antes/depois em anúncios e elas são de outro produto), o logo "Vital Club comunidade" e o banner "Hormônios" (o app não tem esse tema).

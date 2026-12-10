@@ -39,6 +39,85 @@
     fg.hidden = true;
   }
 
+  /* Banners: revelação em pixels (blocos surgem, depois a resolução dobra até a foto real) */
+  var bans = $$("[data-pixel]");
+  var calmo = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (bans.length && !calmo && "IntersectionObserver" in window && document.createElement("canvas").getContext) {
+    bans.forEach(function (b) { b.classList.add("pix"); });
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        io.unobserve(e.target);
+        revela(e.target);
+      });
+    }, { threshold: .35 });
+    bans.forEach(function (b) { io.observe(b); });
+  }
+
+  function revela(fig) {
+    var img = fig.querySelector("img");
+    if (!img.complete || !img.naturalWidth) {
+      img.loading = "eager";
+      img.addEventListener("load", function () { revela(fig); }, { once: true });
+      img.addEventListener("error", function () { fig.classList.add("vivo"); }, { once: true });
+      return;
+    }
+    var box = fig.querySelector(".banner-img");
+    var W = box.clientWidth, H = box.clientHeight;
+    if (!W || !H) { fig.classList.add("vivo"); return; }
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var cv = document.createElement("canvas");
+    cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+    cv.setAttribute("aria-hidden", "true");
+    box.appendChild(cv);
+    var ctx = cv.getContext("2d");
+    ctx.imageSmoothingEnabled = false;
+
+    // recorte "cover" da imagem para o tamanho do quadro
+    var iw = img.naturalWidth, ih = img.naturalHeight, r = Math.max(W / iw, H / ih);
+    var sw = W / r, sh = H / r, sx = (iw - sw) / 2, sy = (ih - sh) / 2;
+
+    function amostra(cols) {
+      var rows = Math.max(1, Math.round(cols * H / W));
+      var t = document.createElement("canvas");
+      t.width = cols; t.height = rows;
+      t.getContext("2d").drawImage(img, sx, sy, sw, sh, 0, 0, cols, rows);
+      return t;
+    }
+
+    // fase 1: blocos grossos aparecem em ordem aleatória, com um flash de cor da marca
+    var cols = W < 600 ? 14 : 22, base = amostra(cols), rows = base.height;
+    var px = base.getContext("2d").getImageData(0, 0, cols, rows).data;
+    var bw = cv.width / cols, bh = cv.height / rows, ordem = [];
+    for (var k = 0; k < cols * rows; k++) ordem.push(k);
+    for (var j = ordem.length - 1; j > 0; j--) { var q = Math.floor(Math.random() * (j + 1)), tmp = ordem[j]; ordem[j] = ordem[q]; ordem[q] = tmp; }
+    var flash = ["#f8d24e", "#f07a1f", "#f6efdc"], ant = [], feitos = 0, t0 = null, DUR = 750;
+
+    function bloco(k, cor) {
+      var x = k % cols, y = Math.floor(k / cols);
+      ctx.fillStyle = cor || "rgb(" + px[k * 4] + "," + px[k * 4 + 1] + "," + px[k * 4 + 2] + ")";
+      ctx.fillRect(Math.floor(x * bw), Math.floor(y * bh), Math.ceil(bw) + 1, Math.ceil(bh) + 1);
+    }
+    function fase1(ts) {
+      if (t0 === null) t0 = ts;
+      var alvo = Math.min(ordem.length, Math.ceil(ordem.length * Math.pow((ts - t0) / DUR, 1.4)));
+      ant.forEach(function (k) { bloco(k); });
+      ant = [];
+      while (feitos < alvo) { var k = ordem[feitos++]; bloco(k, flash[k % 3]); ant.push(k); }
+      if (feitos < ordem.length || ant.length) requestAnimationFrame(fase1);
+      else setTimeout(fase2, 90);
+    }
+    // fase 2: a resolução dobra até virar a foto
+    var nivel = cols;
+    function fase2() {
+      nivel *= 2;
+      ctx.drawImage(amostra(nivel), 0, 0, cv.width, cv.height);
+      if (nivel * 2 < W * dpr / 2) setTimeout(fase2, 95);
+      else setTimeout(function () { fig.classList.add("vivo"); }, 95);
+    }
+    requestAnimationFrame(fase1);
+  }
+
   /* Barra fixa: aparece depois do hero e some na oferta */
   var fixa = document.getElementById("fixa"), hero = document.querySelector(".hero"), oferta = document.getElementById("oferta");
   if ("IntersectionObserver" in window) {
