@@ -4,7 +4,7 @@
 
   var CONFIG = {
     // Price shown in the hero tag, the offer and the sticky bar.
-    PRECO: "$XX",
+    PRECO: "$7",
     // Checkout link, used by every buy button.
     CHECKOUT_URL: "https://pay.cakto.com.br/3dcs87m_1443357",
     // Guarantee days. Use null to hide the guarantee line and the refund question.
