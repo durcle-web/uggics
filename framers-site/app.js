@@ -6,7 +6,7 @@
     // Price shown in the hero tag, the offer and the sticky bar.
     PRECO: "$XX",
     // Checkout link, used by every buy button.
-    CHECKOUT_URL: "#",
+    CHECKOUT_URL: "https://pay.cakto.com.br/3dcs87m_1443357",
     // Guarantee days. Use null to hide the guarantee line and the refund question.
     GARANTIA_DIAS: null,
     // Where refunds are handled (e.g. "Hotmart", "Stripe", "Gumroad").
