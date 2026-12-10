@@ -6,10 +6,10 @@ Para ver: dê dois cliques em `index.html` (ou rode `python3 -m http.server` nes
 
 ## Arquivos
 
-- `framers-site/index.html`: a página (raiz do durcle.com)
-- `framers-site/estilo.css`: o visual
-- `framers-site/app.js`: dados e comportamento. **Tudo o que você edita está no bloco `CONFIG` no topo.**
-- `framers-site/img/hero.gif`: o GIF do hero (640x480, 71 quadros, em loop)
+- `framers-site/ofertas/index.html`: a página (durcle.com/ofertas; a raiz agora é a landing do Vital App)
+- `framers-site/ofertas/estilo.css`: o visual
+- `framers-site/ofertas/app.js`: dados e comportamento. **Tudo o que você edita está no bloco `CONFIG` no topo.**
+- `framers-site/ofertas/img/hero.gif`: o GIF do hero (640x480, 71 quadros, em loop)
 
 ## O que preencher no `CONFIG` (app.js)
 
@@ -27,7 +27,7 @@ No HTML, troque "Grupo de Ofertas" pelo nome do grupo (title e cabeçalho).
 O site usa **a marca e a logo do próprio grupo**: o nome "Grupo de Ofertas" e o ícone de pontos azuis. Não use marca nem logo do context.dev, nem logos das lojas no lugar da marca do grupo.
 
 Onde a marca aparece (troque tudo junto se o nome mudar):
-- `framers-site/index.html`: `<title>`, cabeçalho (texto e ícone em SVG) e favicon (SVG na linha `<link rel="icon">`).
+- `framers-site/ofertas/index.html`: `<title>`, cabeçalho (texto e ícone em SVG) e favicon (SVG na linha `<link rel="icon">`).
 
 ## Pontos de atenção
 

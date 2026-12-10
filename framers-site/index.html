@@ -1,84 +1,195 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
 <meta charset="utf-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Grupo de Ofertas: as melhores promoções no seu WhatsApp</title>
-<meta name="description" content="Receba ofertas verificadas de games, eletrônicos, smartphones e muito mais direto no seu celular. 100% gratuito."/>
-<!-- Troque "Grupo de Ofertas" pelo nome do seu grupo aqui e no cabeçalho. -->
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Cg fill='%23fff'%3E%3Ccircle cx='10' cy='10' r='2.6'/%3E%3Ccircle cx='16' cy='10' r='2.6'/%3E%3Ccircle cx='22' cy='10' r='2.6'/%3E%3Ccircle cx='10' cy='16' r='2.6'/%3E%3Ccircle cx='22' cy='16' r='2.6'/%3E%3Ccircle cx='10' cy='22' r='2.6'/%3E%3Ccircle cx='16' cy='22' r='2.6'/%3E%3Ccircle cx='22' cy='22' r='2.6'/%3E%3C/g%3E%3C/svg%3E"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<title>Vital App: your routine, real food and sleep in your pocket</title>
+<meta name="description" content="A daily routine with suns to light up, a water counter, a weekly real-food meal plan, 30 plants a week and a sleep plan built from your wake-up time."/>
+<meta name="theme-color" content="#101c3a"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400;500;600&amp;family=Doto:wght@700&amp;display=swap"/>
-<link rel="stylesheet" href="estilo.css"/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,900&amp;family=Archivo:wght@400;600&amp;family=Mrs+Saint+Delafield&amp;display=swap"/>
+<link rel="stylesheet" href="/estilo.css"/>
 </head>
 <body>
-<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1931454464880959&amp;ev=PageView&amp;noscript=1"/></noscript>
 
+<!-- Paint filters (same as the app) and the sun -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="wpp" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.83 9.83 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23a8.2 8.2 0 0 1 8.23 8.24c0 4.54-3.7 8.23-8.22 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.13-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42h-.48a.92.92 0 0 0-.66.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29Z"/></symbol>
-  <symbol id="seta" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <filter id="paint" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".011 .028" numOctaves="4" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="70" xChannelSelector="R" yChannelSelector="G"/></filter>
+  <filter id="brush" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".05" numOctaves="3" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="9"/></filter>
+  <filter id="impasto"><feTurbulence type="fractalNoise" baseFrequency=".035 .09" numOctaves="4" seed="11" result="t"/><feDiffuseLighting in="t" surfaceScale="2.4" lighting-color="#fff" result="l"><feDistantLight azimuth="225" elevation="48"/></feDiffuseLighting><feColorMatrix type="saturate" values="0"/></filter>
+  <defs><g id="sun"><circle r="17"/><g id="rays"></g></g></defs>
 </svg>
 
-<div class="anuncio">Ofertas novas todos os dias no nosso grupo</div>
+<!-- HERO -->
+<header class="hero">
+  <svg class="ceu" viewBox="0 0 400 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g filter="url(#paint)">
+      <rect x="-40" y="-40" width="480" height="440" fill="#f07a1f"/>
+      <ellipse cx="200" cy="180" rx="230" ry="160" fill="#f6a53a"/>
+      <ellipse cx="190" cy="200" rx="160" ry="120" fill="#f8c74e"/>
+      <ellipse cx="210" cy="190" rx="90" ry="80" fill="#f8db6b"/>
+      <ellipse cx="40" cy="30" rx="120" ry="70" fill="#e65d1c"/>
+      <ellipse cx="380" cy="340" rx="120" ry="70" fill="#e8621d"/>
+    </g>
+    <rect width="400" height="360" filter="url(#impasto)" style="mix-blend-mode:soft-light" opacity=".9"/>
+  </svg>
+  <svg class="sol-grande" viewBox="-50 -50 100 100" aria-hidden="true"><g filter="url(#brush)"><use href="#sun" fill="#1f45b3"/><use href="#sun" fill="#3a6fd8" transform="scale(.86) rotate(9)" opacity=".85"/><circle r="15" fill="#2a56c6"/></g></svg>
 
-<header class="topo">
-  <a class="marca" href="/">
-    <svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#2563eb"/><g fill="#fff"><circle cx="10" cy="10" r="2.6"/><circle cx="16" cy="10" r="2.6"/><circle cx="22" cy="10" r="2.6"/><circle cx="10" cy="16" r="2.6"/><circle cx="22" cy="16" r="2.6"/><circle cx="10" cy="22" r="2.6"/><circle cx="16" cy="22" r="2.6"/><circle cx="22" cy="22" r="2.6"/></g></svg>
-    Grupo de Ofertas
-  </a>
-  <nav class="menu" aria-label="Categorias">
-    <button type="button" data-aba="0">Games</button>
-    <button type="button" data-aba="1">Eletrônicos</button>
-    <button type="button" data-aba="2">Smartphones</button>
-    <button type="button" data-aba="3">Cupons</button>
-  </nav>
-  <div class="topo-acoes">
-    <a class="pilula pilula-branca" href="#" data-wpp>Ver ofertas</a>
-    <a class="pilula pilula-escura" href="#" data-wpp>Entrar grátis</a>
+  <div class="barra0">
+    <span class="marca"><svg viewBox="-50 -50 100 100" aria-hidden="true"><use href="#sun"/></svg>Vital App</span>
+    <span class="etiqueta" data-preco>$XX</span>
   </div>
+
+  <div class="principal">
+    <h1 class="A">Tired of starting your diet every <span class="pilula-sol">Monday</span>?</h1>
+    <p class="sub">A diet that cuts everything doesn't make it to Wednesday. <b>Vital App</b> swaps willpower for a small routine: light up the day's suns, drink your water, eat real food and get to bed on time.</p>
+    <p class="sub sub-it">Tap the button below and get lifetime access with one payment.</p>
+    <a class="btn" href="#" data-checkout>Get Vital App<small>One-time payment. Lifetime access.</small></a>
+  </div>
+
+  <figure class="celular celular-hero" aria-hidden="true"><img src="img/app-today.webp" width="780" height="1688" alt=""/></figure>
 </header>
 
-<main class="hero">
-  <svg class="pontos-fundo" id="pontos" aria-hidden="true"></svg>
+<!-- 1. What is happening -->
+<section class="w dor">
+  <p class="lab mono">What's really going on</p>
+  <h2 class="A">Strict diets don't last, <span class="or">no matter how much willpower you have.</span></h2>
+  <p class="p">You've counted calories, cut the bread, lived on shakes. It works for three days. The problem isn't you: a diet built on rules fights your routine, and the routine always wins.</p>
 
-  <div class="conteudo">
-    <a class="linha-topo" href="#" data-wpp><span>Grupo <b>100% gratuito</b>, saia quando quiser</span><svg width="12" height="12"><use href="#seta"/></svg></a>
-
-    <h1>As melhores promoções de <span id="giro">games</span><br class="quebra"/> direto no seu WhatsApp</h1>
-
-    <div class="cta">
-      <a class="botao-preto" href="#" data-wpp>Entrar no WhatsApp - Grátis</a>
-      <a class="botao-contorno" href="#" data-wpp>
-        <span class="icones" aria-hidden="true"><i>🎮</i><i>💻</i><i>📱</i></span>
-        Ver últimas ofertas
-      </a>
+  <div class="contraste">
+    <div class="caixa caixa-nao">
+      <p class="mono">Quits by Wednesday</p>
+      <ul>
+        <li>Cuts everything at once and goes hungry</li>
+        <li>Counts calories instead of looking at the food</li>
+        <li>Sleeps late, wakes up tired and snacks all day</li>
+      </ul>
     </div>
-    <p class="nota">100% gratuito. Saia quando quiser.</p>
-
-    <div class="painel">
-      <div class="painel-azul">
-        <div class="textura" aria-hidden="true"><img src="img/hero.gif" width="640" height="480" alt=""/></div>
-        <div class="anel">
-          <div class="cartao">
-            <div class="abas" role="tablist">
-              <button type="button" role="tab" class="ativa" data-aba="0"><span aria-hidden="true">🎮</span>Games</button>
-              <button type="button" role="tab" data-aba="1"><span aria-hidden="true">💻</span>Eletrônicos</button>
-              <button type="button" role="tab" data-aba="2"><span aria-hidden="true">📱</span>Smartphones</button>
-              <button type="button" role="tab" data-aba="3"><span aria-hidden="true">🏷️</span>Cupons</button>
-            </div>
-            <a class="entrada" href="#" data-wpp>
-              <svg class="entrada-icone" width="18" height="18" aria-hidden="true"><use href="#wpp"/></svg>
-              <span class="entrada-texto">Entrar no WhatsApp - Grátis</span>
-              <span class="entrada-botao" aria-hidden="true"><svg width="18" height="18"><use href="#seta"/></svg></span>
-            </a>
-          </div>
-        </div>
-      </div>
+    <div class="caixa caixa-sim">
+      <p class="mono">Keeps going</p>
+      <ul>
+        <li>Does a few small things, every day</li>
+        <li>Chooses good calories, not fewer calories</li>
+        <li>Plans sleep around the time they wake up</li>
+      </ul>
     </div>
   </div>
-</main>
+  <p class="p p-pequeno">That's what Vital organizes: your whole day on one screen, with a sun to light up for every thing you do.</p>
+</section>
 
-<script src="app.js" defer></script>
+<!-- 2. What you open when you wake up -->
+<section class="mar">
+  <div class="w">
+    <p class="lab mono">The first thing you open</p>
+    <h2 class="A">Before coffee, <span class="or">you open Vital.</span></h2>
+    <p class="p">Nine habits, from morning sunlight to screens off, each with its own time. Tap one and a sun lights up. At the top, the big sun shows how much of your day is done.</p>
+    <figure class="foto"><img src="img/app-today.webp" width="780" height="1688" alt="Vital App Today screen: the daily routine with suns lit and progress at the top"/></figure>
+  </div>
+  <div class="numeros w">
+    <div><b>9</b><span>habits in your daily routine</span></div>
+    <div><b>8</b><span>glasses of water to tick off</span></div>
+    <div><b>28</b><span>real-food meals every week</span></div>
+    <div><b>30</b><span>plants a week for your gut</span></div>
+    <div><b>7</b><span>easy ultra-processed swaps</span></div>
+    <div><b>1</b><span>sleep plan built around you</span></div>
+  </div>
+</section>
+
+<!-- 3. Inside -->
+<section class="w">
+  <p class="lab mono">Inside</p>
+  <h2 class="A">Take a look <span class="or">inside Vital.</span></h2>
+  <p class="p">Four tabs, one for each part of your day. This is exactly what you'll see on your phone.</p>
+  <div class="trilho" tabindex="0" aria-label="App screens">
+    <figure><div class="celular"><img src="img/app-today.webp" width="780" height="1688" alt="Today tab" loading="lazy"/></div><figcaption><b>Today.</b> Your timed routine, water and the last 14 days.</figcaption></figure>
+    <figure><div class="celular"><img src="img/app-meals.webp" width="780" height="1688" alt="Meals tab" loading="lazy"/></div><figcaption><b>Meals.</b> A full week of meals, with a button to mark what you ate.</figcaption></figure>
+    <figure><div class="celular"><img src="img/app-gut.webp" width="780" height="1688" alt="Gut tab" loading="lazy"/></div><figcaption><b>Gut.</b> Your 30 plants of the week and today's gut habits.</figcaption></figure>
+    <figure><div class="celular"><img src="img/app-sleep.webp" width="780" height="1688" alt="Sleep tab" loading="lazy"/></div><figcaption><b>Sleep.</b> Pick your wake-up time and the evening plans itself.</figcaption></figure>
+  </div>
+  <p class="dica">Swipe to see the other screens →</p>
+</section>
+
+<!-- 4. What is in the app -->
+<section class="mar roxo">
+  <div class="w">
+    <p class="lab mono">What's in the app</p>
+    <h2 class="A">It's not just a diet. <span class="or">It's your whole day.</span></h2>
+    <p class="p">From morning light to lights out. Every part comes with the why, so you understand it instead of just following orders.</p>
+    <div class="cartas">
+      <article class="carta"><b>9</b><h3 class="A">timed habits</h3>
+        <p>Morning sunlight, water before coffee, first coffee after 9, a walk after meals, screens off at 9:30 pm.</p>
+        <ul><li>A sun lights up for every habit done</li><li>Your daily progress in the big sun</li><li>Day streak and 14-day history</li></ul></article>
+      <article class="carta"><b>28</b><h3 class="A">meals a week</h3>
+        <p>Breakfast, lunch, snack and dinner, Monday to Sunday. Eggs, rice, beans, fish, chicken, fruit. Food you already know.</p>
+        <ul><li>An "eaten" button on every meal of the day</li><li>Build your plate: half vegetables, a quarter protein, a quarter carbs</li></ul></article>
+      <article class="carta"><b>30</b><h3 class="A">plants a week</h3>
+        <p>Variety feeds your gut. Fruit, veg, grains, beans, nuts, seeds and spices: they all count.</p>
+        <ul><li>A ring that fills with every new plant</li><li>Quick picks for common plants, plus a field to add your own</li></ul></article>
+      <article class="carta"><b>7</b><h3 class="A">easy swaps</h3>
+        <p>Ultra-processed out, real food in. Soda becomes sparkling water and lime. Instant noodles become rice and eggs.</p></article>
+      <article class="carta"><b>6</b><h3 class="A">sleep times</h3>
+        <p>Choose when you wake up and the app plans your evening: last coffee, last meal, screens off, in bed and lights out.</p>
+        <ul><li>Log how many hours you slept</li><li>A chart of the last 7 days</li></ul></article>
+      <article class="carta"><b>8</b><h3 class="A">glasses of water</h3>
+        <p>Tap a glass every time you drink one. That simple.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- 5. How to use -->
+<section class="w">
+  <p class="lab mono">How it works</p>
+  <h2 class="A">3 steps <span class="or">a day.</span></h2>
+  <ol class="passos">
+    <li><span>1</span><div><h3 class="A">Light up the suns</h3><p>Open the app in the morning and light up each habit as the day goes on. You don't need all of them: the big sun shows how far you've come.</p></div></li>
+    <li><span>2</span><div><h3 class="A">Follow the plate</h3><p>Check today's menu or just build your plate: half vegetables, protein, real carbs and a spoon of good fat.</p></div></li>
+    <li><span>3</span><div><h3 class="A">Switch off on time</h3><p>When your sleep plan says so, screens off and lights low. Tomorrow you wake up wanting to do it again.</p></div></li>
+  </ol>
+</section>
+
+<!-- 6. Offer -->
+<section class="w oferta" id="oferta">
+  <div class="papel">
+    <p class="lab mono">Your access</p>
+    <h2 class="A">Stop starting on Monday.</h2>
+    <ul class="itens">
+      <li>Daily routine with 9 timed habits</li>
+      <li>Water counter with 8 glasses</li>
+      <li>7-day plan with 28 real-food meals</li>
+      <li>"Build your plate" guide and 7 easy swaps</li>
+      <li>30-plants-a-week tracker and gut habits</li>
+      <li>Sleep plan built from your wake-up time</li>
+      <li>14-day history, streak and sleep chart</li>
+    </ul>
+    <p class="preco" data-preco>$XX</p>
+    <p class="preco-nota">One-time payment. Lifetime access.</p>
+    <a class="btn" href="#" data-checkout>Get Vital App for <span data-preco>$XX</span></a>
+    <p class="garantia" id="garantia"></p>
+  </div>
+</section>
+
+<!-- 7. FAQ -->
+<section class="w faq">
+  <p class="lab mono">Questions</p>
+  <details><summary class="A">Do I need to download anything?</summary><p>No. Vital opens in your phone's browser. Add it to your home screen and it works just like an app.</p></details>
+  <details><summary class="A">Where is my data stored?</summary><p>On your own phone. Everything you tick off is saved on your device, not on a server.</p></details>
+  <details><summary class="A">Do I have to follow the meal plan exactly?</summary><p>No. It's a sample plan. Swap any meal for something similar: what matters is real food and a well-built plate.</p></details>
+  <details><summary class="A">Does it replace a dietitian or doctor?</summary><p>No. These are general wellness tips. Talk to a health professional before big changes to your diet or sleep.</p></details>
+  <details id="faq-garantia"><summary class="A">What if I change my mind?</summary><p id="faq-garantia-txt"></p></details>
+</section>
+
+<footer class="rodape">
+  <p class="mono">Vital App</p>
+  <p class="aviso">General wellness tips, not medical advice.</p>
+</footer>
+
+<!-- Sticky buy bar -->
+<div class="fixa" id="fixa">
+  <div><b data-preco>$XX</b><small>one-time payment</small></div>
+  <a class="btn btn-mini" href="#" data-checkout>Get Vital</a>
+</div>
+
+<script src="/app.js" defer></script>
 </body>
 </html>
