@@ -54,3 +54,6 @@ Página de vendas **em inglês**, no molde do Swipe For Lazy (mesma ordem de se�
 ### Bom saber
 - O progresso fica salvo no aparelho (no navegador). Trocar de celular ou de navegador começa do zero.
 - Depois da primeira visita, o app abre mesmo sem internet.
+
+## Histórico de publicação
+- 10/12/2026: deploy refeito depois da recarga de créditos na Netlify (os deploys anteriores ficaram parados por falta de créditos e foram apagados). Cada deploy de produção custa 15 créditos: junte as mudanças antes de publicar.
