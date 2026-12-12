@@ -36,7 +36,7 @@ label.chk input{width:20px;height:20px;accent-color:var(--or);margin-top:2px;fle
 .bar{height:12px;background:var(--line);border-radius:999px;overflow:hidden}
 .bar i{display:block;height:100%;background:var(--or);width:0;transition:width .3s}
 @media print{.top{background:none;border-bottom:3px solid var(--or)} .noprint{display:none!important} .card{break-inside:avoid;border-color:#bbb} body{background:#fff}}
-.cakto-slot{margin-top:14px}
+.cakto-slot{margin-top:14px;text-align:center}cakto-upsell-accept::part(button){background-color:#f07a1f;color:#fff;font-weight:600;border-radius:999px;font-size:18px;width:100%;max-width:440px;padding:16px 20px}cakto-upsell-reject::part(button){color:var(--mute);background:none}
 </style>
 </head>
 <body>
@@ -51,7 +51,13 @@ label.chk input{width:20px;height:20px;accent-color:var(--or);margin-top:2px;fle
 <li>Lifetime access, open it on any device</li></ul>
 <p style="font-size:20px"><b>One-time US$ 27</b>, added to the card you just used. No subscription.</p>
 <!-- CAKTO_BUTTON: cole aqui o código gerado no Gerador de Upsell da Cakto (oferta US$ 27, tipo Upsell) -->
-<div class="cakto-slot" id="cakto-slot"></div>
+<div class="cakto-slot" id="cakto-slot">
+<cakto-upsell-buttons>
+  <cakto-upsell-accept bg-color="#f07a1f" text-color="#ffffff" upsell-accept-url="members_area" offer-id="oan5v7u" app-base-url="https://app.cakto.com.br" offer-type="upsell" upsell-reject-url="https://durcle.com/offer-dn-4tq8nw">Yes, add Vital Pro to my order</cakto-upsell-accept>
+  <cakto-upsell-reject upsell-reject-url="https://durcle.com/offer-dn-4tq8nw">No thanks, I'll stick with the basic plan</cakto-upsell-reject>
+</cakto-upsell-buttons>
+<script type="text/javascript" src="https://caktoscripts.nyc3.cdn.digitaloceanspaces.com/upsell.js"></script>
+</div>
 </div>
 <p class="foot">Your Vital App purchase is already confirmed, this page does not change it.<br>General wellness tips, not medical advice. If you have a health condition, food allergy, take medication, are pregnant or breastfeeding, talk to your doctor before changing how you eat or move.</p>
 </main>
