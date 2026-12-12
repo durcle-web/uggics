@@ -72,7 +72,7 @@ Página de vendas **em inglês**, no molde do Swipe For Lazy (mesma ordem de se�
 - Tudo sai de um arquivo só: `framers-site/vital-pixel.js` (ID do pixel, moeda e endpoint no topo). Página nova do Vital: coloque `<script src="/vital-pixel.js" defer></script>` no `<head>`.
 - Eventos: `PageView` ao abrir; `InitiateCheckout` ao clicar em qualquer link do checkout da Cakto (valor vem do `PRECO` do vital-config.js).
 - Cada evento vai ao pixel e à API de Conversões com o mesmo `event_id`, então a Meta conta uma vez só.
-- **API de Conversões**: função `/.netlify/functions/capi-vital`. Fica desligada (responde 503) até existir a variável **`META_VITAL_CAPI_TOKEN`** na Netlify:
+- **API de Conversões**: função `/.netlify/functions/capi-vital`. Token configurado na Netlify em dezembro de 2026 (variável **`META_VITAL_CAPI_TOKEN`**). Sem a variável, a função responde 503. Para trocar o token:
   1. Gerenciador de Eventos > pixel 2220169701931897 > Configurações > API de Conversões > Gerar token de acesso.
   2. Netlify > site > Site configuration > Environment variables > Add variable: nome `META_VITAL_CAPI_TOKEN`, valor = o token. Marque como secreto.
   3. Faça um novo deploy (variável nova só vale depois de um deploy).
