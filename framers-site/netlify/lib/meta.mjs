@@ -54,9 +54,12 @@ export function json(status, body, headers = {}) {
   });
 }
 
-/** Envia uma lista de eventos à API de Conversões. Lança erro sem expor token nem dados pessoais. */
-export async function sendToMeta(events) {
+/** Envia uma lista de eventos à API de Conversões. `alvo` ({ pixelId, token }) troca o pixel padrão. Lança erro sem expor token nem dados pessoais. */
+export async function sendToMeta(events, alvo = {}) {
   const e = env();
+  const pixelId = alvo.pixelId || e.META_PIXEL_ID;
+  const token = alvo.token || e.META_CAPI_TOKEN;
+  if (!pixelId || !token) throw new Error("Meta CAPI sem pixel ou token");
   const version = e.META_GRAPH_VERSION || "v23.0"; // confira a versão vigente na documentação da Meta
   const body = { data: events };
   if (e.META_TEST_EVENT_CODE) body.test_event_code = e.META_TEST_EVENT_CODE; // só durante testes
@@ -64,12 +67,12 @@ export async function sendToMeta(events) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), 5000);
   try {
-    const res = await fetch(`https://graph.facebook.com/${version}/${e.META_PIXEL_ID}/events`, {
+    const res = await fetch(`https://graph.facebook.com/${version}/${pixelId}/events`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
         // Token no cabeçalho (não na URL) para não aparecer em logs.
-        Authorization: `Bearer ${e.META_CAPI_TOKEN}`,
+        Authorization: `Bearer ${token}`,
       },
       body: JSON.stringify(body),
       signal: controller.signal,

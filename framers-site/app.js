@@ -11,10 +11,6 @@
     GARANTIA_DIAS: null,
     // Where refunds are handled (e.g. "Hotmart", "Stripe", "Gumroad").
     PLATAFORMA: "",
-    // Pixel da Meta (Gerenciador de Eventos). Deixe "" para desligar.
-    PIXEL_ID: "2220169701931897",
-    // Moeda enviada no evento de checkout.
-    MOEDA: "USD",
   };
 
   function $$(s) { return Array.prototype.slice.call(document.querySelectorAll(s)); }
@@ -31,22 +27,8 @@
   $$("[data-preco]").forEach(function (e) { e.textContent = CONFIG.PRECO; });
   $$("[data-checkout]").forEach(function (a) { a.href = CONFIG.CHECKOUT_URL; });
 
-  /* Pixel da Meta: PageView ao abrir e InitiateCheckout em cada botão de compra */
-  if (CONFIG.PIXEL_ID) {
-    !function (f, b, e, v, n, t, s) {
-      if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
-      if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = "2.0"; n.queue = [];
-      t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s);
-    }(window, document, "script", "https://connect.facebook.net/en_US/fbevents.js");
-    window.fbq("init", CONFIG.PIXEL_ID);
-    window.fbq("track", "PageView");
-    var valor = parseFloat(String(CONFIG.PRECO).replace(/[^0-9.]/g, "")) || 0;
-    $$("[data-checkout]").forEach(function (a) {
-      a.addEventListener("click", function () {
-        window.fbq("track", "InitiateCheckout", { value: valor, currency: CONFIG.MOEDA, content_name: "Vital App" });
-      });
-    });
-  }
+  /* Valor do evento InitiateCheckout (o pixel está em /vital-pixel.js) */
+  window.VITAL_VALOR = parseFloat(String(CONFIG.PRECO).replace(/[^0-9.]/g, "")) || 0;
 
   /* Garantia */
   var g = document.getElementById("garantia"), fg = document.getElementById("faq-garantia");

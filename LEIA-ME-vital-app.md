@@ -66,9 +66,17 @@ Página de vendas **em inglês**, no molde do Swipe For Lazy (mesma ordem de se�
 - `jantar.webp`, `postal-tutto-passa.webp`, `postal-paisagem.webp`: galeria "Eat well, sleep well, live well" e selo postal da oferta
 - Não usadas: as fotos de antes/depois do João (o Meta restringe antes/depois em anúncios e elas são de outro produto), o logo "Vital Club comunidade" e o banner "Hormônios" (o app não tem esse tema).
 
-## Pixel da Meta
+## Pixel da Meta e API de Conversões
 
-- ID `2220169701931897` (em `CONFIG.PIXEL_ID` no app.js; `""` desliga).
-- Eventos: `PageView` ao abrir e `InitiateCheckout` (valor do `PRECO`, moeda `MOEDA`) em cada botão de compra.
-- A compra (`Purchase`) acontece na Cakto: configure o mesmo pixel nas configurações do produto lá.
-- O site de ofertas (/ofertas) continua com o pixel dele (1931454464880959).
+- Pixel `2220169701931897` em **todas** as páginas do Vital: landing, 404, app (`/app-06lv6qd7v5`) e funil (`/meals-hoxtas615j`, `/pro-yh6qpypq0w`, `/offer-up-7m2kxq`, `/offer-dn-4tq8nw`).
+- Tudo sai de um arquivo só: `framers-site/vital-pixel.js` (ID do pixel, moeda e endpoint no topo). Página nova do Vital: coloque `<script src="/vital-pixel.js" defer></script>` no `<head>`.
+- Eventos: `PageView` ao abrir; `InitiateCheckout` ao clicar em qualquer link do checkout da Cakto (valor vem do `PRECO` do app.js).
+- Cada evento vai ao pixel e à API de Conversões com o mesmo `event_id`, então a Meta conta uma vez só.
+- **API de Conversões**: função `/.netlify/functions/capi-vital`. Fica desligada (responde 503) até existir a variável **`META_VITAL_CAPI_TOKEN`** na Netlify:
+  1. Gerenciador de Eventos > pixel 2220169701931897 > Configurações > API de Conversões > Gerar token de acesso.
+  2. Netlify > site > Site configuration > Environment variables > Add variable: nome `META_VITAL_CAPI_TOKEN`, valor = o token. Marque como secreto.
+  3. Faça um novo deploy (variável nova só vale depois de um deploy).
+  4. Para testar: crie também `META_TEST_EVENT_CODE` com o código da aba "Testar eventos", veja os eventos chegarem e depois apague essa variável.
+  - Nunca cole o token no chat nem no código.
+- A compra (`Purchase`) é da Cakto: configure o mesmo pixel nas configurações do produto lá.
+- O site de ofertas (/ofertas) continua com o pixel dele (1931454464880959) e a função `capi` (variável `META_CAPI_TOKEN`).
