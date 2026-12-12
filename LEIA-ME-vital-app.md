@@ -65,3 +65,10 @@ Página de vendas **em inglês**, no molde do Swipe For Lazy (mesma ordem de se�
 - `faixa-*`: versões antigas em faixa, não usadas mais
 - `jantar.webp`, `postal-tutto-passa.webp`, `postal-paisagem.webp`: galeria "Eat well, sleep well, live well" e selo postal da oferta
 - Não usadas: as fotos de antes/depois do João (o Meta restringe antes/depois em anúncios e elas são de outro produto), o logo "Vital Club comunidade" e o banner "Hormônios" (o app não tem esse tema).
+
+## Pixel da Meta
+
+- ID `2220169701931897` (em `CONFIG.PIXEL_ID` no app.js; `""` desliga).
+- Eventos: `PageView` ao abrir e `InitiateCheckout` (valor do `PRECO`, moeda `MOEDA`) em cada botão de compra.
+- A compra (`Purchase`) acontece na Cakto: configure o mesmo pixel nas configurações do produto lá.
+- O site de ofertas (/ofertas) continua com o pixel dele (1931454464880959).
