@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<title>The 1-minute quiz | Vital App</title>
+<meta name="description" content="Answer 9 quick questions and get a daily plan built around your sleep, your meals and your energy."/>
+<meta name="theme-color" content="#101c3a"/>
+<link rel="icon" href="/app-06lv6qd7v5/icon-192.png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,900&amp;family=Archivo:wght@400;600&amp;display=swap"/>
+<link rel="stylesheet" href="/quiz/quiz.css"/>
+<link rel="preload" as="image" href="/img/vc/pintura-fundo.webp"/>
+<script src="/vital-config.js"></script>
+<script src="/vital-pixel.js" defer></script>
+<script src="/quiz/quiz.js" defer></script>
+</head>
+<body>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2220169701931897&amp;ev=PageView&amp;noscript=1"/></noscript>
+
+<div class="app">
+  <header class="topo" id="topo">
+    <button class="voltar" id="voltar" type="button" aria-label="Back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <div class="prog" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="barra"></i></div>
+  </header>
+
+  <main id="telas">
+
+    <!-- 1. Abertura -->
+    <section class="tela intro" data-tela="intro" data-sem-topo data-btn="Start the quiz">
+      <div class="intro-ceu"><img src="/img/vc/pintura-fundo.webp" alt="" width="1800" height="1125"/><img class="intro-sol" src="/img/vc/sol-pintado.webp" alt="" width="640" height="640"/></div>
+      <div class="intro-txt">
+        <p class="marca"><img src="/app-06lv6qd7v5/icon-192.png" alt="" width="22" height="22"/>Vital App</p>
+        <h1 class="A">Stop starting your diet <span class="pilula">every Monday.</span></h1>
+        <p class="sub">Answer 9 quick questions and see what your routine is really costing you. Then get a daily plan built around your sleep, your meals and your energy.</p>
+        <p class="mini">Takes about 1 minute</p>
+      </div>
+    </section>
+
+    <!-- 2. Objetivo -->
+    <section class="tela" data-tela="goal" data-req="goal" data-auto-escolha>
+      <h2 class="t">What do you want most?</h2>
+      <p class="s">Choose one to get started</p>
+      <div class="fotos" data-campo="goal">
+        <button type="button" class="foto-op" data-v="energy"><img src="/img/vc/sol-pintado.webp" alt="" class="sol-fundo"/><span>More energy</span></button>
+        <button type="button" class="foto-op" data-v="weight"><img src="/img/vc/banner-comida.webp" alt=""/><span>Lose weight without dieting</span></button>
+        <button type="button" class="foto-op" data-v="gut"><img src="/img/vc/banner-intestino.webp" alt=""/><span>A calmer gut</span></button>
+        <button type="button" class="foto-op" data-v="sleep"><img src="/img/vc/banner-sono.webp" alt=""/><span>Better sleep</span></button>
+      </div>
+    </section>
+
+    <!-- 3. Idade -->
+    <section class="tela" data-tela="age">
+      <h2 class="t">How old are you?</h2>
+      <p class="s">We use this to map out your life in weeks.</p>
+      <div class="roleta-caixa"><div class="roleta" id="roleta" tabindex="0" role="listbox" aria-label="Age"></div></div>
+    </section>
+
+    <!-- 4. Recomeços -->
+    <section class="tela" data-tela="restarts">
+      <h2 class="t">How many times have you started a diet over?</h2>
+      <p class="s">Be honest. Nobody's judging.</p>
+      <div class="grande"><b id="v-restarts">5</b><span id="u-restarts">times</span></div>
+      <input class="faixa" type="range" min="0" max="20" value="5" id="restarts" aria-label="Times you started a diet over"/>
+      <div class="faixa-legenda"><span>Never</span><span>20+</span></div>
+    </section>
+
+    <!-- 5. Acordar -->
+    <section class="tela" data-tela="wake" data-req="wake" data-auto-escolha>
+      <h2 class="t">What time do you usually wake up?</h2>
+      <p class="s">Your whole plan starts from here.</p>
+      <div class="lista" data-campo="wake">
+        <button type="button" class="op" data-v="5"><i>🌑</i>5 am or earlier</button>
+        <button type="button" class="op" data-v="6"><i>🌒</i>Around 6 am</button>
+        <button type="button" class="op" data-v="7"><i>🌓</i>Around 7 am</button>
+        <button type="button" class="op" data-v="8"><i>🌔</i>Around 8 am</button>
+        <button type="button" class="op" data-v="9"><i>🌕</i>9 am or later</button>
+      </div>
+    </section>
+
+    <!-- 6. Dormir -->
+    <section class="tela" data-tela="bed" data-req="bed" data-auto-escolha>
+      <h2 class="t">And when do you usually fall asleep?</h2>
+      <p class="s">Not when you get into bed. When you actually fall asleep.</p>
+      <div class="lista" data-campo="bed">
+        <button type="button" class="op" data-v="21"><i>🌙</i>Around 9 pm</button>
+        <button type="button" class="op" data-v="22"><i>🌙</i>Around 10 pm</button>
+        <button type="button" class="op" data-v="23"><i>🌙</i>Around 11 pm</button>
+        <button type="button" class="op" data-v="24"><i>📱</i>Around midnight</button>
+        <button type="button" class="op" data-v="25"><i>📱</i>1 am or later</button>
+      </div>
+    </section>
+
+    <!-- 7. Ultraprocessados -->
+    <section class="tela" data-tela="upf">
+      <h2 class="t">How many ultra-processed things do you eat a day?</h2>
+      <p class="s">Soda, chips, instant noodles, cookies, candy, packaged snacks…</p>
+      <div class="grande"><b id="v-upf">3</b><span id="u-upf">a day</span></div>
+      <input class="faixa" type="range" min="0" max="10" value="3" id="upf" aria-label="Ultra-processed items a day"/>
+      <div class="faixa-legenda"><span>0</span><span>10+</span></div>
+    </section>
+
+    <!-- 8. Água -->
+    <section class="tela" data-tela="water">
+      <h2 class="t">How many glasses of water do you drink a day?</h2>
+      <p class="s">Coffee and soda don't count.</p>
+      <div class="copos" id="copos" aria-hidden="true"></div>
+      <div class="grande"><b id="v-water">4</b><span id="u-water">glasses</span></div>
+      <input class="faixa" type="range" min="0" max="12" value="4" id="water" aria-label="Glasses of water a day"/>
+      <div class="faixa-legenda"><span>0</span><span>12</span></div>
+    </section>
+
+    <!-- 9. Energia às 15h -->
+    <section class="tela" data-tela="energy" data-req="energy" data-auto-escolha>
+      <h2 class="t">How do you feel at 3 pm?</h2>
+      <p class="s">On a normal day.</p>
+      <div class="lista" data-campo="energy">
+        <button type="button" class="op" data-v="great"><i>⚡</i>Full of energy</button>
+        <button type="button" class="op" data-v="ok"><i>🙂</i>A little tired</button>
+        <button type="button" class="op" data-v="sugar"><i>🍩</i>I need sugar or coffee</button>
+        <button type="button" class="op" data-v="nap"><i>😴</i>I could nap right now</button>
+      </div>
+    </section>
+
+    <!-- 10. Transição -->
+    <section class="tela centro" data-tela="alone" data-auto="2600" data-sem-botao>
+      <h2 class="t enorme">You're not alone.</h2>
+      <p class="s">Strict diets fail for almost everyone. It's not a willpower problem.</p>
+    </section>
+
+    <!-- 11. Vida em semanas -->
+    <section class="tela" data-tela="weeks" data-btn="Continue">
+      <h2 class="t">This is your life in weeks</h2>
+      <div class="semanas"><canvas id="semanas" aria-label="Grid of your life in weeks" role="img"></canvas>
+        <span class="selo s-vivido" id="selo-vivido">Already lived</span>
+        <span class="selo s-frente" id="selo-frente">Still ahead</span>
+      </div>
+      <p class="legenda-sem" id="legenda-sem">Every dot is one week of your life.</p>
+      <p class="nota">If you live to 80. Red dots: about 3 weeks for every diet that didn't stick.</p>
+    </section>
+
+    <!-- 12. Número grande -->
+    <section class="tela laranja centro" data-tela="stat" data-btn="Continue">
+      <div class="stat"><b id="stat-n">0</b><p id="stat-txt"></p></div>
+      <p class="nota" id="stat-nota">Based on your answers.</p>
+    </section>
+
+    <!-- 13. O estrago -->
+    <section class="tela" data-tela="damage">
+      <h2 class="t">Here's what your routine costs you</h2>
+      <p class="s">Based on your answers.</p>
+      <div class="estrago" id="estrago"></div>
+    </section>
+
+    <!-- 14. Não é culpa sua -->
+    <section class="tela" data-tela="fault">
+      <h2 class="t enorme">It's not your fault.</h2>
+      <figure class="culpa"><img src="/img/vc/banner-comida.webp" alt="Collage of food" width="1080" height="546"/></figure>
+      <p class="p">Ultra-processed food is made to be easy to overeat. In the US, it's more than half of the calories people eat.</p>
+      <p class="p">Strict diets fight your routine, and <b>the routine always wins</b>. So Vital changes the routine, not your willpower.</p>
+    </section>
+
+    <!-- 15. Comparação -->
+    <section class="tela" data-tela="compare">
+      <h2 class="t">Vital isn't another diet app</h2>
+      <div class="tabela">
+        <div class="tab-cab"><span>Diet apps</span><span class="vital-col"><img src="/app-06lv6qd7v5/icon-192.png" alt="" width="18" height="18"/>Vital</span></div>
+        <div class="tab-l"><s>Count every calorie</s><span>Shows you good food</span></div>
+        <div class="tab-l"><s>Cut everything at once</s><span>One small habit at a time</span></div>
+        <div class="tab-l"><s>Ignore your sleep</s><span>Plans your evening from your wake-up time</span></div>
+        <div class="tab-l"><s>Make you feel guilty</s><span>A sun lights up for every win</span></div>
+        <div class="tab-l"><s>Monthly subscription</s><span>One payment, yours forever</span></div>
+      </div>
+    </section>
+
+    <!-- 16. O que faria com mais energia -->
+    <section class="tela" data-tela="want" data-req="want">
+      <h2 class="t">With more energy, what would you do first?</h2>
+      <p class="s">Pick as many as you like.</p>
+      <div class="fotos" data-campo="want" data-multi>
+        <button type="button" class="foto-op" data-v="food"><img src="/img/vc/jantar.webp" alt=""/><span>Enjoy real food</span></button>
+        <button type="button" class="foto-op" data-v="calm"><img src="/img/vc/postal-tutto-passa.webp" alt=""/><span>Feel calm again</span></button>
+        <button type="button" class="foto-op" data-v="explore"><img src="/img/vc/postal-paisagem.webp" alt=""/><span>Get out and explore</span></button>
+        <button type="button" class="foto-op" data-v="morning"><img src="/img/vc/pintura-fundo.webp" alt=""/><span>Wake up ready</span></button>
+      </div>
+    </section>
+
+    <!-- 17. Compromisso -->
+    <section class="tela centro" data-tela="hold" data-sem-botao>
+      <h2 class="t enorme">Lock it in</h2>
+      <p class="s" id="hold-txt">21 days of small habits. Hold to commit.</p>
+      <button type="button" class="segura" id="segura" aria-label="Press and hold to commit"><span class="anel" id="anel"></span><img src="/img/vc/sol-laranja.webp" alt="" width="700" height="700"/></button>
+      <p class="mini" id="hold-dica">Press and hold</p>
+      <div class="onda" id="onda"></div>
+    </section>
+
+    <!-- 18. Brinde -->
+    <section class="tela centro brinde" data-tela="cheers" data-auto="2200" data-sem-botao data-sem-topo>
+      <img class="sol-gira" src="/img/vc/sol-pintado.webp" alt="" width="640" height="640"/>
+      <h2 class="t enorme">Cheers to a better you.</h2>
+    </section>
+
+    <!-- 19. Montando o plano -->
+    <section class="tela" data-tela="build" data-sem-botao data-sem-topo>
+      <h2 class="t esq">Building your Vital plan</h2>
+      <div class="pct"><b id="pct">0%</b><span id="pct-txt"></span></div>
+      <div class="pbar"><i id="pbar"></i></div>
+      <ul class="checks" id="checks"></ul>
+    </section>
+
+    <!-- 20. Oferta -->
+    <section class="tela oferta" data-tela="offer" data-sem-topo data-sem-botao>
+      <p class="marca"><img src="/app-06lv6qd7v5/icon-192.png" alt="" width="22" height="22"/>Vital App</p>
+      <h2 class="A">Your plan is <span class="pilula">ready.</span></h2>
+      <div class="plano" id="plano"></div>
+      <a class="btn btn-topo" href="#" data-checkout>Get my plan · <span data-preco>$11.99</span></a>
+      <figure class="cel"><img src="/img/app-today.webp" alt="Vital App Today screen" width="780" height="1688" loading="lazy"/></figure>
+      <div class="caixa">
+        <ul class="itens">
+          <li>9 timed habits, from morning sun to screens off</li>
+          <li>A full week of real-food meals</li>
+          <li>30 plants a week for your gut</li>
+          <li>A sleep plan built from your wake-up time</li>
+          <li>Works on any phone, even offline</li>
+        </ul>
+        <p class="preco"><span data-preco>$11.99</span><small>one-time payment · lifetime access</small></p>
+        <a class="btn" href="#" data-checkout>Get my plan</a>
+        <p class="garantia" id="garantia" hidden></p>
+      </div>
+      <p class="tour"><a href="/">See the full app tour</a></p>
+      <p class="aviso">General wellness tips, not medical advice.</p>
+    </section>
+
+  </main>
+
+  <footer class="base" id="base"><button class="btn" id="seguir" type="button">Continue</button></footer>
+</div>
+</body>
+</html>

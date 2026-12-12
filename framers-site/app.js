@@ -1,17 +1,9 @@
-/* Vital App landing. Everything you edit is in the CONFIG block below. */
+/* Vital App landing. Preço e checkout: edite /vital-config.js. */
 (function () {
   "use strict";
 
-  var CONFIG = {
-    // Price shown in the hero tag, the offer and the sticky bar.
-    PRECO: "$11.99",
-    // Checkout link, used by every buy button.
-    CHECKOUT_URL: "https://pay.cakto.com.br/3dcs87m_1443357",
-    // Guarantee days. Use null to hide the guarantee line and the refund question.
-    GARANTIA_DIAS: null,
-    // Where refunds are handled (e.g. "Hotmart", "Stripe", "Gumroad").
-    PLATAFORMA: "",
-  };
+  // Preço, checkout e garantia ficam em /vital-config.js (compartilhado com o /quiz).
+  var CONFIG = window.VITAL_CONFIG;
 
   function $$(s) { return Array.prototype.slice.call(document.querySelectorAll(s)); }
 
@@ -26,9 +18,6 @@
   /* Preço e checkout */
   $$("[data-preco]").forEach(function (e) { e.textContent = CONFIG.PRECO; });
   $$("[data-checkout]").forEach(function (a) { a.href = CONFIG.CHECKOUT_URL; });
-
-  /* Valor do evento InitiateCheckout (o pixel está em /vital-pixel.js) */
-  window.VITAL_VALOR = parseFloat(String(CONFIG.PRECO).replace(/[^0-9.]/g, "")) || 0;
 
   /* Garantia */
   var g = document.getElementById("garantia"), fg = document.getElementById("faq-garantia");

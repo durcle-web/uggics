@@ -5,10 +5,10 @@ Página de vendas **em inglês**, no molde do Swipe For Lazy (mesma ordem de se�
 ## Arquivos
 - `framers-site/index.html` (raiz do durcle.com): a página
 - `framers-site/estilo.css`: o visual
-- `framers-site/app.js`: preço, checkout e garantia. **Tudo o que você edita fica no bloco `CONFIG` no topo.**
+- `framers-site/vital-config.js`: preço, checkout e garantia, **compartilhados pela landing e pelo /quiz**. É o único lugar para mudar o preço.
 - `framers-site/img/app-*.webp`: telas reais do app (Hoje, Refeições, Intestino, Sono), capturadas do Vital_App.html
 
-## O que preencher no `CONFIG` (app.js)
+## O que preencher (vital-config.js)
 | Campo | O que é |
 |---|---|
 | `PRECO` | Preço exibido no topo, na oferta e na barra fixa. Hoje: `$XX` |
@@ -70,7 +70,7 @@ Página de vendas **em inglês**, no molde do Swipe For Lazy (mesma ordem de se�
 
 - Pixel `2220169701931897` em **todas** as páginas do Vital: landing, 404, app (`/app-06lv6qd7v5`) e funil (`/meals-hoxtas615j`, `/pro-yh6qpypq0w`, `/offer-up-7m2kxq`, `/offer-dn-4tq8nw`).
 - Tudo sai de um arquivo só: `framers-site/vital-pixel.js` (ID do pixel, moeda e endpoint no topo). Página nova do Vital: coloque `<script src="/vital-pixel.js" defer></script>` no `<head>`.
-- Eventos: `PageView` ao abrir; `InitiateCheckout` ao clicar em qualquer link do checkout da Cakto (valor vem do `PRECO` do app.js).
+- Eventos: `PageView` ao abrir; `InitiateCheckout` ao clicar em qualquer link do checkout da Cakto (valor vem do `PRECO` do vital-config.js).
 - Cada evento vai ao pixel e à API de Conversões com o mesmo `event_id`, então a Meta conta uma vez só.
 - **API de Conversões**: função `/.netlify/functions/capi-vital`. Fica desligada (responde 503) até existir a variável **`META_VITAL_CAPI_TOKEN`** na Netlify:
   1. Gerenciador de Eventos > pixel 2220169701931897 > Configurações > API de Conversões > Gerar token de acesso.
@@ -80,3 +80,23 @@ Página de vendas **em inglês**, no molde do Swipe For Lazy (mesma ordem de se�
   - Nunca cole o token no chat nem no código.
 - A compra (`Purchase`) é da Cakto: configure o mesmo pixel nas configurações do produto lá.
 - O site de ofertas (/ofertas) continua com o pixel dele (1931454464880959) e a função `capi` (variável `META_CAPI_TOKEN`).
+
+## Quiz (durcle.com/quiz)
+
+Funil em formato de quiz, uma tela por vez, que termina na oferta. Arquivos em `framers-site/quiz/` (index.html, quiz.css, quiz.js). Preço e checkout vêm do `vital-config.js`.
+
+1. Abertura: "Stop starting your diet every Monday."
+2. Perguntas (9): objetivo (cartões com foto), idade (roleta), quantas vezes recomeçou a dieta, hora de acordar, hora de dormir, ultraprocessados por dia, copos de água, energia às 15h.
+3. "You're not alone." (passa sozinha)
+4. "This is your life in weeks": grade de 80 anos com as semanas já vividas, as perdidas em dietas (estimativa de 3 semanas por recomeço, marcada na tela) e as que ainda faltam.
+5. Número grande em tela laranja, calculado das respostas: horas de sono perdidas por ano (se dorme menos de 7 h), senão ultraprocessados por ano, senão copos de água a menos.
+6. "Here's what your routine costs you": 4 cartões com as contas (ou um ✓ quando a pessoa já está bem).
+7. "It's not your fault" (dado: ultraprocessados são mais da metade das calorias nos EUA, CDC 2025).
+8. Tabela "Vital isn't another diet app".
+9. "With more energy, what would you do first?" (várias escolhas, com fotos).
+10. "Lock it in": segurar o sol por 1,8 s para se comprometer → evento `Lead`.
+11. "Cheers to a better you" → "Building your Vital plan" (0→100% com o plano da pessoa).
+12. Oferta: plano personalizado (acordar, apagar a luz = acordar − 8 h, água, plantas, objetivo), print do app, preço e 2 botões de checkout → evento `ViewContent` ao abrir e `InitiateCheckout` no clique.
+
+Todas as contas usam só as respostas da pessoa. Não há depoimentos nem números de usuários: entram quando existirem de verdade.
+O botão voltar (do quiz e do celular) volta uma pergunta; as telas que passam sozinhas são puladas.

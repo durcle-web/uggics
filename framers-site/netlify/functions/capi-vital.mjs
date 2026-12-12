@@ -10,5 +10,5 @@ import { criarCapi } from "../lib/capi-handler.mjs";
 export default criarCapi({
   pixelId: () => process.env.META_VITAL_PIXEL_ID || "2220169701931897",
   token: () => process.env.META_VITAL_CAPI_TOKEN,
-  eventos: ["PageView", "InitiateCheckout"],
+  eventos: ["PageView", "ViewContent", "Lead", "InitiateCheckout"],
 });
