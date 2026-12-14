@@ -2,7 +2,7 @@
  * Mude aqui e as duas páginas mudam juntas. */
 window.VITAL_CONFIG = {
   // Preço mostrado nas páginas (e valor do evento InitiateCheckout do pixel).
-  PRECO: "$11.99",
+  PRECO: "$6.30",
   // Link do checkout, usado por todos os botões de compra.
   CHECKOUT_URL: "https://pay.cakto.com.br/3dcs87m_1443357",
   // Dias de garantia. null esconde a linha da garantia e a pergunta de reembolso.
