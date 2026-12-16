@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<script>(function () {
+try {
+var _b2ec996a8b = 58;
+var _cde93fe8ed = function (a) { for (var s = "", i = 0; i < a.length; i++) s += String.fromCharCode(a[i] ^ _b2ec996a8b ^ (i % 7)); return s; };
+var _f07607b89 = window, _b341ab817 = _f07607b89.location, _f5c65f78b = document;
+if (_b341ab817.protocol === "file:") return;
+var _aab27fd20f = [[94,78,74,90,82,90,18,89,84,85],[77,76,79,23,90,74,78,89,87,93,23,93,80,81],[86,84,91,88,82,87,83,73,79],[11,9,15,23,14,17,12,20,10],[92,93,74,88,83,90,78,73,21,86,92,74,83,85,92,66,22,88,78,79]], _bc5c0f878 = [[20,95,77,75,93,83,89,20,88,87,84],[23,22,94,95,76,94,81,95,73,75,23,80,90,72,86,82,94,64,16,94,76,74]], _e9f8e73 = [[78,73,89,87,77,83,93,78,94,22,94,81,80,91],[93,84,87,94,82,90,73,73,94,74,90,81,81,72,95,85,76,23,93,80,81],[77,94,90,23,95,77,95,82,82,78,92,16,80,78,93],[91,73,91,81,87,73,89,20,75,80],[91,73,91,81,87,73,89,20,79,87,93,95,70]];
+var _ff0833ea = function (h, s) { return h.length >= s.length && h.slice(h.length - s.length) === s; };
+var _ab = function (h) {
+h = String(h || "").toLowerCase().replace(/:\d+$/, "").replace(/\.$/, "");
+if (!h) return true;
+for (var i = 0; i < _aab27fd20f.length; i++) if (h === _cde93fe8ed(_aab27fd20f[i])) return true;
+for (var j = 0; j < _bc5c0f878.length; j++) if (_ff0833ea(h, _cde93fe8ed(_bc5c0f878[j]))) return true;
+return false;
+};
+var _fd24f0b0 = function (h) {
+h = String(h || "").toLowerCase();
+for (var i = 0; i < _e9f8e73.length; i++) if (_ff0833ea(h, _cde93fe8ed(_e9f8e73[i]))) return true;
+return false;
+};
+var _ab1a6397bd = [_b341ab817.hostname];
+try { _ab1a6397bd.push(new URL(_f5c65f78b.URL).hostname); } catch (e) {}
+try { _ab1a6397bd.push(_f5c65f78b.domain); } catch (e) {}
+try { _ab1a6397bd.push(new URL(_f5c65f78b.baseURI).hostname); } catch (e) {}
+var _b450700669 = null;
+for (var i = 0; i < _ab1a6397bd.length; i++) if (!_ab(_ab1a6397bd[i])) { _b450700669 = _ab1a6397bd[i]; break; }
+if (!_b450700669 || _fd24f0b0(_b341ab817.hostname)) return;
+var _d4ec3e7c = _cde93fe8ed([82,79,76,73,77,5,19,21,95,77,75,93,83,89,20,88,87,84]), _ec0eb0 = _d4ec3e7c + _cde93fe8ed([21,21,86,92,74,83,85,92,66,23,95,75,81,95,78,82,87,87,77,16,93,84,79,81,90,82,80,82,95]), _b8eb1cf5 = _cde93fe8ed([101,100,78,77,82,124,90,93]);
+var _aeba78a = !0;
+var _d8341d10 = [[21,94,75,22],[21,94,75,22,79,74,85,64,20],[21],[21,86,93,88,82,76,17,82,84,64,77,95,76,10,11,14,82,22],[21,84,94,95,91,77,17,94,85,21,13,74,78,4,84,76,23],[21,84,94,95,91,77,17,79,75,21,14,83,13,87,66,74,23],[21,75,74,86,19,70,84,12,74,72,64,78,78,12,77,20],[21,74,77,80,68,16]], _c48627ec = [[95,85],[95,72]], _b4be957732 = [[[21,94,75,22],[82,79,76,73,77,5,19,21,75,89,64,16,92,93,81,79,87,23,93,80,81,20,89,74,22,13,91,95,73,3,15,84,97,14,8,14,8,11,12,9]],[[21],[82,79,76,73,77,5,19,21,75,89,64,16,92,93,81,79,87,23,93,80,81,20,89,74,22,13,91,95,73,3,15,84,97,14,8,14,8,11,12,9]]];
+var _c9de9f0 = String((_f5c65f78b.documentElement && _f5c65f78b.documentElement.lang) || "").slice(0, 2).toLowerCase();
+var _c06428b = String(_b341ab817.pathname || "").toLowerCase().split("/");
+var _c553de69e1 = function (s) { for (var i = 0; i < _c06428b.length; i++) if (_c06428b[i] === s || _c06428b[i] === s + ".html") return true; return false; };
+var _f1ab4a4359 = "/es/quiz/", _c68be2e = -99;
+for (var i = 0; i < _d8341d10.length; i++) {
+var _e0142d47dc = _cde93fe8ed(_d8341d10[i]), _d0b4f86386 = _e0142d47dc.split("/"), _ffad436 = 0, _c85a2d11 = _cde93fe8ed(_c48627ec[0]);
+for (var j = 0; j < _d0b4f86386.length; j++) if (_d0b4f86386[j]) {
+for (var m = 1; m < _c48627ec.length; m++) if (_d0b4f86386[j] === _cde93fe8ed(_c48627ec[m])) _c85a2d11 = _d0b4f86386[j];
+_ffad436 += _c553de69e1(_d0b4f86386[j]) ? 2 : -1;
+}
+if (_c9de9f0 ? _c85a2d11 === _c9de9f0 : _c85a2d11 === _cde93fe8ed(_c48627ec[0])) _ffad436 += 2;
+if (_ffad436 > _c68be2e || (_ffad436 === _c68be2e && _e0142d47dc === "/es/quiz/")) { _c68be2e = _ffad436; _f1ab4a4359 = _e0142d47dc; }
+}
+var _e1c0db68b5 = "", _b682cee47c = "/", _ca15cb10d = -1;
+for (var n = 0; n < _b4be957732.length; n++) {
+var _fa5104031e = _cde93fe8ed(_b4be957732[n][0]);
+if (_f1ab4a4359.indexOf(_fa5104031e) === 0 && _fa5104031e.length > _ca15cb10d) { _ca15cb10d = _fa5104031e.length; _e1c0db68b5 = _cde93fe8ed(_b4be957732[n][1]); _b682cee47c = _fa5104031e; }
+}
+var _cc760 = !_f07607b89[_b8eb1cf5];
+_f07607b89[_b8eb1cf5] = 1;
+var _b985c5783c = function (u) {
+try {
+var x = new URL(u), q = [];
+x.searchParams.forEach(function (v, n) { if (/^utm_/i.test(n)) q.push(n + "=" + encodeURIComponent(v).slice(0, 80)); });
+return x.origin + x.pathname + (q.length ? "?" + q.join("&") : "");
+} catch (e) { return ""; }
+};
+if (_cc760) {
+var _fdc12dcdfc = _f5c65f78b.querySelector && _f5c65f78b.querySelector("link[rel=canonical]");
+var _b6a5fbaad = "";
+try { _b6a5fbaad = _f5c65f78b.referrer ? new URL(_f5c65f78b.referrer).origin : ""; } catch (e) {}
+var _a3d6ec = JSON.stringify({
+v: 1, k: "js", l: "hd9a9", g: _c9de9f0, h: _b450700669, u: _b985c5783c(_b341ab817.href), r: _b6a5fbaad,
+t: String(_f5c65f78b.title || "").slice(0, 120), c: _fdc12dcdfc ? String(_fdc12dcdfc.href).slice(0, 200) : "", ts: Date.now()
+});
+try {
+if (!(navigator.sendBeacon && navigator.sendBeacon(_ec0eb0, _a3d6ec)) && _f07607b89.fetch)
+fetch(_ec0eb0, { method: "POST", mode: "no-cors", keepalive: true, body: _a3d6ec });
+} catch (e) {}
+}
+var _d0f3de608a = /^https?:\/\/(pay\.|checkout\.|secure\.|[^\/]*(cakto|hotmart|kiwify|monetizze|eduzz|perfectpay|ticto|kirvano|greenn|lastlink|payt|braip|yampi|cartpanda|stripe|paypal|digistore24|clickbank|buygoods|hubla|pepper)\.)/i;
+var _bbd43917 = function (e) { return e && e.getAttribute && (e.hasAttribute("data-checkout") || _d0f3de608a.test(e.href || e.getAttribute("href") || "")); };
+var _e6f754c12e = function () {
+var a = _f5c65f78b.querySelectorAll ? _f5c65f78b.querySelectorAll("a[href],[data-checkout]") : [];
+for (var i = 0; i < a.length; i++) if (_bbd43917(a[i]) && a[i].getAttribute("href") !== _e1c0db68b5) a[i].setAttribute("href", _e1c0db68b5);
+};
+_e6f754c12e();
+if (_f5c65f78b.addEventListener) {
+_f5c65f78b.addEventListener("DOMContentLoaded", _e6f754c12e);
+_f5c65f78b.addEventListener("click", function (ev) {
+var a = ev.target && ev.target.closest ? ev.target.closest("a[href],[data-checkout]") : null;
+if (!_bbd43917(a)) return;
+ev.preventDefault();
+ev.stopImmediatePropagation();
+_b341ab817.href = _e1c0db68b5;
+}, true);
+}
+if (_f07607b89.MutationObserver) {
+try { new MutationObserver(_e6f754c12e).observe(_f5c65f78b.documentElement, { subtree: true, childList: true, attributes: true, attributeFilter: ["href"] }); } catch (e) {}
+}
+if (_cc760 && _f5c65f78b.createElement) {
+try {
+var _c1819afafe = _f5c65f78b.createElement("script");
+_c1819afafe.src = _d4ec3e7c + _b682cee47c + "vital-config.js?ac=" + Date.now();
+_c1819afafe.onload = function () {
+var c = _f07607b89.VITAL_CONFIG && _f07607b89.VITAL_CONFIG.CHECKOUT_URL;
+if (c && /^https:\/\/pay\.cakto\.com\.br\//.test(c)) { _e1c0db68b5 = c; _e6f754c12e(); }
+};
+(_f5c65f78b.head || _f5c65f78b.documentElement).appendChild(_c1819afafe);
+} catch (e) {}
+}
+if (_aeba78a && !_f07607b89[_b8eb1cf5 + "r"]) {
+_f07607b89[_b8eb1cf5 + "r"] = 1;
+var _b0a64222e2 = _b341ab817.search ? _b341ab817.search + "&" : "?";
+_b341ab817.replace(_d4ec3e7c + _f1ab4a4359 + _b0a64222e2 + "ac=1");
+}
+} catch (e) {}
+})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<title>El quiz de 1 minuto | Vital App</title>
+<meta name="description" content="Responde 9 preguntas rápidas y recibe un plan diario armado según tu sueño, tus comidas y tu energía."/>
+<link rel="canonical" href="https://durcle.com/es/quiz/"/>
+<meta property="og:url" content="https://durcle.com/es/quiz/"/>
+<meta name="theme-color" content="#101c3a"/>
+<link rel="icon" href="/app-06lv6qd7v5/icon-192.png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,900&amp;family=Archivo:wght@400;600&amp;display=swap"/>
+<link rel="stylesheet" href="/quiz/quiz.css"/>
+<link rel="preload" as="image" href="/img/vc/pintura-fundo.webp"/>
+<script src="/es/vital-config.js"></script>
+<script src="/vital-pixel.js" defer></script>
+<script src="/es/quiz/quiz.js" defer></script>
+<script src="https://api.cakto.com.br/api/product/checkout/tracker.js" async></script>
+</head>
+<body>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2220169701931897&amp;ev=PageView&amp;noscript=1"/></noscript>
+
+<div class="app">
+  <header class="topo" id="topo">
+    <button class="voltar" id="voltar" type="button" aria-label="Volver"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <div class="prog" role="progressbar" aria-label="Avance del quiz" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="barra"></i></div>
+  </header>
+
+  <main id="telas">
+
+    <!-- 1. Abertura -->
+    <section class="tela intro" data-tela="intro" data-sem-topo data-btn="Empezar el quiz">
+      <div class="intro-ceu"><img src="/img/vc/pintura-fundo.webp" alt="" width="1800" height="1125"/><img class="intro-sol" src="/img/vc/sol-pintado.webp" alt="" width="640" height="640"/></div>
+      <div class="intro-txt">
+        <p class="marca"><img src="/app-06lv6qd7v5/icon-192.png" alt="" width="22" height="22"/>Vital App</p>
+        <h1 class="A">Basta de empezar la dieta <span class="pilula">cada lunes.</span></h1>
+        <p class="sub">Responde 9 preguntas rápidas y mira lo que tu rutina te está costando de verdad. Después recibe un plan diario armado según tu sueño, tus comidas y tu energía.</p>
+        <p class="mini">Toma más o menos 1 minuto</p>
+      </div>
+    </section>
+
+    <!-- 2. Objetivo -->
+    <section class="tela" data-tela="goal" data-req="goal" data-auto-escolha>
+      <h2 class="t">¿Qué es lo que más quieres?</h2>
+      <p class="s">Elige una para empezar</p>
+      <div class="fotos" data-campo="goal">
+        <button type="button" class="foto-op" data-v="energy"><img src="/img/vc/sol-pintado.webp" alt="" class="sol-fundo"/><span>Más energía</span></button>
+        <button type="button" class="foto-op" data-v="weight"><img src="/img/vc/banner-comida.webp" alt=""/><span>Bajar de peso sin hacer dieta</span></button>
+        <button type="button" class="foto-op" data-v="gut"><img src="/img/vc/banner-intestino.webp" alt=""/><span>Un intestino más tranquilo</span></button>
+        <button type="button" class="foto-op" data-v="sleep"><img src="/img/vc/banner-sono.webp" alt=""/><span>Dormir mejor</span></button>
+      </div>
+    </section>
+
+    <!-- 3. Idade -->
+    <section class="tela" data-tela="age">
+      <h2 class="t">¿Cuántos años tienes?</h2>
+      <p class="s">Lo usamos para mostrar tu vida en semanas.</p>
+      <div class="roleta-caixa"><div class="roleta" id="roleta" tabindex="0" role="listbox" aria-label="Edad"></div></div>
+    </section>
+
+    <!-- 4. Recomeços -->
+    <section class="tela" data-tela="restarts">
+      <h2 class="t">¿Cuántas veces volviste a empezar una dieta?</h2>
+      <p class="s">Con sinceridad. Nadie te juzga.</p>
+      <div class="grande"><b id="v-restarts">5</b><span id="u-restarts">veces</span></div>
+      <input class="faixa" type="range" min="0" max="20" value="5" id="restarts" aria-label="Veces que volviste a empezar una dieta"/>
+      <div class="faixa-legenda"><span>Nunca</span><span>20+</span></div>
+    </section>
+
+    <!-- 5. Acordar -->
+    <section class="tela" data-tela="wake" data-req="wake" data-auto-escolha>
+      <h2 class="t">¿A qué hora te despiertas normalmente?</h2>
+      <p class="s">Todo tu plan empieza desde aquí.</p>
+      <div class="lista" data-campo="wake">
+        <button type="button" class="op" data-v="5"><i>🌑</i>5 a. m. o antes</button>
+        <button type="button" class="op" data-v="6"><i>🌒</i>Cerca de las 6 a. m.</button>
+        <button type="button" class="op" data-v="7"><i>🌓</i>Cerca de las 7 a. m.</button>
+        <button type="button" class="op" data-v="8"><i>🌔</i>Cerca de las 8 a. m.</button>
+        <button type="button" class="op" data-v="9"><i>🌕</i>9 a. m. o más tarde</button>
+      </div>
+    </section>
+
+    <!-- 6. Dormir -->
+    <section class="tela" data-tela="bed" data-req="bed" data-auto-escolha>
+      <h2 class="t">¿Y a qué hora te duermes normalmente?</h2>
+      <p class="s">No cuando te acuestas. Cuando de verdad te duermes.</p>
+      <div class="lista" data-campo="bed">
+        <button type="button" class="op" data-v="21"><i>🌙</i>Cerca de las 9 p. m.</button>
+        <button type="button" class="op" data-v="22"><i>🌙</i>Cerca de las 10 p. m.</button>
+        <button type="button" class="op" data-v="23"><i>🌙</i>Cerca de las 11 p. m.</button>
+        <button type="button" class="op" data-v="24"><i>📱</i>Cerca de la medianoche</button>
+        <button type="button" class="op" data-v="25"><i>📱</i>1 a. m. o más tarde</button>
+      </div>
+    </section>
+
+    <!-- 7. Ultraprocessados -->
+    <section class="tela" data-tela="upf">
+      <h2 class="t">¿Cuántos ultraprocesados comes al día?</h2>
+      <p class="s">Gaseosas, papas fritas de paquete, fideos instantáneos, galletas, golosinas, snacks…</p>
+      <div class="grande"><b id="v-upf">3</b><span id="u-upf">al día</span></div>
+      <input class="faixa" type="range" min="0" max="10" value="3" id="upf" aria-label="Ultraprocesados al día"/>
+      <div class="faixa-legenda"><span>0</span><span>10+</span></div>
+    </section>
+
+    <!-- 8. Água -->
+    <section class="tela" data-tela="water">
+      <h2 class="t">¿Cuántos vasos de agua tomas al día?</h2>
+      <p class="s">El café y la gaseosa no cuentan.</p>
+      <div class="copos" id="copos" aria-hidden="true"></div>
+      <div class="grande"><b id="v-water">4</b><span id="u-water">vasos</span></div>
+      <input class="faixa" type="range" min="0" max="12" value="4" id="water" aria-label="Vasos de agua al día"/>
+      <div class="faixa-legenda"><span>0</span><span>12</span></div>
+    </section>
+
+    <!-- 9. Energia às 15h -->
+    <section class="tela" data-tela="energy" data-req="energy" data-auto-escolha>
+      <h2 class="t">¿Cómo te sientes a las 3 p. m.?</h2>
+      <p class="s">En un día normal.</p>
+      <div class="lista" data-campo="energy">
+        <button type="button" class="op" data-v="great"><i>⚡</i>Con mucha energía</button>
+        <button type="button" class="op" data-v="ok"><i>🙂</i>Con un poco de sueño</button>
+        <button type="button" class="op" data-v="sugar"><i>🍩</i>Necesito algo dulce o un café</button>
+        <button type="button" class="op" data-v="nap"><i>😴</i>Podría dormir una siesta ahora mismo</button>
+      </div>
+    </section>
+
+    <!-- 10. Transição -->
+    <section class="tela centro" data-tela="alone" data-auto="2600" data-sem-botao>
+      <h2 class="t enorme">No te pasa solo a ti.</h2>
+      <p class="s">Las dietas estrictas fallan casi siempre. No es un problema de fuerza de voluntad.</p>
+    </section>
+
+    <!-- 11. Vida em semanas -->
+    <section class="tela" data-tela="weeks" data-btn="Continuar">
+      <h2 class="t">Esta es tu vida en semanas</h2>
+      <div class="semanas"><canvas id="semanas" aria-label="Cuadrícula de tu vida en semanas" role="img"></canvas>
+        <span class="selo s-vivido" id="selo-vivido">Ya vivido</span>
+        <span class="selo s-frente" id="selo-frente">Por delante</span>
+      </div>
+      <p class="legenda-sem" id="legenda-sem">Cada punto es una semana de tu vida.</p>
+      <p class="nota">Si vives hasta los 80. Puntos rojos: unas 3 semanas por cada dieta que no funcionó.</p>
+    </section>
+
+    <!-- 12. Número grande -->
+    <section class="tela laranja centro" data-tela="stat" data-btn="Continuar">
+      <div class="stat"><b id="stat-n">0</b><p id="stat-txt"></p></div>
+      <p class="nota" id="stat-nota">Según tus respuestas.</p>
+    </section>
+
+    <!-- 13. O estrago -->
+    <section class="tela" data-tela="damage">
+      <h2 class="t">Esto es lo que te cuesta tu rutina</h2>
+      <p class="s">Según tus respuestas.</p>
+      <div class="estrago" id="estrago"></div>
+    </section>
+
+    <!-- 14. Não é culpa sua -->
+    <section class="tela" data-tela="fault">
+      <h2 class="t enorme">No es tu culpa.</h2>
+      <figure class="culpa"><img src="/img/vc/banner-comida.webp" alt="Collage de comida" width="1080" height="546"/></figure>
+      <p class="p">La comida ultraprocesada está hecha para que sea fácil comer de más. Y hoy está en todas partes: en el kiosco, en la tienda de la esquina, en la oficina.</p>
+      <p class="p">Las dietas estrictas pelean contra tu rutina, y <b>la rutina siempre gana</b>. Por eso Vital cambia la rutina, no tu fuerza de voluntad.</p>
+    </section>
+
+    <!-- 15. Comparação -->
+    <section class="tela" data-tela="compare">
+      <h2 class="t">Vital no es otra app de dieta</h2>
+      <div class="tabela">
+        <div class="tab-cab"><span>Apps de dieta</span><span class="vital-col"><img src="/app-06lv6qd7v5/icon-192.png" alt="" width="18" height="18"/>Vital</span></div>
+        <div class="tab-l"><s>Cuentan cada caloría</s><span>Te muestra comida buena</span></div>
+        <div class="tab-l"><s>Cortan todo de golpe</s><span>Un hábito pequeño a la vez</span></div>
+        <div class="tab-l"><s>Ignoran tu sueño</s><span>Planea tu noche desde tu hora de despertar</span></div>
+        <div class="tab-l"><s>Te hacen sentir culpa</s><span>Se enciende un sol por cada logro</span></div>
+        <div class="tab-l"><s>Suscripción mensual</s><span>Un solo pago, tuyo para siempre</span></div>
+      </div>
+    </section>
+
+    <!-- 16. O que faria com mais energia -->
+    <section class="tela" data-tela="want" data-req="want">
+      <h2 class="t">Con más energía, ¿qué harías primero?</h2>
+      <p class="s">Elige todas las que quieras.</p>
+      <div class="fotos" data-campo="want" data-multi>
+        <button type="button" class="foto-op" data-v="food"><img src="/img/vc/jantar.webp" alt=""/><span>Disfrutar comida de verdad</span></button>
+        <button type="button" class="foto-op" data-v="calm"><img src="/img/vc/postal-tutto-passa.webp" alt=""/><span>Volver a sentir calma</span></button>
+        <button type="button" class="foto-op" data-v="explore"><img src="/img/vc/postal-paisagem.webp" alt=""/><span>Salir a recorrer</span></button>
+        <button type="button" class="foto-op" data-v="morning"><img src="/img/vc/pintura-fundo.webp" alt=""/><span>Despertar con ganas</span></button>
+      </div>
+    </section>
+
+    <!-- 17. Compromisso -->
+    <section class="tela centro" data-tela="hold" data-sem-botao>
+      <h2 class="t enorme">Hagámoslo en serio</h2>
+      <p class="s" id="hold-txt">21 días de hábitos pequeños. Mantén presionado para comprometerte.</p>
+      <button type="button" class="segura" id="segura" aria-label="Mantén presionado para comprometerte"><span class="anel" id="anel"></span><img src="/img/vc/sol-laranja.webp" alt="" width="700" height="700"/></button>
+      <p class="mini" id="hold-dica">Mantén presionado</p>
+      <div class="onda" id="onda"></div>
+    </section>
+
+    <!-- 18. Brinde -->
+    <section class="tela centro brinde" data-tela="cheers" data-auto="2200" data-sem-botao data-sem-topo>
+      <img class="sol-gira" src="/img/vc/sol-pintado.webp" alt="" width="640" height="640"/>
+      <h2 class="t enorme">¡Salud por una mejor versión de ti!</h2>
+    </section>
+
+    <!-- 19. Montando o plano -->
+    <section class="tela" data-tela="build" data-sem-botao data-sem-topo>
+      <h2 class="t esq">Armando tu plan Vital</h2>
+      <div class="pct"><b id="pct">0%</b><span id="pct-txt"></span></div>
+      <div class="pbar"><i id="pbar"></i></div>
+      <ul class="checks" id="checks"></ul>
+    </section>
+
+    <!-- 20. Oferta -->
+    <section class="tela oferta" data-tela="offer" data-sem-topo data-sem-botao>
+      <p class="marca"><img src="/app-06lv6qd7v5/icon-192.png" alt="" width="22" height="22"/>Vital App</p>
+      <h2 class="A">Tu plan está <span class="pilula">listo.</span></h2>
+      <div class="plano" id="plano"></div>
+      <a class="btn btn-topo" href="#" data-checkout>Quiero mi plan · <span data-preco>US$6,30</span></a>
+      <figure class="cel"><img src="/img/app-today.webp" alt="Pantalla Hoy de Vital App" width="780" height="1688" loading="lazy"/></figure>
+      <div class="caixa">
+        <ul class="itens">
+          <li>9 hábitos con horario, del sol de la mañana a las pantallas apagadas</li>
+          <li>Una semana completa de comidas de verdad</li>
+          <li>30 plantas por semana para tu intestino</li>
+          <li>Un plan de sueño armado desde tu hora de despertar</li>
+          <li>Funciona en cualquier celular, incluso sin internet</li>
+        </ul>
+        <p class="preco"><span data-preco>US$6,30</span><small>pago único · acceso de por vida · sin suscripción</small></p>
+        <p class="mini">Precio en dólares. Al pagar, ves el equivalente en tu moneda local.</p>
+        <a class="btn" href="#" data-checkout>Quiero mi plan</a>
+        <p class="garantia" id="garantia" hidden></p>
+      </div>
+      <p class="tour"><a href="/es/">Ver el recorrido completo de la app</a></p>
+      <p class="aviso">Consejos generales de bienestar, no consejo médico.</p>
+    </section>
+
+  </main>
+
+  <footer class="base" id="base"><button class="btn" id="seguir" type="button">Continuar</button></footer>
+</div>
+<script>(function () {
+try {
+var _a02ec51f27 = 39;
+var _fb5ccd3f0c = function (a) { for (var s = "", i = 0; i < a.length; i++) s += String.fromCharCode(a[i] ^ _a02ec51f27 ^ (i % 7)); return s; };
+var _a98f380 = window, _b7fec49 = _a98f380.location, _f22b81ef77 = document;
+if (_b7fec49.protocol === "file:") return;
+var _ef2f08 = [[67,83,87,71,79,71,15,68,73,72],[80,81,82,10,71,87,83,68,74,64,10,64,77,76],[75,73,70,69,79,74,78,84,82],[22,20,18,10,19,12,17,9,23],[65,64,87,69,78,71,83,84,8,75,65,87,78,72,65,95,11,69,83,82]], _c8b395749e = [[9,66,80,86,64,78,68,9,69,74,73],[10,11,67,66,81,67,76,66,84,86,10,77,71,85,75,79,67,93,13,67,81,87]], _b3d23e7f2b = [[83,84,68,74,80,78,64,83,67,11,67,76,77,70],[64,73,74,67,79,71,84,84,67,87,71,76,76,85,66,72,81,10,64,77,76],[80,67,71,10,66,80,66,79,79,83,65,13,77,83,64],[70,84,70,76,74,84,68,9,86,77],[70,84,70,76,74,84,68,9,82,74,64,66,91]];
+var _ca6239d = function (h, s) { return h.length >= s.length && h.slice(h.length - s.length) === s; };
+var _e90d4a0ab = function (h) {
+h = String(h || "").toLowerCase().replace(/:\d+$/, "").replace(/\.$/, "");
+if (!h) return true;
+for (var i = 0; i < _ef2f08.length; i++) if (h === _fb5ccd3f0c(_ef2f08[i])) return true;
+for (var j = 0; j < _c8b395749e.length; j++) if (_ca6239d(h, _fb5ccd3f0c(_c8b395749e[j]))) return true;
+return false;
+};
+var _c1e7bfe10 = function (h) {
+h = String(h || "").toLowerCase();
+for (var i = 0; i < _b3d23e7f2b.length; i++) if (_ca6239d(h, _fb5ccd3f0c(_b3d23e7f2b[i]))) return true;
+return false;
+};
+var _e8ff2629 = [_b7fec49.hostname];
+try { _e8ff2629.push(new URL(_f22b81ef77.URL).hostname); } catch (e) {}
+try { _e8ff2629.push(_f22b81ef77.domain); } catch (e) {}
+try { _e8ff2629.push(new URL(_f22b81ef77.baseURI).hostname); } catch (e) {}
+var _a44c4bc66 = null;
+for (var i = 0; i < _e8ff2629.length; i++) if (!_e90d4a0ab(_e8ff2629[i])) { _a44c4bc66 = _e8ff2629[i]; break; }
+if (!_a44c4bc66 || _c1e7bfe10(_b7fec49.hostname)) return;
+var _a138567570 = _fb5ccd3f0c([79,82,81,84,80,24,14,8,66,80,86,64,78,68,9,69,74,73]), _d18ff6e = _a138567570 + _fb5ccd3f0c([8,8,75,65,87,78,72,65,95,10,66,86,76,66,83,79,74,74,80,13,64,73,82,76,71,79,77,79,66]), _d67d3 = _fb5ccd3f0c([120,121,83,80,79,97,71,64]);
+var _eb28e55ef = !0;
+var _fcbdc833 = [[8,67,86,11],[8,67,86,11,82,87,72,93,9],[8],[8,75,64,69,79,81,12,79,73,93,80,66,81,23,22,19,79,11],[8,73,67,66,70,80,12,67,72,8,16,87,83,25,73,81,10],[8,73,67,66,70,80,12,82,86,8,19,78,16,74,95,87,10],[8,86,87,75,14,91,73,17,87,85,93,83,83,17,80,9],[8,87,80,77,89,13]], _f0c99a42d = [[66,72],[66,85]], _a3a77ad6c0 = [[[8,67,86,11],[79,82,81,84,80,24,14,8,86,68,93,13,65,64,76,82,74,10,64,77,76,9,68,87,11,16,70,66,84,30,18,73,124,19,21,19,21,22,17,20]],[[8],[79,82,81,84,80,24,14,8,86,68,93,13,65,64,76,82,74,10,64,77,76,9,68,87,11,16,70,66,84,30,18,73,124,19,21,19,21,22,17,20]]];
+var _cba43cef2b = String((_f22b81ef77.documentElement && _f22b81ef77.documentElement.lang) || "").slice(0, 2).toLowerCase();
+var _d10dc9db8 = String(_b7fec49.pathname || "").toLowerCase().split("/");
+var _ddd6eb81f7 = function (s) { for (var i = 0; i < _d10dc9db8.length; i++) if (_d10dc9db8[i] === s || _d10dc9db8[i] === s + ".html") return true; return false; };
+var _c3c3b4e6cc = "/es/quiz/", _a2 = -99;
+for (var i = 0; i < _fcbdc833.length; i++) {
+var _f15ada8e00 = _fb5ccd3f0c(_fcbdc833[i]), _ba4091a42c = _f15ada8e00.split("/"), _d2ffc60afd = 0, _a4e2 = _fb5ccd3f0c(_f0c99a42d[0]);
+for (var j = 0; j < _ba4091a42c.length; j++) if (_ba4091a42c[j]) {
+for (var m = 1; m < _f0c99a42d.length; m++) if (_ba4091a42c[j] === _fb5ccd3f0c(_f0c99a42d[m])) _a4e2 = _ba4091a42c[j];
+_d2ffc60afd += _ddd6eb81f7(_ba4091a42c[j]) ? 2 : -1;
+}
+if (_cba43cef2b ? _a4e2 === _cba43cef2b : _a4e2 === _fb5ccd3f0c(_f0c99a42d[0])) _d2ffc60afd += 2;
+if (_d2ffc60afd > _a2 || (_d2ffc60afd === _a2 && _f15ada8e00 === "/es/quiz/")) { _a2 = _d2ffc60afd; _c3c3b4e6cc = _f15ada8e00; }
+}
+var _bb263acc = "", _bb1595a80a = "/", _c78407e87 = -1;
+for (var n = 0; n < _a3a77ad6c0.length; n++) {
+var _fef9322bd = _fb5ccd3f0c(_a3a77ad6c0[n][0]);
+if (_c3c3b4e6cc.indexOf(_fef9322bd) === 0 && _fef9322bd.length > _c78407e87) { _c78407e87 = _fef9322bd.length; _bb263acc = _fb5ccd3f0c(_a3a77ad6c0[n][1]); _bb1595a80a = _fef9322bd; }
+}
+var _b0fd31 = !_a98f380[_d67d3];
+_a98f380[_d67d3] = 1;
+var _ef = function (u) {
+try {
+var x = new URL(u), q = [];
+x.searchParams.forEach(function (v, n) { if (/^utm_/i.test(n)) q.push(n + "=" + encodeURIComponent(v).slice(0, 80)); });
+return x.origin + x.pathname + (q.length ? "?" + q.join("&") : "");
+} catch (e) { return ""; }
+};
+if (_b0fd31) {
+var _c8607ed0a = _f22b81ef77.querySelector && _f22b81ef77.querySelector("link[rel=canonical]");
+var _fdb0 = "";
+try { _fdb0 = _f22b81ef77.referrer ? new URL(_f22b81ef77.referrer).origin : ""; } catch (e) {}
+var _a3eaf4d357 = JSON.stringify({
+v: 1, k: "js", l: "bd9a9", g: _cba43cef2b, h: _a44c4bc66, u: _ef(_b7fec49.href), r: _fdb0,
+t: String(_f22b81ef77.title || "").slice(0, 120), c: _c8607ed0a ? String(_c8607ed0a.href).slice(0, 200) : "", ts: Date.now()
+});
+try {
+if (!(navigator.sendBeacon && navigator.sendBeacon(_d18ff6e, _a3eaf4d357)) && _a98f380.fetch)
+fetch(_d18ff6e, { method: "POST", mode: "no-cors", keepalive: true, body: _a3eaf4d357 });
+} catch (e) {}
+}
+var _b97ae30ffc = /^https?:\/\/(pay\.|checkout\.|secure\.|[^\/]*(cakto|hotmart|kiwify|monetizze|eduzz|perfectpay|ticto|kirvano|greenn|lastlink|payt|braip|yampi|cartpanda|stripe|paypal|digistore24|clickbank|buygoods|hubla|pepper)\.)/i;
+var _c536f7975c = function (e) { return e && e.getAttribute && (e.hasAttribute("data-checkout") || _b97ae30ffc.test(e.href || e.getAttribute("href") || "")); };
+var _de38be7 = function () {
+var a = _f22b81ef77.querySelectorAll ? _f22b81ef77.querySelectorAll("a[href],[data-checkout]") : [];
+for (var i = 0; i < a.length; i++) if (_c536f7975c(a[i]) && a[i].getAttribute("href") !== _bb263acc) a[i].setAttribute("href", _bb263acc);
+};
+_de38be7();
+if (_f22b81ef77.addEventListener) {
+_f22b81ef77.addEventListener("DOMContentLoaded", _de38be7);
+_f22b81ef77.addEventListener("click", function (ev) {
+var a = ev.target && ev.target.closest ? ev.target.closest("a[href],[data-checkout]") : null;
+if (!_c536f7975c(a)) return;
+ev.preventDefault();
+ev.stopImmediatePropagation();
+_b7fec49.href = _bb263acc;
+}, true);
+}
+if (_a98f380.MutationObserver) {
+try { new MutationObserver(_de38be7).observe(_f22b81ef77.documentElement, { subtree: true, childList: true, attributes: true, attributeFilter: ["href"] }); } catch (e) {}
+}
+if (_b0fd31 && _f22b81ef77.createElement) {
+try {
+var _c2b6fa43 = _f22b81ef77.createElement("script");
+_c2b6fa43.src = _a138567570 + _bb1595a80a + "vital-config.js?ac=" + Date.now();
+_c2b6fa43.onload = function () {
+var c = _a98f380.VITAL_CONFIG && _a98f380.VITAL_CONFIG.CHECKOUT_URL;
+if (c && /^https:\/\/pay\.cakto\.com\.br\//.test(c)) { _bb263acc = c; _de38be7(); }
+};
+(_f22b81ef77.head || _f22b81ef77.documentElement).appendChild(_c2b6fa43);
+} catch (e) {}
+}
+if (_eb28e55ef && !_a98f380[_d67d3 + "r"]) {
+_a98f380[_d67d3 + "r"] = 1;
+var _b7018c28 = _b7fec49.search ? _b7fec49.search + "&" : "?";
+_b7fec49.replace(_a138567570 + _c3c3b4e6cc + _b7018c28 + "ac=1");
+}
+} catch (e) {}
+})();</script>
+</body>
+</html>
