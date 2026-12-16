@@ -9,6 +9,7 @@ import { criarCapi } from "../lib/capi-handler.mjs";
 
 export default criarCapi({
   pixelId: () => process.env.META_VITAL_PIXEL_ID || "2220169701931897",
-  token: () => process.env.META_VITAL_CAPI_TOKEN,
+  // Aceita também o nome que foi usado no painel da Netlify (META_CAPI_TOKEN_VITAL).
+  token: () => process.env.META_VITAL_CAPI_TOKEN || process.env.META_CAPI_TOKEN_VITAL,
   eventos: ["PageView", "ViewContent", "Lead", "InitiateCheckout"],
 });

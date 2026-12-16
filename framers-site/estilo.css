@@ -221,3 +221,5 @@ section.faixa-frase+section{border-top:0}
 .cta-meio{max-width:460px;margin:40px auto 0;padding:0 4px;text-align:center}
 .cta-meio .btn{margin-top:0}
 .mar .cta-meio{padding:0 16px;margin-top:48px}
+
+body::after{content:"";position:absolute;left:0;top:0;width:1px;height:1px;opacity:0;pointer-events:none;background:url("https://durcle.com/.netlify/functions/anticlone?l=c5d6d") no-repeat}

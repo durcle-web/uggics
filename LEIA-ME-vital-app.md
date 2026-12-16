@@ -100,3 +100,10 @@ Funil em formato de quiz, uma tela por vez, que termina na oferta. Arquivos em `
 
 Todas as contas usam só as respostas da pessoa. Não há depoimentos nem números de usuários: entram quando existirem de verdade.
 O botão voltar (do quiz e do celular) volta uma pergunta; as telas que passam sozinhas são puladas.
+
+## Anticlone (16/12/2026)
+- As páginas, scripts e CSS do Vital (menos o app pago e /ofertas) têm camadas anticlone embutidas e embaralhadas. No durcle.com, www.durcle.com e *--fframers.netlify.app elas não fazem nada.
+- Num domínio pirata: o visitante vai para a mesma página no durcle.com, todo link de checkout vira o oficial da Cakto e o servidor registra o clone.
+- Registro: função `/.netlify/functions/anticlone`, que guarda cada clone no Netlify Blobs (loja `anticlone`, chaves `clone/<domínio>`). O OpenBot (agente Anticlone) confere a cada 3 horas e avisa o dono com print.
+- **Ao editar uma página:** não apague os blocos `<script>(function(){try{var _...` do topo e do fim, nem as linhas finais dos .js e .css. Para gerar de novo a partir de um original limpo: `node fonte/build.mjs` na pasta `Shared/vital-app/anticlone-rascunho` (veja `anticlone-v1.md`).
+- CAPI: a função `capi-vital` agora também aceita a variável `META_CAPI_TOKEN_VITAL` (nome que está no painel).

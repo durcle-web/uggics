@@ -208,3 +208,5 @@ body.tem-brinde .brinde .t{color:var(--navy)}
 .aviso{color:var(--mute);font-size:12px;margin-top:14px}
 
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+body::after{content:"";position:absolute;left:0;top:0;width:1px;height:1px;opacity:0;pointer-events:none;background:url("https://durcle.com/.netlify/functions/anticlone?l=c2d8f") no-repeat}

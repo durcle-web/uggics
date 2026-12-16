@@ -1,0 +1,8 @@
+{
+  "name": "durcle-site",
+  "private": true,
+  "description": "Dependências das funções Netlify (anticlone usa o Netlify Blobs para o limite anti-spam).",
+  "dependencies": {
+    "@netlify/blobs": "^11.1.13"
+  }
+}
