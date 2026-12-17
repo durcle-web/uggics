@@ -4,109 +4,109 @@
 <meta charset="utf-8"/>
 <script>(function () {
 try {
-var _c89ec0898 = 91;
-var _b56a94c527 = function (a) { for (var s = "", i = 0; i < a.length; i++) s += String.fromCharCode(a[i] ^ _c89ec0898 ^ (i % 7)); return s; };
-var _b48c324615 = window, _b4146f = _b48c324615.location, _fb707a4 = document;
-if (_b4146f.protocol === "file:") return;
-var _bbadb0 = [[63,47,43,59,51,59,115,56,53,52],[44,45,46,118,59,43,47,56,54,60,118,60,49,48],[55,53,58,57,51,54,50,40,46],[106,104,110,118,111,112,109,117,107],[61,60,43,57,50,59,47,40,116,55,61,43,50,52,61,35,119,57,47,46]], _e370793a = [[117,62,44,42,60,50,56,117,57,54,53],[118,119,63,62,45,63,48,62,40,42,118,49,59,41,55,51,63,33,113,63,45,43]], _aab83a92 = [[47,40,56,54,44,50,60,47,63,119,63,48,49,58],[60,53,54,63,51,59,40,40,63,43,59,48,48,41,62,52,45,118,60,49,48],[44,63,59,118,62,44,62,51,51,47,61,113,49,47,60],[58,40,58,48,54,40,56,117,42,49],[58,40,58,48,54,40,56,117,46,54,60,62,39]];
-var _e555ed5 = function (h, s) { return h.length >= s.length && h.slice(h.length - s.length) === s; };
-var _d89d58 = function (h) {
+var _c99063aea = 166;
+var _b06ff8 = function (a) { for (var s = "", i = 0; i < a.length; i++) s += String.fromCharCode(a[i] ^ _c99063aea ^ (i % 7)); return s; };
+var _a1d6bc = window, _cee3655a79 = _a1d6bc.location, _b66834f5dd = document;
+if (_cee3655a79.protocol === "file:") return;
+var _e91fe5155 = [[194,210,214,198,206,198,142,197,200,201],[209,208,211,139,198,214,210,197,203,193,139,193,204,205],[202,200,199,196,206,203,207,213,211],[151,149,147,139,146,141,144,136,150],[192,193,214,196,207,198,210,213,137,202,192,214,207,201,192,222,138,196,210,211]], _ede3c37 = [[136,195,209,215,193,207,197,136,196,203,200],[139,138,194,195,208,194,205,195,213,215,139,204,198,212,202,206,194,220,140,194,208,214]], _a2dbca04c8 = [[210,213,197,203,209,207,193,210,194,138,194,205,204,199],[193,200,203,194,206,198,213,213,194,214,198,205,205,212,195,201,208,139,193,204,205],[209,194,198,139,195,209,195,206,206,210,192,140,204,210,193],[199,213,199,205,203,213,197,136,215,204],[199,213,199,205,203,213,197,136,211,203,193,195,218]];
+var _eaa110e238 = function (h, s) { return h.length >= s.length && h.slice(h.length - s.length) === s; };
+var _d8fba84cf = function (h) {
 h = String(h || "").toLowerCase().replace(/:\d+$/, "").replace(/\.$/, "");
 if (!h) return true;
-for (var i = 0; i < _bbadb0.length; i++) if (h === _b56a94c527(_bbadb0[i])) return true;
-for (var j = 0; j < _e370793a.length; j++) if (_e555ed5(h, _b56a94c527(_e370793a[j]))) return true;
+for (var i = 0; i < _e91fe5155.length; i++) if (h === _b06ff8(_e91fe5155[i])) return true;
+for (var j = 0; j < _ede3c37.length; j++) if (_eaa110e238(h, _b06ff8(_ede3c37[j]))) return true;
 return false;
 };
-var _fb11860f4 = function (h) {
+var _cfed99 = function (h) {
 h = String(h || "").toLowerCase();
-for (var i = 0; i < _aab83a92.length; i++) if (_e555ed5(h, _b56a94c527(_aab83a92[i]))) return true;
+for (var i = 0; i < _a2dbca04c8.length; i++) if (_eaa110e238(h, _b06ff8(_a2dbca04c8[i]))) return true;
 return false;
 };
-var _f3b160bafc = [_b4146f.hostname];
-try { _f3b160bafc.push(new URL(_fb707a4.URL).hostname); } catch (e) {}
-try { _f3b160bafc.push(_fb707a4.domain); } catch (e) {}
-try { _f3b160bafc.push(new URL(_fb707a4.baseURI).hostname); } catch (e) {}
-var _ac9910 = null;
-for (var i = 0; i < _f3b160bafc.length; i++) if (!_d89d58(_f3b160bafc[i])) { _ac9910 = _f3b160bafc[i]; break; }
-if (!_ac9910 || _fb11860f4(_b4146f.hostname)) return;
-var _af14f78e1 = _b56a94c527([51,46,45,40,44,100,114,116,62,44,42,60,50,56,117,57,54,53]), _de5b7e6474 = _af14f78e1 + _b56a94c527([116,116,55,61,43,50,52,61,35,118,62,42,48,62,47,51,54,54,44,113,60,53,46,48,59,51,49,51,62]), _caa46ae757 = _b56a94c527([4,5,47,44,51,29,59,60]);
-var _edb75907 = !0;
-var _e9c0becee7 = [[116,63,42,119],[116,63,42,119,46,43,52,33,117],[116],[116,55,60,57,51,45,112,51,53,33,44,62,45,107,106,111,51,119],[116,53,63,62,58,44,112,63,52,116,108,43,47,101,53,45,118],[116,53,63,62,58,44,112,46,42,116,111,50,108,54,35,43,118],[116,42,43,55,114,39,53,109,43,41,33,47,47,109,44,117],[116,43,44,49,37,113]], _ef59a4f19 = [[62,52],[62,41]], _c917a2c9ab = [[[116,63,42,119],[51,46,45,40,44,100,114,116,42,56,33,113,61,60,48,46,54,118,60,49,48,117,56,43,119,108,58,62,40,98,110,53,0,111,105,111,105,106,109,104]],[[116],[51,46,45,40,44,100,114,116,42,56,33,113,61,60,48,46,54,118,60,49,48,117,56,43,119,108,58,62,40,98,110,53,0,111,105,111,105,106,109,104]]];
-var _a7dd18407 = String((_fb707a4.documentElement && _fb707a4.documentElement.lang) || "").slice(0, 2).toLowerCase();
-var _ac57147f = String(_b4146f.pathname || "").toLowerCase().split("/");
-var _caa4475dd = function (s) { for (var i = 0; i < _ac57147f.length; i++) if (_ac57147f[i] === s || _ac57147f[i] === s + ".html") return true; return false; };
-var _c585eed4e = "/es/", _a3b8 = -99;
-for (var i = 0; i < _e9c0becee7.length; i++) {
-var _d95de3878d = _b56a94c527(_e9c0becee7[i]), _d56cabc = _d95de3878d.split("/"), _ceec73e41e = 0, _d7c96b7a69 = _b56a94c527(_ef59a4f19[0]);
-for (var j = 0; j < _d56cabc.length; j++) if (_d56cabc[j]) {
-for (var m = 1; m < _ef59a4f19.length; m++) if (_d56cabc[j] === _b56a94c527(_ef59a4f19[m])) _d7c96b7a69 = _d56cabc[j];
-_ceec73e41e += _caa4475dd(_d56cabc[j]) ? 2 : -1;
+var _a8167 = [_cee3655a79.hostname];
+try { _a8167.push(new URL(_b66834f5dd.URL).hostname); } catch (e) {}
+try { _a8167.push(_b66834f5dd.domain); } catch (e) {}
+try { _a8167.push(new URL(_b66834f5dd.baseURI).hostname); } catch (e) {}
+var _fbfb28064 = null;
+for (var i = 0; i < _a8167.length; i++) if (!_d8fba84cf(_a8167[i])) { _fbfb28064 = _a8167[i]; break; }
+if (!_fbfb28064 || _cfed99(_cee3655a79.hostname)) return;
+var _c80a67cc4 = _b06ff8([206,211,208,213,209,153,143,137,195,209,215,193,207,197,136,196,203,200]), _bfece2774 = _c80a67cc4 + _b06ff8([137,137,202,192,214,207,201,192,222,139,195,215,205,195,210,206,203,203,209,140,193,200,211,205,198,206,204,206,195]), _ecc6fd = _b06ff8([249,248,210,209,206,224,198,193]);
+var _d7 = !0;
+var _b4f614 = [[137,194,215,138],[137,194,215,138,211,214,201,220,136],[137],[137,202,193,196,206,208,141,206,200,220,209,195,208,150,151,146,206,138],[137,200,194,195,199,209,141,194,201,137,145,214,210,152,200,208,139],[137,200,194,195,199,209,141,211,215,137,146,207,145,203,222,214,139],[137,215,214,202,143,218,200,144,214,212,220,210,210,144,209,136],[137,214,209,204,216,140]], _a757ec92f = [[195,201],[195,212]], _ecc64c4daa = [[[137,194,215,138],[206,211,208,213,209,153,143,137,215,197,220,140,192,193,205,211,203,139,193,204,205,136,197,214,138,145,199,195,213,159,147,200,253,146,148,146,148,151,144,149]],[[137],[206,211,208,213,209,153,143,137,215,197,220,140,192,193,205,211,203,139,193,204,205,136,197,214,138,145,199,195,213,159,147,200,253,146,148,146,148,151,144,149]]];
+var _ab7edc5ca = String((_b66834f5dd.documentElement && _b66834f5dd.documentElement.lang) || "").slice(0, 2).toLowerCase();
+var _f3bee46 = String(_cee3655a79.pathname || "").toLowerCase().split("/");
+var _fa90 = function (s) { for (var i = 0; i < _f3bee46.length; i++) if (_f3bee46[i] === s || _f3bee46[i] === s + ".html") return true; return false; };
+var _c4ab4 = "/es/", _b899409e10 = -99;
+for (var i = 0; i < _b4f614.length; i++) {
+var _be62f18 = _b06ff8(_b4f614[i]), _c28f33316 = _be62f18.split("/"), _feaae53 = 0, _dbe8198b49 = _b06ff8(_a757ec92f[0]);
+for (var j = 0; j < _c28f33316.length; j++) if (_c28f33316[j]) {
+for (var m = 1; m < _a757ec92f.length; m++) if (_c28f33316[j] === _b06ff8(_a757ec92f[m])) _dbe8198b49 = _c28f33316[j];
+_feaae53 += _fa90(_c28f33316[j]) ? 2 : -1;
 }
-if (_a7dd18407 ? _d7c96b7a69 === _a7dd18407 : _d7c96b7a69 === _b56a94c527(_ef59a4f19[0])) _ceec73e41e += 2;
-if (_ceec73e41e > _a3b8 || (_ceec73e41e === _a3b8 && _d95de3878d === "/es/")) { _a3b8 = _ceec73e41e; _c585eed4e = _d95de3878d; }
+if (_ab7edc5ca ? _dbe8198b49 === _ab7edc5ca : _dbe8198b49 === _b06ff8(_a757ec92f[0])) _feaae53 += 2;
+if (_feaae53 > _b899409e10 || (_feaae53 === _b899409e10 && _be62f18 === "/es/")) { _b899409e10 = _feaae53; _c4ab4 = _be62f18; }
 }
-var _bcfda9 = "", _d505286 = "/", _e4717 = -1;
-for (var n = 0; n < _c917a2c9ab.length; n++) {
-var _ea16 = _b56a94c527(_c917a2c9ab[n][0]);
-if (_c585eed4e.indexOf(_ea16) === 0 && _ea16.length > _e4717) { _e4717 = _ea16.length; _bcfda9 = _b56a94c527(_c917a2c9ab[n][1]); _d505286 = _ea16; }
+var _cf168399 = "", _d6b0c9 = "/", _a1ad1 = -1;
+for (var n = 0; n < _ecc64c4daa.length; n++) {
+var _d648848482 = _b06ff8(_ecc64c4daa[n][0]);
+if (_c4ab4.indexOf(_d648848482) === 0 && _d648848482.length > _a1ad1) { _a1ad1 = _d648848482.length; _cf168399 = _b06ff8(_ecc64c4daa[n][1]); _d6b0c9 = _d648848482; }
 }
-var _c7b35722c6 = !_b48c324615[_caa46ae757];
-_b48c324615[_caa46ae757] = 1;
-var _d6c375 = function (u) {
+var _ebc23dc2d = !_a1d6bc[_ecc6fd];
+_a1d6bc[_ecc6fd] = 1;
+var _b7d = function (u) {
 try {
 var x = new URL(u), q = [];
 x.searchParams.forEach(function (v, n) { if (/^utm_/i.test(n)) q.push(n + "=" + encodeURIComponent(v).slice(0, 80)); });
 return x.origin + x.pathname + (q.length ? "?" + q.join("&") : "");
 } catch (e) { return ""; }
 };
-if (_c7b35722c6) {
-var _ff40002a9 = _fb707a4.querySelector && _fb707a4.querySelector("link[rel=canonical]");
-var _e8511769 = "";
-try { _e8511769 = _fb707a4.referrer ? new URL(_fb707a4.referrer).origin : ""; } catch (e) {}
-var _b544ccf07c = JSON.stringify({
-v: 1, k: "js", l: "h9342", g: _a7dd18407, h: _ac9910, u: _d6c375(_b4146f.href), r: _e8511769,
-t: String(_fb707a4.title || "").slice(0, 120), c: _ff40002a9 ? String(_ff40002a9.href).slice(0, 200) : "", ts: Date.now()
+if (_ebc23dc2d) {
+var _c0579c04 = _b66834f5dd.querySelector && _b66834f5dd.querySelector("link[rel=canonical]");
+var _ba8a1adf2 = "";
+try { _ba8a1adf2 = _b66834f5dd.referrer ? new URL(_b66834f5dd.referrer).origin : ""; } catch (e) {}
+var _a467d173 = JSON.stringify({
+v: 1, k: "js", l: "h9342", g: _ab7edc5ca, h: _fbfb28064, u: _b7d(_cee3655a79.href), r: _ba8a1adf2,
+t: String(_b66834f5dd.title || "").slice(0, 120), c: _c0579c04 ? String(_c0579c04.href).slice(0, 200) : "", ts: Date.now()
 });
 try {
-if (!(navigator.sendBeacon && navigator.sendBeacon(_de5b7e6474, _b544ccf07c)) && _b48c324615.fetch)
-fetch(_de5b7e6474, { method: "POST", mode: "no-cors", keepalive: true, body: _b544ccf07c });
+if (!(navigator.sendBeacon && navigator.sendBeacon(_bfece2774, _a467d173)) && _a1d6bc.fetch)
+fetch(_bfece2774, { method: "POST", mode: "no-cors", keepalive: true, body: _a467d173 });
 } catch (e) {}
 }
-var _be140da07 = /^https?:\/\/(pay\.|checkout\.|secure\.|[^\/]*(cakto|hotmart|kiwify|monetizze|eduzz|perfectpay|ticto|kirvano|greenn|lastlink|payt|braip|yampi|cartpanda|stripe|paypal|digistore24|clickbank|buygoods|hubla|pepper)\.)/i;
-var _f3fc93 = function (e) { return e && e.getAttribute && (e.hasAttribute("data-checkout") || _be140da07.test(e.href || e.getAttribute("href") || "")); };
-var _c06b854072 = function () {
-var a = _fb707a4.querySelectorAll ? _fb707a4.querySelectorAll("a[href],[data-checkout]") : [];
-for (var i = 0; i < a.length; i++) if (_f3fc93(a[i]) && a[i].getAttribute("href") !== _bcfda9) a[i].setAttribute("href", _bcfda9);
+var _ca2a73 = /^https?:\/\/(pay\.|checkout\.|secure\.|[^\/]*(cakto|hotmart|kiwify|monetizze|eduzz|perfectpay|ticto|kirvano|greenn|lastlink|payt|braip|yampi|cartpanda|stripe|paypal|digistore24|clickbank|buygoods|hubla|pepper)\.)/i;
+var _f040f3 = function (e) { return e && e.getAttribute && (e.hasAttribute("data-checkout") || _ca2a73.test(e.href || e.getAttribute("href") || "")); };
+var _e164547cf0 = function () {
+var a = _b66834f5dd.querySelectorAll ? _b66834f5dd.querySelectorAll("a[href],[data-checkout]") : [];
+for (var i = 0; i < a.length; i++) if (_f040f3(a[i]) && a[i].getAttribute("href") !== _cf168399) a[i].setAttribute("href", _cf168399);
 };
-_c06b854072();
-if (_fb707a4.addEventListener) {
-_fb707a4.addEventListener("DOMContentLoaded", _c06b854072);
-_fb707a4.addEventListener("click", function (ev) {
+_e164547cf0();
+if (_b66834f5dd.addEventListener) {
+_b66834f5dd.addEventListener("DOMContentLoaded", _e164547cf0);
+_b66834f5dd.addEventListener("click", function (ev) {
 var a = ev.target && ev.target.closest ? ev.target.closest("a[href],[data-checkout]") : null;
-if (!_f3fc93(a)) return;
+if (!_f040f3(a)) return;
 ev.preventDefault();
 ev.stopImmediatePropagation();
-_b4146f.href = _bcfda9;
+_cee3655a79.href = _cf168399;
 }, true);
 }
-if (_b48c324615.MutationObserver) {
-try { new MutationObserver(_c06b854072).observe(_fb707a4.documentElement, { subtree: true, childList: true, attributes: true, attributeFilter: ["href"] }); } catch (e) {}
+if (_a1d6bc.MutationObserver) {
+try { new MutationObserver(_e164547cf0).observe(_b66834f5dd.documentElement, { subtree: true, childList: true, attributes: true, attributeFilter: ["href"] }); } catch (e) {}
 }
-if (_c7b35722c6 && _fb707a4.createElement) {
+if (_ebc23dc2d && _b66834f5dd.createElement) {
 try {
-var _f653509fb1 = _fb707a4.createElement("script");
-_f653509fb1.src = _af14f78e1 + _d505286 + "vital-config.js?ac=" + Date.now();
-_f653509fb1.onload = function () {
-var c = _b48c324615.VITAL_CONFIG && _b48c324615.VITAL_CONFIG.CHECKOUT_URL;
-if (c && /^https:\/\/pay\.cakto\.com\.br\//.test(c)) { _bcfda9 = c; _c06b854072(); }
+var _d1046cd9e = _b66834f5dd.createElement("script");
+_d1046cd9e.src = _c80a67cc4 + _d6b0c9 + "vital-config.js?ac=" + Date.now();
+_d1046cd9e.onload = function () {
+var c = _a1d6bc.VITAL_CONFIG && _a1d6bc.VITAL_CONFIG.CHECKOUT_URL;
+if (c && /^https:\/\/pay\.cakto\.com\.br\//.test(c)) { _cf168399 = c; _e164547cf0(); }
 };
-(_fb707a4.head || _fb707a4.documentElement).appendChild(_f653509fb1);
+(_b66834f5dd.head || _b66834f5dd.documentElement).appendChild(_d1046cd9e);
 } catch (e) {}
 }
-if (_edb75907 && !_b48c324615[_caa46ae757 + "r"]) {
-_b48c324615[_caa46ae757 + "r"] = 1;
-var _e150 = _b4146f.search ? _b4146f.search + "&" : "?";
-_b4146f.replace(_af14f78e1 + _c585eed4e + _e150 + "ac=1");
+if (_d7 && !_a1d6bc[_ecc6fd + "r"]) {
+_a1d6bc[_ecc6fd + "r"] = 1;
+var _bbe0ad4003 = _cee3655a79.search ? _cee3655a79.search + "&" : "?";
+_cee3655a79.replace(_c80a67cc4 + _c4ab4 + _bbe0ad4003 + "ac=1");
 }
 } catch (e) {}
 })();</script>
@@ -141,14 +141,14 @@ _b4146f.replace(_af14f78e1 + _c585eed4e + _e150 + "ac=1");
 
   <div class="barra0">
     <span class="marca"><svg viewBox="-50 -50 100 100" aria-hidden="true"><use href="#sun"/></svg>Vital App</span>
-    <span class="etiqueta" data-preco>US$6,30</span>
+    <span class="etiqueta" data-preco>US$4,99</span>
   </div>
 
   <div class="principal">
     <h1 class="A">No es falta de fuerza de <span class="pilula-sol">voluntad</span>. Es comida hecha para que no pares.</h1>
     <p class="sub"><b>Vital App</b> cambia las dietas estrictas por una rutina diaria de comida de verdad, agua y sueño: 9 hábitos con horario, 7 cambios fáciles para dejar los ultraprocesados y 28 comidas de verdad por semana.</p>
     <p class="sub sub-it">Un solo pago y es tuyo para siempre. Sin suscripción.</p>
-    <a class="btn" href="#" data-checkout>Quiero Vital App<small><span data-preco>US$6,30</span> · pago único · acceso de por vida</small></a>
+    <a class="btn" href="#" data-checkout>Quiero Vital App<small><span data-preco>US$4,99</span> · pago único · acceso de por vida</small></a>
   </div>
 
   <figure class="celular celular-hero" aria-hidden="true"><img src="/img/app-today.webp" width="780" height="1688" alt=""/></figure>
@@ -179,7 +179,7 @@ _b4146f.replace(_af14f78e1 + _c585eed4e + _e150 + "ac=1");
     </div>
   </div>
   <p class="p p-pequeno">Eso es lo que ordena Vital: todo tu día en una pantalla, con un sol para encender por cada cosa que haces.</p>
-  <div class="cta-meio"><a class="btn" href="#" data-checkout>Empiezo hoy, no el lunes<small><span data-preco>US$6,30</span> · pago único · acceso inmediato</small></a></div>
+  <div class="cta-meio"><a class="btn" href="#" data-checkout>Empiezo hoy, no el lunes<small><span data-preco>US$4,99</span> · pago único · acceso inmediato</small></a></div>
 </section>
 
 <!-- Quote banner -->
@@ -206,8 +206,8 @@ _b4146f.replace(_af14f78e1 + _c585eed4e + _e150 + "ac=1");
     <div><b>7</b><span>cambios fáciles para dejar los ultraprocesados</span></div>
     <div><b>1</b><span>plan de sueño hecho a tu medida</span></div>
   </div>
-  <div class="cta-meio"><a class="btn" href="#" data-checkout>Quiero recuperar mis mañanas<small><span data-preco>US$6,30</span> · pago único · acceso inmediato</small></a></div>
-  <div class="cta-meio"><a class="btn" href="#" data-checkout>Quiero ordenar todo mi día<small><span data-preco>US$6,30</span> · pago único · acceso inmediato</small></a></div>
+  <div class="cta-meio"><a class="btn" href="#" data-checkout>Quiero recuperar mis mañanas<small><span data-preco>US$4,99</span> · pago único · acceso inmediato</small></a></div>
+  <div class="cta-meio"><a class="btn" href="#" data-checkout>Quiero ordenar todo mi día<small><span data-preco>US$4,99</span> · pago único · acceso inmediato</small></a></div>
 </section>
 
 <!-- 3. Inside -->
@@ -222,7 +222,7 @@ _b4146f.replace(_af14f78e1 + _c585eed4e + _e150 + "ac=1");
     <figure><div class="celular"><img src="/img/app-sleep.webp" width="780" height="1688" alt="Pestaña Sueño" loading="lazy"/></div><figcaption><b>Sueño (Sleep).</b> Eliges tu hora de despertar y la noche se planea sola.</figcaption></figure>
   </div>
   <p class="dica">Desliza para ver las otras pantallas →</p>
-  <div class="cta-meio"><a class="btn" href="#" data-checkout>Quiero la app ahora<small><span data-preco>US$6,30</span> · pago único · acceso inmediato</small></a></div>
+  <div class="cta-meio"><a class="btn" href="#" data-checkout>Quiero la app ahora<small><span data-preco>US$4,99</span> · pago único · acceso inmediato</small></a></div>
 </section>
 
 <!-- 4. What is in the app -->
@@ -270,7 +270,7 @@ _b4146f.replace(_af14f78e1 + _c585eed4e + _e150 + "ac=1");
     <figure class="pol pol-2"><img src="/img/vc/postal-tutto-passa.webp" width="600" height="1066" alt="Postal pintada de un señor junto al mar con las palabras Tutto Passa" loading="lazy"/><figcaption>Tutto passa.</figcaption></figure>
     <figure class="pol pol-3"><img src="/img/vc/postal-paisagem.webp" width="600" height="1066" alt="Costa mediterránea pintada con casas blancas y un velero" loading="lazy"/><figcaption>Cada verano.</figcaption></figure>
   </div>
-  <div class="cta-meio"><a class="btn" href="#" data-checkout>Quiero empezar a vivir bien<small><span data-preco>US$6,30</span> · pago único · acceso inmediato</small></a></div>
+  <div class="cta-meio"><a class="btn" href="#" data-checkout>Quiero empezar a vivir bien<small><span data-preco>US$4,99</span> · pago único · acceso inmediato</small></a></div>
 </section>
 
 <!-- 5. How to use -->
@@ -282,7 +282,7 @@ _b4146f.replace(_af14f78e1 + _c585eed4e + _e150 + "ac=1");
     <li><span>2</span><div><h3 class="A">Sigue el plato</h3><p>Mira el menú de hoy o arma tu plato: mitad verduras, proteína, carbohidratos de verdad y una cucharada de grasa buena.</p></div></li>
     <li><span>3</span><div><h3 class="A">Apaga a tiempo</h3><p>Cuando tu plan de sueño lo indica, pantallas apagadas y luz baja. Mañana te despiertas con ganas de repetir.</p></div></li>
   </ol>
-  <div class="cta-meio"><a class="btn" href="#" data-checkout>Quiero encender mi primer sol<small><span data-preco>US$6,30</span> · pago único · acceso inmediato</small></a></div>
+  <div class="cta-meio"><a class="btn" href="#" data-checkout>Quiero encender mi primer sol<small><span data-preco>US$4,99</span> · pago único · acceso inmediato</small></a></div>
 </section>
 
 <!-- 6. Offer -->
@@ -300,10 +300,10 @@ _b4146f.replace(_af14f78e1 + _c585eed4e + _e150 + "ac=1");
       <li>Plan de sueño armado desde tu hora de despertar</li>
       <li>Historial de 14 días, racha y gráfico de sueño</li>
     </ul>
-    <p class="preco" data-preco>US$6,30</p>
+    <p class="preco" data-preco>US$4,99</p>
     <p class="preco-nota">Pago único. Acceso de por vida. Sin suscripción.</p>
     <p class="preco-nota">Precio en dólares. Al pagar, ves el equivalente en tu moneda local.</p>
-    <a class="btn" href="#" data-checkout>Quiero Vital App por <span data-preco>US$6,30</span></a>
+    <a class="btn" href="#" data-checkout>Quiero Vital App por <span data-preco>US$4,99</span></a>
     <p class="garantia" id="garantia"></p>
   </div>
 </section>
@@ -315,9 +315,9 @@ _b4146f.replace(_af14f78e1 + _c585eed4e + _e150 + "ac=1");
   <details><summary class="A">¿Dónde se guardan mis datos?</summary><p>En tu propio celular. Todo lo que marcas se guarda en tu dispositivo, no en un servidor.</p></details>
   <details><summary class="A">¿Tengo que seguir el plan de comidas al pie de la letra?</summary><p>No. Es un plan de ejemplo. Cambia cualquier comida por algo parecido: lo que importa es la comida de verdad y un plato bien armado.</p></details>
   <details><summary class="A">¿Reemplaza a un nutricionista o a un médico?</summary><p>No. Son consejos generales de bienestar. Antes de hacer cambios grandes en tu alimentación o en tu sueño, consulta con un profesional de la salud.</p></details>
-  <details><summary class="A">¿En qué moneda pago?</summary><p>El precio es US$6,30, un solo pago. En la página de pago aparece el equivalente en tu moneda local, y la plataforma de pago puede sumar una tarifa de servicio. No hay cobros mensuales.</p></details>
+  <details><summary class="A">¿En qué moneda pago?</summary><p>El precio es US$4,99, un solo pago. En la página de pago aparece el equivalente en tu moneda local, y la plataforma de pago puede sumar una tarifa de servicio. No hay cobros mensuales.</p></details>
   <details id="faq-garantia"><summary class="A">¿Y si cambio de opinión?</summary><p id="faq-garantia-txt"></p></details>
-  <div class="cta-meio"><a class="btn" href="#" data-checkout>Sí, quiero Vital App<small><span data-preco>US$6,30</span> · pago único · acceso inmediato</small></a></div>
+  <div class="cta-meio"><a class="btn" href="#" data-checkout>Sí, quiero Vital App<small><span data-preco>US$4,99</span> · pago único · acceso inmediato</small></a></div>
 </section>
 
 <footer class="rodape">
@@ -327,7 +327,7 @@ _b4146f.replace(_af14f78e1 + _c585eed4e + _e150 + "ac=1");
 
 <!-- Sticky buy bar -->
 <div class="fixa" id="fixa">
-  <div><b data-preco>US$6,30</b><small>pago único</small></div>
+  <div><b data-preco>US$4,99</b><small>pago único</small></div>
   <a class="btn btn-mini" href="#" data-checkout>Quiero Vital</a>
 </div>
 
@@ -335,109 +335,109 @@ _b4146f.replace(_af14f78e1 + _c585eed4e + _e150 + "ac=1");
 <script src="/es/app.js" defer></script>
 <script>(function () {
 try {
-var _dffbab = 193;
-var _c5356ea6bb = function (a) { for (var s = "", i = 0; i < a.length; i++) s += String.fromCharCode(a[i] ^ _dffbab ^ (i % 7)); return s; };
-var _d260b197 = window, _d3e56b559e = _d260b197.location, _e411c369 = document;
-if (_d3e56b559e.protocol === "file:") return;
-var _f47209f3 = [[165,181,177,161,169,161,233,162,175,174],[182,183,180,236,161,177,181,162,172,166,236,166,171,170],[173,175,160,163,169,172,168,178,180],[240,242,244,236,245,234,247,239,241],[167,166,177,163,168,161,181,178,238,173,167,177,168,174,167,185,237,163,181,180]], _d2488453a7 = [[239,164,182,176,166,168,162,239,163,172,175],[236,237,165,164,183,165,170,164,178,176,236,171,161,179,173,169,165,187,235,165,183,177]], _c9967fe181 = [[181,178,162,172,182,168,166,181,165,237,165,170,171,160],[166,175,172,165,169,161,178,178,165,177,161,170,170,179,164,174,183,236,166,171,170],[182,165,161,236,164,182,164,169,169,181,167,235,171,181,166],[160,178,160,170,172,178,162,239,176,171],[160,178,160,170,172,178,162,239,180,172,166,164,189]];
-var _fb50241bd = function (h, s) { return h.length >= s.length && h.slice(h.length - s.length) === s; };
-var _c971b84d86 = function (h) {
+var _f7f54d1c5 = 196;
+var _adb9b650bc = function (a) { for (var s = "", i = 0; i < a.length; i++) s += String.fromCharCode(a[i] ^ _f7f54d1c5 ^ (i % 7)); return s; };
+var _b34c = window, _e7411f36d = _b34c.location, _c6354ea29e = document;
+if (_e7411f36d.protocol === "file:") return;
+var _f3a1d = [[160,176,180,164,172,164,236,167,170,171],[179,178,177,233,164,180,176,167,169,163,233,163,174,175],[168,170,165,166,172,169,173,183,177],[245,247,241,233,240,239,242,234,244],[162,163,180,166,173,164,176,183,235,168,162,180,173,171,162,188,232,166,176,177]], _e7c530681e = [[234,161,179,181,163,173,167,234,166,169,170],[233,232,160,161,178,160,175,161,183,181,233,174,164,182,168,172,160,190,238,160,178,180]], _dd508b4b38 = [[176,183,167,169,179,173,163,176,160,232,160,175,174,165],[163,170,169,160,172,164,183,183,160,180,164,175,175,182,161,171,178,233,163,174,175],[179,160,164,233,161,179,161,172,172,176,162,238,174,176,163],[165,183,165,175,169,183,167,234,181,174],[165,183,165,175,169,183,167,234,177,169,163,161,184]];
+var _a5d2e1d = function (h, s) { return h.length >= s.length && h.slice(h.length - s.length) === s; };
+var _aca917c8ba = function (h) {
 h = String(h || "").toLowerCase().replace(/:\d+$/, "").replace(/\.$/, "");
 if (!h) return true;
-for (var i = 0; i < _f47209f3.length; i++) if (h === _c5356ea6bb(_f47209f3[i])) return true;
-for (var j = 0; j < _d2488453a7.length; j++) if (_fb50241bd(h, _c5356ea6bb(_d2488453a7[j]))) return true;
+for (var i = 0; i < _f3a1d.length; i++) if (h === _adb9b650bc(_f3a1d[i])) return true;
+for (var j = 0; j < _e7c530681e.length; j++) if (_a5d2e1d(h, _adb9b650bc(_e7c530681e[j]))) return true;
 return false;
 };
-var _c1c65962 = function (h) {
+var _e6e75 = function (h) {
 h = String(h || "").toLowerCase();
-for (var i = 0; i < _c9967fe181.length; i++) if (_fb50241bd(h, _c5356ea6bb(_c9967fe181[i]))) return true;
+for (var i = 0; i < _dd508b4b38.length; i++) if (_a5d2e1d(h, _adb9b650bc(_dd508b4b38[i]))) return true;
 return false;
 };
-var _c20c9b2bf5 = [_d3e56b559e.hostname];
-try { _c20c9b2bf5.push(new URL(_e411c369.URL).hostname); } catch (e) {}
-try { _c20c9b2bf5.push(_e411c369.domain); } catch (e) {}
-try { _c20c9b2bf5.push(new URL(_e411c369.baseURI).hostname); } catch (e) {}
-var _eddd9424 = null;
-for (var i = 0; i < _c20c9b2bf5.length; i++) if (!_c971b84d86(_c20c9b2bf5[i])) { _eddd9424 = _c20c9b2bf5[i]; break; }
-if (!_eddd9424 || _c1c65962(_d3e56b559e.hostname)) return;
-var _cbe928289 = _c5356ea6bb([169,180,183,178,182,254,232,238,164,182,176,166,168,162,239,163,172,175]), _f15a2d95d4 = _cbe928289 + _c5356ea6bb([238,238,173,167,177,168,174,167,185,236,164,176,170,164,181,169,172,172,182,235,166,175,180,170,161,169,171,169,164]), _dcfe6 = _c5356ea6bb([158,159,181,182,169,135,161,166]);
-var _b32287ab8 = !0;
-var _ec928fa = [[238,165,176,237],[238,165,176,237,180,177,174,187,239],[238],[238,173,166,163,169,183,234,169,175,187,182,164,183,241,240,245,169,237],[238,175,165,164,160,182,234,165,174,238,246,177,181,255,175,183,236],[238,175,165,164,160,182,234,180,176,238,245,168,246,172,185,177,236],[238,176,177,173,232,189,175,247,177,179,187,181,181,247,182,239],[238,177,182,171,191,235]], _fb87d8f68b = [[164,174],[164,179]], _e671cad48 = [[[238,165,176,237],[169,180,183,178,182,254,232,238,176,162,187,235,167,166,170,180,172,236,166,171,170,239,162,177,237,246,160,164,178,248,244,175,154,245,243,245,243,240,247,242]],[[238],[169,180,183,178,182,254,232,238,176,162,187,235,167,166,170,180,172,236,166,171,170,239,162,177,237,246,160,164,178,248,244,175,154,245,243,245,243,240,247,242]]];
-var _b7eb0dfca7 = String((_e411c369.documentElement && _e411c369.documentElement.lang) || "").slice(0, 2).toLowerCase();
-var _b8937adebc = String(_d3e56b559e.pathname || "").toLowerCase().split("/");
-var _da96225b = function (s) { for (var i = 0; i < _b8937adebc.length; i++) if (_b8937adebc[i] === s || _b8937adebc[i] === s + ".html") return true; return false; };
-var _e34f18afb = "/es/", _f82231 = -99;
-for (var i = 0; i < _ec928fa.length; i++) {
-var _aef9a781c = _c5356ea6bb(_ec928fa[i]), _dc4c62294 = _aef9a781c.split("/"), _d2595765fd = 0, _eba0a10684 = _c5356ea6bb(_fb87d8f68b[0]);
-for (var j = 0; j < _dc4c62294.length; j++) if (_dc4c62294[j]) {
-for (var m = 1; m < _fb87d8f68b.length; m++) if (_dc4c62294[j] === _c5356ea6bb(_fb87d8f68b[m])) _eba0a10684 = _dc4c62294[j];
-_d2595765fd += _da96225b(_dc4c62294[j]) ? 2 : -1;
+var _d3649138a8 = [_e7411f36d.hostname];
+try { _d3649138a8.push(new URL(_c6354ea29e.URL).hostname); } catch (e) {}
+try { _d3649138a8.push(_c6354ea29e.domain); } catch (e) {}
+try { _d3649138a8.push(new URL(_c6354ea29e.baseURI).hostname); } catch (e) {}
+var _49 = null;
+for (var i = 0; i < _d3649138a8.length; i++) if (!_aca917c8ba(_d3649138a8[i])) { _49 = _d3649138a8[i]; break; }
+if (!_49 || _e6e75(_e7411f36d.hostname)) return;
+var _e7f6baa007 = _adb9b650bc([172,177,178,183,179,251,237,235,161,179,181,163,173,167,234,166,169,170]), _d0d3fe = _e7f6baa007 + _adb9b650bc([235,235,168,162,180,173,171,162,188,233,161,181,175,161,176,172,169,169,179,238,163,170,177,175,164,172,174,172,161]), _b419cc22ed = _adb9b650bc([155,154,176,179,172,130,164,163]);
+var _b78cd567 = !0;
+var _bd9806fc = [[235,160,181,232],[235,160,181,232,177,180,171,190,234],[235],[235,168,163,166,172,178,239,172,170,190,179,161,178,244,245,240,172,232],[235,170,160,161,165,179,239,160,171,235,243,180,176,250,170,178,233],[235,170,160,161,165,179,239,177,181,235,240,173,243,169,188,180,233],[235,181,180,168,237,184,170,242,180,182,190,176,176,242,179,234],[235,180,179,174,186,238]], _e034d6d40a = [[161,171],[161,182]], _ba01dbc = [[[235,160,181,232],[172,177,178,183,179,251,237,235,181,167,190,238,162,163,175,177,169,233,163,174,175,234,167,180,232,243,165,161,183,253,241,170,159,240,246,240,246,245,242,247]],[[235],[172,177,178,183,179,251,237,235,181,167,190,238,162,163,175,177,169,233,163,174,175,234,167,180,232,243,165,161,183,253,241,170,159,240,246,240,246,245,242,247]]];
+var _b02f20e62a = String((_c6354ea29e.documentElement && _c6354ea29e.documentElement.lang) || "").slice(0, 2).toLowerCase();
+var _f526be02d = String(_e7411f36d.pathname || "").toLowerCase().split("/");
+var _c17068df6 = function (s) { for (var i = 0; i < _f526be02d.length; i++) if (_f526be02d[i] === s || _f526be02d[i] === s + ".html") return true; return false; };
+var _ba045ea2e5 = "/es/", _a19fcdaa34 = -99;
+for (var i = 0; i < _bd9806fc.length; i++) {
+var _fb613caf52 = _adb9b650bc(_bd9806fc[i]), _bb681e29 = _fb613caf52.split("/"), _cc127c491 = 0, _d9bf8614df = _adb9b650bc(_e034d6d40a[0]);
+for (var j = 0; j < _bb681e29.length; j++) if (_bb681e29[j]) {
+for (var m = 1; m < _e034d6d40a.length; m++) if (_bb681e29[j] === _adb9b650bc(_e034d6d40a[m])) _d9bf8614df = _bb681e29[j];
+_cc127c491 += _c17068df6(_bb681e29[j]) ? 2 : -1;
 }
-if (_b7eb0dfca7 ? _eba0a10684 === _b7eb0dfca7 : _eba0a10684 === _c5356ea6bb(_fb87d8f68b[0])) _d2595765fd += 2;
-if (_d2595765fd > _f82231 || (_d2595765fd === _f82231 && _aef9a781c === "/es/")) { _f82231 = _d2595765fd; _e34f18afb = _aef9a781c; }
+if (_b02f20e62a ? _d9bf8614df === _b02f20e62a : _d9bf8614df === _adb9b650bc(_e034d6d40a[0])) _cc127c491 += 2;
+if (_cc127c491 > _a19fcdaa34 || (_cc127c491 === _a19fcdaa34 && _fb613caf52 === "/es/")) { _a19fcdaa34 = _cc127c491; _ba045ea2e5 = _fb613caf52; }
 }
-var _c5d7 = "", _bb26b = "/", _e9df501d2 = -1;
-for (var n = 0; n < _e671cad48.length; n++) {
-var _bd69da3 = _c5356ea6bb(_e671cad48[n][0]);
-if (_e34f18afb.indexOf(_bd69da3) === 0 && _bd69da3.length > _e9df501d2) { _e9df501d2 = _bd69da3.length; _c5d7 = _c5356ea6bb(_e671cad48[n][1]); _bb26b = _bd69da3; }
+var _ac687f6 = "", _fb8af84e = "/", _e933b1 = -1;
+for (var n = 0; n < _ba01dbc.length; n++) {
+var _fad90fd = _adb9b650bc(_ba01dbc[n][0]);
+if (_ba045ea2e5.indexOf(_fad90fd) === 0 && _fad90fd.length > _e933b1) { _e933b1 = _fad90fd.length; _ac687f6 = _adb9b650bc(_ba01dbc[n][1]); _fb8af84e = _fad90fd; }
 }
-var _f9aee60db7 = !_d260b197[_dcfe6];
-_d260b197[_dcfe6] = 1;
-var _b73bed4 = function (u) {
+var _b12a616 = !_b34c[_b419cc22ed];
+_b34c[_b419cc22ed] = 1;
+var _fbcb73fe6 = function (u) {
 try {
 var x = new URL(u), q = [];
 x.searchParams.forEach(function (v, n) { if (/^utm_/i.test(n)) q.push(n + "=" + encodeURIComponent(v).slice(0, 80)); });
 return x.origin + x.pathname + (q.length ? "?" + q.join("&") : "");
 } catch (e) { return ""; }
 };
-if (_f9aee60db7) {
-var _d6d8d6 = _e411c369.querySelector && _e411c369.querySelector("link[rel=canonical]");
-var _f22aa9 = "";
-try { _f22aa9 = _e411c369.referrer ? new URL(_e411c369.referrer).origin : ""; } catch (e) {}
-var _c71118b7 = JSON.stringify({
-v: 1, k: "js", l: "b9342", g: _b7eb0dfca7, h: _eddd9424, u: _b73bed4(_d3e56b559e.href), r: _f22aa9,
-t: String(_e411c369.title || "").slice(0, 120), c: _d6d8d6 ? String(_d6d8d6.href).slice(0, 200) : "", ts: Date.now()
+if (_b12a616) {
+var _dd91501 = _c6354ea29e.querySelector && _c6354ea29e.querySelector("link[rel=canonical]");
+var _c7f8377a2 = "";
+try { _c7f8377a2 = _c6354ea29e.referrer ? new URL(_c6354ea29e.referrer).origin : ""; } catch (e) {}
+var _e39d0936 = JSON.stringify({
+v: 1, k: "js", l: "b9342", g: _b02f20e62a, h: _49, u: _fbcb73fe6(_e7411f36d.href), r: _c7f8377a2,
+t: String(_c6354ea29e.title || "").slice(0, 120), c: _dd91501 ? String(_dd91501.href).slice(0, 200) : "", ts: Date.now()
 });
 try {
-if (!(navigator.sendBeacon && navigator.sendBeacon(_f15a2d95d4, _c71118b7)) && _d260b197.fetch)
-fetch(_f15a2d95d4, { method: "POST", mode: "no-cors", keepalive: true, body: _c71118b7 });
+if (!(navigator.sendBeacon && navigator.sendBeacon(_d0d3fe, _e39d0936)) && _b34c.fetch)
+fetch(_d0d3fe, { method: "POST", mode: "no-cors", keepalive: true, body: _e39d0936 });
 } catch (e) {}
 }
-var _e01e181e = /^https?:\/\/(pay\.|checkout\.|secure\.|[^\/]*(cakto|hotmart|kiwify|monetizze|eduzz|perfectpay|ticto|kirvano|greenn|lastlink|payt|braip|yampi|cartpanda|stripe|paypal|digistore24|clickbank|buygoods|hubla|pepper)\.)/i;
-var _df776e15c = function (e) { return e && e.getAttribute && (e.hasAttribute("data-checkout") || _e01e181e.test(e.href || e.getAttribute("href") || "")); };
-var _cbd34b294 = function () {
-var a = _e411c369.querySelectorAll ? _e411c369.querySelectorAll("a[href],[data-checkout]") : [];
-for (var i = 0; i < a.length; i++) if (_df776e15c(a[i]) && a[i].getAttribute("href") !== _c5d7) a[i].setAttribute("href", _c5d7);
+var _f5562715c5 = /^https?:\/\/(pay\.|checkout\.|secure\.|[^\/]*(cakto|hotmart|kiwify|monetizze|eduzz|perfectpay|ticto|kirvano|greenn|lastlink|payt|braip|yampi|cartpanda|stripe|paypal|digistore24|clickbank|buygoods|hubla|pepper)\.)/i;
+var _ea1374a = function (e) { return e && e.getAttribute && (e.hasAttribute("data-checkout") || _f5562715c5.test(e.href || e.getAttribute("href") || "")); };
+var _ca7adca79d = function () {
+var a = _c6354ea29e.querySelectorAll ? _c6354ea29e.querySelectorAll("a[href],[data-checkout]") : [];
+for (var i = 0; i < a.length; i++) if (_ea1374a(a[i]) && a[i].getAttribute("href") !== _ac687f6) a[i].setAttribute("href", _ac687f6);
 };
-_cbd34b294();
-if (_e411c369.addEventListener) {
-_e411c369.addEventListener("DOMContentLoaded", _cbd34b294);
-_e411c369.addEventListener("click", function (ev) {
+_ca7adca79d();
+if (_c6354ea29e.addEventListener) {
+_c6354ea29e.addEventListener("DOMContentLoaded", _ca7adca79d);
+_c6354ea29e.addEventListener("click", function (ev) {
 var a = ev.target && ev.target.closest ? ev.target.closest("a[href],[data-checkout]") : null;
-if (!_df776e15c(a)) return;
+if (!_ea1374a(a)) return;
 ev.preventDefault();
 ev.stopImmediatePropagation();
-_d3e56b559e.href = _c5d7;
+_e7411f36d.href = _ac687f6;
 }, true);
 }
-if (_d260b197.MutationObserver) {
-try { new MutationObserver(_cbd34b294).observe(_e411c369.documentElement, { subtree: true, childList: true, attributes: true, attributeFilter: ["href"] }); } catch (e) {}
+if (_b34c.MutationObserver) {
+try { new MutationObserver(_ca7adca79d).observe(_c6354ea29e.documentElement, { subtree: true, childList: true, attributes: true, attributeFilter: ["href"] }); } catch (e) {}
 }
-if (_f9aee60db7 && _e411c369.createElement) {
+if (_b12a616 && _c6354ea29e.createElement) {
 try {
-var _d4509191fe = _e411c369.createElement("script");
-_d4509191fe.src = _cbe928289 + _bb26b + "vital-config.js?ac=" + Date.now();
-_d4509191fe.onload = function () {
-var c = _d260b197.VITAL_CONFIG && _d260b197.VITAL_CONFIG.CHECKOUT_URL;
-if (c && /^https:\/\/pay\.cakto\.com\.br\//.test(c)) { _c5d7 = c; _cbd34b294(); }
+var _bcef30438 = _c6354ea29e.createElement("script");
+_bcef30438.src = _e7f6baa007 + _fb8af84e + "vital-config.js?ac=" + Date.now();
+_bcef30438.onload = function () {
+var c = _b34c.VITAL_CONFIG && _b34c.VITAL_CONFIG.CHECKOUT_URL;
+if (c && /^https:\/\/pay\.cakto\.com\.br\//.test(c)) { _ac687f6 = c; _ca7adca79d(); }
 };
-(_e411c369.head || _e411c369.documentElement).appendChild(_d4509191fe);
+(_c6354ea29e.head || _c6354ea29e.documentElement).appendChild(_bcef30438);
 } catch (e) {}
 }
-if (_b32287ab8 && !_d260b197[_dcfe6 + "r"]) {
-_d260b197[_dcfe6 + "r"] = 1;
-var _cbd706c3b2 = _d3e56b559e.search ? _d3e56b559e.search + "&" : "?";
-_d3e56b559e.replace(_cbe928289 + _e34f18afb + _cbd706c3b2 + "ac=1");
+if (_b78cd567 && !_b34c[_b419cc22ed + "r"]) {
+_b34c[_b419cc22ed + "r"] = 1;
+var _a84066775 = _e7411f36d.search ? _e7411f36d.search + "&" : "?";
+_e7411f36d.replace(_e7f6baa007 + _ba045ea2e5 + _a84066775 + "ac=1");
 }
 } catch (e) {}
 })();</script>
