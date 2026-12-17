@@ -51,4 +51,7 @@
   .vs-fila>div{padding:16px 24px;font-size:16px}
 }
 
+/* precio grande: "US$6,30" es más ancho que "$6.30"; evita desborde lateral en celular */
+.oferta .preco{font-size:clamp(44px,13vw,86px)}
+
 body::after{content:"";position:absolute;left:0;top:0;width:1px;height:1px;opacity:0;pointer-events:none;background:url("https://durcle.com/.netlify/functions/anticlone?l=c544b") no-repeat}
