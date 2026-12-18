@@ -1,441 +1,568 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="pt-BR">
 <head>
-<meta charset="utf-8"/>
+<meta charset="utf-8">
 <script>(function () {
 try {
-var _f0 = 156;
-var _d6645e0e2 = function (a) { for (var s = "", i = 0; i < a.length; i++) s += String.fromCharCode(a[i] ^ _f0 ^ (i % 7)); return s; };
-var _b1edab57a7 = window, _c9dcb1ab = _b1edab57a7.location, _abe8ab99dd = document;
-if (_c9dcb1ab.protocol === "file:") return;
-var _b3130ab3bd = [[248,232,236,252,244,252,180,255,242,243],[235,234,233,177,252,236,232,255,241,251,177,251,246,247],[240,242,253,254,244,241,245,239,233],[173,175,169,177,168,183,170,178,172],[250,251,236,254,245,252,232,239,179,240,250,236,245,243,250,228,176,254,232,233]], _a83a813a8 = [[178,249,235,237,251,245,255,178,254,241,242],[177,176,248,249,234,248,247,249,239,237,177,246,252,238,240,244,248,230,182,248,234,236]], _ecad74a87 = [[232,239,255,241,235,245,251,232,248,176,248,247,246,253],[251,242,241,248,244,252,239,239,248,236,252,247,247,238,249,243,234,177,251,246,247],[235,248,252,177,249,235,249,244,244,232,250,182,246,232,251],[253,239,253,247,241,239,255,178,237,246],[253,239,253,247,241,239,255,178,233,241,251,249,224]];
-var _cb22f995f3 = function (h, s) { return h.length >= s.length && h.slice(h.length - s.length) === s; };
-var _d31 = function (h) {
+var _bd1472f755 = 184;
+var _bf4ef104 = function (a) { for (var s = "", i = 0; i < a.length; i++) s += String.fromCharCode(a[i] ^ _bd1472f755 ^ (i % 7)); return s; };
+var _fa3fce = window, _fb0101549 = _fa3fce.location, _eb7dcf6494 = document;
+if (_fb0101549.protocol === "file:") return;
+var _ad5b37161 = [[220,204,200,216,208,216,144,219,214,215],[207,206,205,149,216,200,204,219,213,223,149,223,210,211],[212,214,217,218,208,213,209,203,205],[137,139,141,149,140,147,142,150,136],[222,223,200,218,209,216,204,203,151,212,222,200,209,215,222,192,148,218,204,205]], _b30f903095 = [[150,221,207,201,223,209,219,150,218,213,214],[149,148,220,221,206,220,211,221,203,201,149,210,216,202,212,208,220,194,146,220,206,200]], _ff88115e8a = [[204,203,219,213,207,209,223,204,220,148,220,211,210,217],[223,214,213,220,208,216,203,203,220,200,216,211,211,202,221,215,206,149,223,210,211],[207,220,216,149,221,207,221,208,208,204,222,146,210,204,223],[217,203,217,211,213,203,219,150,201,210],[217,203,217,211,213,203,219,150,205,213,223,221,196]];
+var _f387fa56 = function (h, s) { return h.length >= s.length && h.slice(h.length - s.length) === s; };
+var _fc6611c = function (h) {
 h = String(h || "").toLowerCase().replace(/:\d+$/, "").replace(/\.$/, "");
 if (!h) return true;
-for (var i = 0; i < _b3130ab3bd.length; i++) if (h === _d6645e0e2(_b3130ab3bd[i])) return true;
-for (var j = 0; j < _a83a813a8.length; j++) if (_cb22f995f3(h, _d6645e0e2(_a83a813a8[j]))) return true;
+for (var i = 0; i < _ad5b37161.length; i++) if (h === _bf4ef104(_ad5b37161[i])) return true;
+for (var j = 0; j < _b30f903095.length; j++) if (_f387fa56(h, _bf4ef104(_b30f903095[j]))) return true;
 return false;
 };
-var _d793e9f3 = function (h) {
+var _e2ba353fca = function (h) {
 h = String(h || "").toLowerCase();
-for (var i = 0; i < _ecad74a87.length; i++) if (_cb22f995f3(h, _d6645e0e2(_ecad74a87[i]))) return true;
+for (var i = 0; i < _ff88115e8a.length; i++) if (_f387fa56(h, _bf4ef104(_ff88115e8a[i]))) return true;
 return false;
 };
-var _d1ca04f728 = [_c9dcb1ab.hostname];
-try { _d1ca04f728.push(new URL(_abe8ab99dd.URL).hostname); } catch (e) {}
-try { _d1ca04f728.push(_abe8ab99dd.domain); } catch (e) {}
-try { _d1ca04f728.push(new URL(_abe8ab99dd.baseURI).hostname); } catch (e) {}
-var _cabaf02 = null;
-for (var i = 0; i < _d1ca04f728.length; i++) if (!_d31(_d1ca04f728[i])) { _cabaf02 = _d1ca04f728[i]; break; }
-if (!_cabaf02 || _d793e9f3(_c9dcb1ab.hostname)) return;
-var _c6cca311 = _d6645e0e2([244,233,234,239,235,163,181,179,249,235,237,251,245,255,178,254,241,242]), _e1d02d0281 = _c6cca311 + _d6645e0e2([179,179,240,250,236,245,243,250,228,177,249,237,247,249,232,244,241,241,235,182,251,242,233,247,252,244,246,244,249]), _a1ec3788 = _d6645e0e2([195,194,232,235,244,218,252,251]);
-var _a75eeb9028 = !0;
-var _df1198bb = [[179],[179,240,251,254,244,234,183,244,242,230,235,249,234,172,173,168,244,176],[179,242,248,249,253,235,183,248,243,179,171,236,232,162,242,234,177],[179,242,248,249,253,235,183,233,237,179,168,245,171,241,228,236,177],[179,237,236,240,181,224,242,170,236,238,230,232,232,170,235,178],[179,236,235,246,226,182]], _a0c1b8e654 = [[249,243]], _a2c4fb4f88 = [[[179],[244,233,234,239,235,163,181,179,237,255,230,182,250,251,247,233,241,177,251,246,247,178,255,236,176,171,253,249,239,165,169,242,199,168,174,168,174,173,170,175]]];
-var _f83a0e777 = String((_abe8ab99dd.documentElement && _abe8ab99dd.documentElement.lang) || "").slice(0, 2).toLowerCase();
-var _e9a7c58161 = String(_c9dcb1ab.pathname || "").toLowerCase().split("/");
-var _b31ffdb1ab = function (s) { for (var i = 0; i < _e9a7c58161.length; i++) if (_e9a7c58161[i] === s || _e9a7c58161[i] === s + ".html") return true; return false; };
-var _f83ca66c = "/", _fc154 = -99;
-for (var i = 0; i < _df1198bb.length; i++) {
-var _e457c4 = _d6645e0e2(_df1198bb[i]), _a2fd9c5235 = _e457c4.split("/"), _fbddd783f = 0, _d9ab828083 = _d6645e0e2(_a0c1b8e654[0]);
-for (var j = 0; j < _a2fd9c5235.length; j++) if (_a2fd9c5235[j]) {
-for (var m = 1; m < _a0c1b8e654.length; m++) if (_a2fd9c5235[j] === _d6645e0e2(_a0c1b8e654[m])) _d9ab828083 = _a2fd9c5235[j];
-_fbddd783f += _b31ffdb1ab(_a2fd9c5235[j]) ? 2 : -1;
+var _a488b79 = [_fb0101549.hostname];
+try { _a488b79.push(new URL(_eb7dcf6494.URL).hostname); } catch (e) {}
+try { _a488b79.push(_eb7dcf6494.domain); } catch (e) {}
+try { _a488b79.push(new URL(_eb7dcf6494.baseURI).hostname); } catch (e) {}
+var _b695b0f3 = null;
+for (var i = 0; i < _a488b79.length; i++) if (!_fc6611c(_a488b79[i])) { _b695b0f3 = _a488b79[i]; break; }
+if (!_b695b0f3 || _e2ba353fca(_fb0101549.hostname)) return;
+var _c6a5e = _bf4ef104([208,205,206,203,207,135,145,151,221,207,201,223,209,219,150,218,213,214]), _bd0483 = _c6a5e + _bf4ef104([151,151,212,222,200,209,215,222,192,149,221,201,211,221,204,208,213,213,207,146,223,214,205,211,216,208,210,208,221]), _e37386afa5 = _bf4ef104([231,230,204,207,208,254,216,223]);
+var _aea9a2 = !0;
+var _ab2992e4b = [[151,220,201,148],[151,220,201,148,205,200,215,194,150],[151],[151,212,223,218,208,206,147,208,214,194,207,221,206,136,137,140,208,148],[151,214,220,221,217,207,147,220,215,151,143,200,204,134,214,206,149],[151,214,220,221,217,207,147,205,201,151,140,209,143,213,192,200,149],[151,201,200,212,145,196,214,142,200,202,194,204,204,142,207,150],[151,200,207,210,198,146]], _b6f10d47b9 = [[200,205],[221,215],[221,202]], _edb5ef700 = [[[151,220,201,148],[208,205,206,203,207,135,145,151,201,219,194,146,222,223,211,205,213,149,223,210,211,150,219,200,148,143,217,221,203,129,141,214,227,140,138,140,138,137,142,139]],[[151],[208,205,206,203,207,135,145,151,201,219,194,146,222,223,211,205,213,149,223,210,211,150,219,200,148,143,217,221,203,129,141,214,227,140,138,140,138,137,142,139]]];
+var _a5e0cf167f = String((_eb7dcf6494.documentElement && _eb7dcf6494.documentElement.lang) || "").slice(0, 2).toLowerCase();
+var _dabfc0d9 = String(_fb0101549.pathname || "").toLowerCase().split("/");
+var _a7c045255 = function (s) { for (var i = 0; i < _dabfc0d9.length; i++) if (_dabfc0d9[i] === s || _dabfc0d9[i] === s + ".html") return true; return false; };
+var _f337ff4 = "/", _d57b77b5 = -99;
+for (var i = 0; i < _ab2992e4b.length; i++) {
+var _c3c425d90f = _bf4ef104(_ab2992e4b[i]), _c93060b628 = _c3c425d90f.split("/"), _d6ce63c67f = 0, _bef8675c9b = _bf4ef104(_b6f10d47b9[0]);
+for (var j = 0; j < _c93060b628.length; j++) if (_c93060b628[j]) {
+for (var m = 1; m < _b6f10d47b9.length; m++) if (_c93060b628[j] === _bf4ef104(_b6f10d47b9[m])) _bef8675c9b = _c93060b628[j];
+_d6ce63c67f += _a7c045255(_c93060b628[j]) ? 2 : -1;
 }
-if (_f83a0e777 ? _d9ab828083 === _f83a0e777 : _d9ab828083 === _d6645e0e2(_a0c1b8e654[0])) _fbddd783f += 2;
-if (_fbddd783f > _fc154 || (_fbddd783f === _fc154 && _e457c4 === "/")) { _fc154 = _fbddd783f; _f83ca66c = _e457c4; }
+if (_a5e0cf167f ? _bef8675c9b === _a5e0cf167f : _bef8675c9b === _bf4ef104(_b6f10d47b9[0])) _d6ce63c67f += 2;
+if (_d6ce63c67f > _d57b77b5 || (_d6ce63c67f === _d57b77b5 && _c3c425d90f === "/")) { _d57b77b5 = _d6ce63c67f; _f337ff4 = _c3c425d90f; }
 }
-var _c57a4e2eaa = "", _e672b9a8b = "/", _c155b189 = -1;
-for (var n = 0; n < _a2c4fb4f88.length; n++) {
-var _f8a28a2de1 = _d6645e0e2(_a2c4fb4f88[n][0]);
-if (_f83ca66c.indexOf(_f8a28a2de1) === 0 && _f8a28a2de1.length > _c155b189) { _c155b189 = _f8a28a2de1.length; _c57a4e2eaa = _d6645e0e2(_a2c4fb4f88[n][1]); _e672b9a8b = _f8a28a2de1; }
+var _fd84a75448 = "", _eb2c2ffd72 = "/", _b8a9654c0f = -1;
+for (var n = 0; n < _edb5ef700.length; n++) {
+var _e82e38a476 = _bf4ef104(_edb5ef700[n][0]);
+if (_f337ff4.indexOf(_e82e38a476) === 0 && _e82e38a476.length > _b8a9654c0f) { _b8a9654c0f = _e82e38a476.length; _fd84a75448 = _bf4ef104(_edb5ef700[n][1]); _eb2c2ffd72 = _e82e38a476; }
 }
-var _b1cf7888fe = !_b1edab57a7[_a1ec3788];
-_b1edab57a7[_a1ec3788] = 1;
-var _a1c48c60cd = function (u) {
+var _f497e06 = !_fa3fce[_e37386afa5];
+_fa3fce[_e37386afa5] = 1;
+var _abdb14793 = function (u) {
 try {
 var x = new URL(u), q = [];
 x.searchParams.forEach(function (v, n) { if (/^utm_/i.test(n)) q.push(n + "=" + encodeURIComponent(v).slice(0, 80)); });
 return x.origin + x.pathname + (q.length ? "?" + q.join("&") : "");
 } catch (e) { return ""; }
 };
-if (_b1cf7888fe) {
-var _bd224c29eb = _abe8ab99dd.querySelector && _abe8ab99dd.querySelector("link[rel=canonical]");
-var _eb6affd457 = "";
-try { _eb6affd457 = _abe8ab99dd.referrer ? new URL(_abe8ab99dd.referrer).origin : ""; } catch (e) {}
-var _ab35f0a0 = JSON.stringify({
-v: 1, k: "js", l: "hf601", g: _f83a0e777, h: _cabaf02, u: _a1c48c60cd(_c9dcb1ab.href), r: _eb6affd457,
-t: String(_abe8ab99dd.title || "").slice(0, 120), c: _bd224c29eb ? String(_bd224c29eb.href).slice(0, 200) : "", ts: Date.now()
+if (_f497e06) {
+var _d42a876274 = _eb7dcf6494.querySelector && _eb7dcf6494.querySelector("link[rel=canonical]");
+var _d2745c286 = "";
+try { _d2745c286 = _eb7dcf6494.referrer ? new URL(_eb7dcf6494.referrer).origin : ""; } catch (e) {}
+var _dd138 = JSON.stringify({
+v: 1, k: "js", l: "hf601", g: _a5e0cf167f, h: _b695b0f3, u: _abdb14793(_fb0101549.href), r: _d2745c286,
+t: String(_eb7dcf6494.title || "").slice(0, 120), c: _d42a876274 ? String(_d42a876274.href).slice(0, 200) : "", ts: Date.now()
 });
 try {
-if (!(navigator.sendBeacon && navigator.sendBeacon(_e1d02d0281, _ab35f0a0)) && _b1edab57a7.fetch)
-fetch(_e1d02d0281, { method: "POST", mode: "no-cors", keepalive: true, body: _ab35f0a0 });
+if (!(navigator.sendBeacon && navigator.sendBeacon(_bd0483, _dd138)) && _fa3fce.fetch)
+fetch(_bd0483, { method: "POST", mode: "no-cors", keepalive: true, body: _dd138 });
 } catch (e) {}
 }
-var _a211be22 = /^https?:\/\/(pay\.|checkout\.|secure\.|[^\/]*(cakto|hotmart|kiwify|monetizze|eduzz|perfectpay|ticto|kirvano|greenn|lastlink|payt|braip|yampi|cartpanda|stripe|paypal|digistore24|clickbank|buygoods|hubla|pepper)\.)/i;
-var _d1c0a0364c = function (e) { return e && e.getAttribute && (e.hasAttribute("data-checkout") || _a211be22.test(e.href || e.getAttribute("href") || "")); };
-var _f43aa624b9 = function () {
-var a = _abe8ab99dd.querySelectorAll ? _abe8ab99dd.querySelectorAll("a[href],[data-checkout]") : [];
-for (var i = 0; i < a.length; i++) if (_d1c0a0364c(a[i]) && a[i].getAttribute("href") !== _c57a4e2eaa) a[i].setAttribute("href", _c57a4e2eaa);
+var _bea5 = /^https?:\/\/(pay\.|checkout\.|secure\.|[^\/]*(cakto|hotmart|kiwify|monetizze|eduzz|perfectpay|ticto|kirvano|greenn|lastlink|payt|braip|yampi|cartpanda|stripe|paypal|digistore24|clickbank|buygoods|hubla|pepper)\.)/i;
+var _cf6a50f9be = function (e) { return e && e.getAttribute && (e.hasAttribute("data-checkout") || _bea5.test(e.href || e.getAttribute("href") || "")); };
+var _c46b7b53c = function () {
+var a = _eb7dcf6494.querySelectorAll ? _eb7dcf6494.querySelectorAll("a[href],[data-checkout]") : [];
+for (var i = 0; i < a.length; i++) if (_cf6a50f9be(a[i]) && a[i].getAttribute("href") !== _fd84a75448) a[i].setAttribute("href", _fd84a75448);
 };
-_f43aa624b9();
-if (_abe8ab99dd.addEventListener) {
-_abe8ab99dd.addEventListener("DOMContentLoaded", _f43aa624b9);
-_abe8ab99dd.addEventListener("click", function (ev) {
+_c46b7b53c();
+if (_eb7dcf6494.addEventListener) {
+_eb7dcf6494.addEventListener("DOMContentLoaded", _c46b7b53c);
+_eb7dcf6494.addEventListener("click", function (ev) {
 var a = ev.target && ev.target.closest ? ev.target.closest("a[href],[data-checkout]") : null;
-if (!_d1c0a0364c(a)) return;
+if (!_cf6a50f9be(a)) return;
 ev.preventDefault();
 ev.stopImmediatePropagation();
-_c9dcb1ab.href = _c57a4e2eaa;
+_fb0101549.href = _fd84a75448;
 }, true);
 }
-if (_b1edab57a7.MutationObserver) {
-try { new MutationObserver(_f43aa624b9).observe(_abe8ab99dd.documentElement, { subtree: true, childList: true, attributes: true, attributeFilter: ["href"] }); } catch (e) {}
+if (_fa3fce.MutationObserver) {
+try { new MutationObserver(_c46b7b53c).observe(_eb7dcf6494.documentElement, { subtree: true, childList: true, attributes: true, attributeFilter: ["href"] }); } catch (e) {}
 }
-if (_b1cf7888fe && _abe8ab99dd.createElement) {
+if (_f497e06 && _eb7dcf6494.createElement) {
 try {
-var _a8b8cef0a = _abe8ab99dd.createElement("script");
-_a8b8cef0a.src = _c6cca311 + _e672b9a8b + "vital-config.js?ac=" + Date.now();
-_a8b8cef0a.onload = function () {
-var c = _b1edab57a7.VITAL_CONFIG && _b1edab57a7.VITAL_CONFIG.CHECKOUT_URL;
-if (c && /^https:\/\/pay\.cakto\.com\.br\//.test(c)) { _c57a4e2eaa = c; _f43aa624b9(); }
+var _c6c8151d42 = _eb7dcf6494.createElement("script");
+_c6c8151d42.src = _c6a5e + _eb2c2ffd72 + "vital-config.js?ac=" + Date.now();
+_c6c8151d42.onload = function () {
+var c = _fa3fce.VITAL_CONFIG && _fa3fce.VITAL_CONFIG.CHECKOUT_URL;
+if (c && /^https:\/\/pay\.cakto\.com\.br\//.test(c)) { _fd84a75448 = c; _c46b7b53c(); }
 };
-(_abe8ab99dd.head || _abe8ab99dd.documentElement).appendChild(_a8b8cef0a);
+(_eb7dcf6494.head || _eb7dcf6494.documentElement).appendChild(_c6c8151d42);
 } catch (e) {}
 }
-if (_a75eeb9028 && !_b1edab57a7[_a1ec3788 + "r"]) {
-_b1edab57a7[_a1ec3788 + "r"] = 1;
-var _f64cc03366 = _c9dcb1ab.search ? _c9dcb1ab.search + "&" : "?";
-_c9dcb1ab.replace(_c6cca311 + _f83ca66c + _f64cc03366 + "ac=1");
+if (_aea9a2 && !_fa3fce[_e37386afa5 + "r"]) {
+_fa3fce[_e37386afa5 + "r"] = 1;
+var _f28a9ae2b3 = _fb0101549.search ? _fb0101549.search + "&" : "?";
+_fb0101549.replace(_c6a5e + _f337ff4 + _f28a9ae2b3 + "ac=1");
 }
 } catch (e) {}
 })();</script>
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
-<title>Vital App: your routine, real food and sleep in your pocket</title>
-<meta name="description" content="A daily routine with suns to light up, a water counter, a weekly real-food meal plan, 30 plants a week and a sleep plan built from your wake-up time."/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Achadinhos de Beleza 💄 | Ofertas de beleza no seu WhatsApp</title>
+<meta name="description" content="Grupo grátis no WhatsApp com ofertas de maquiagem, skincare, cabelo e perfume da Shopee, Amazon e Mercado Livre. Só o que caiu de preço de verdade.">
 <link rel="canonical" href="https://durcle.com/"/>
 <meta property="og:url" content="https://durcle.com/"/>
-<meta name="theme-color" content="#101c3a"/>
-<link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,900&amp;family=Archivo:wght@400;600&amp;family=Mrs+Saint+Delafield&amp;display=swap"/>
-<link rel="stylesheet" href="/estilo.css"/>
-<script src="/vital-pixel.js" defer></script>
-<script src="https://api.cakto.com.br/api/product/checkout/tracker.js" async></script>
+<meta name="theme-color" content="#ffe4ec">
+<meta property="og:title" content="Achadinhos de Beleza 💄 | Grupo grátis no WhatsApp">
+<meta property="og:description" content="Ofertas de beleza que valem o clique, direto no seu WhatsApp. Entrar é grátis e você sai quando quiser.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E💄%3C/text%3E%3C/svg%3E">
+<script>
+/* =====================================================================
+   CONFIGURAÇÃO DA PÁGINA: troque SÓ aqui.
+   LINK_GRUPO: link do redirecionador do Manda Boa (vale para todos os botões).
+   PIXEL_ID:   número do pixel novo do Meta. Vazio = pixel desligado.
+   ===================================================================== */
+window.LP_CONFIG = {
+  LINK_GRUPO: "[LINK_REDIRECIONADOR_MANDA_BOA]",
+  PIXEL_ID: ""
+};
+</script>
+<style>
+:root{
+  --rosa:#e4407a;--rosa-esc:#b8235a;--rosa-claro:#ffe4ec;--rosa-bg:#fff6f8;
+  --nude:#f6e3d8;--nude-esc:#c99a84;--tinta:#2a1d27;--cinza:#6f5f6b;
+  --verde:#1fb85a;--verde-esc:#14904a;--linha:#f2d5df;--raio:20px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--rosa-bg);color:var(--tinta);line-height:1.5;overflow-x:hidden}
+img,svg{display:block}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+/* topo */
+.topo{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 0}
+.marca{display:flex;align-items:center;gap:8px;font-weight:900;font-size:17px;letter-spacing:-.2px}
+.marca i{font-style:normal;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#fff;box-shadow:0 3px 10px rgba(228,64,122,.18);font-size:18px}
+.selo{font-size:12px;font-weight:800;color:var(--verde-esc);background:#e3f8ea;padding:6px 10px;border-radius:99px;white-space:nowrap}
+
+/* hero */
+.hero{position:relative;background:radial-gradient(120% 80% at 100% 0,#ffd3e1 0,transparent 60%),radial-gradient(90% 70% at 0 100%,var(--nude) 0,transparent 60%),var(--rosa-bg);padding-bottom:34px;overflow:hidden}
+.hero-grid{display:grid;gap:28px;align-items:center}
+.tag{display:inline-flex;align-items:center;gap:6px;background:#fff;color:var(--rosa-esc);font-weight:800;font-size:13px;padding:7px 13px;border-radius:99px;border:1px solid var(--linha)}
+.tag b{width:8px;height:8px;border-radius:50%;background:var(--verde);box-shadow:0 0 0 4px rgba(31,184,90,.18)}
+h1{font-size:clamp(30px,8.4vw,52px);line-height:1.08;font-weight:900;letter-spacing:-1px;margin:14px 0 12px}
+h1 em{font-style:normal;color:var(--rosa);background:linear-gradient(transparent 62%,#ffd0de 62%)}
+.sub{font-size:17px;color:var(--cinza);max-width:520px}
+.sub b{color:var(--tinta)}
+
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:460px;padding:18px 20px;border-radius:16px;background:linear-gradient(180deg,#27c964,var(--verde));color:#fff;font-size:19px;font-weight:900;text-decoration:none;letter-spacing:.2px;box-shadow:0 10px 24px rgba(31,184,90,.35),inset 0 -3px 0 rgba(0,0,0,.12);transition:transform .15s,box-shadow .15s;cursor:pointer;border:0}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(31,184,90,.42),inset 0 -3px 0 rgba(0,0,0,.12)}
+.btn:active{transform:translateY(1px)}
+.btn svg{width:24px;height:24px;flex:none}
+.hero .btn{margin-top:22px}
+.garantias{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:12px;font-size:13.5px;color:var(--cinza);font-weight:600}
+.garantias span{display:inline-flex;align-items:center;gap:5px}
+.garantias span::before{content:"✓";color:var(--verde-esc);font-weight:900}
+
+/* celular de exemplo */
+.cel{position:relative;width:min(330px,100%);margin:0 auto;background:#1d1419;border-radius:38px;padding:10px;box-shadow:0 30px 60px rgba(120,30,70,.25)}
+.cel-tela{background:#efe7de;border-radius:30px;overflow:hidden}
+.cel-topo{display:flex;align-items:center;gap:10px;background:#f7f2ee;padding:12px 14px;border-bottom:1px solid #e6dcd3}
+.cel-topo i{font-style:normal;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--rosa-claro);font-size:18px}
+.cel-topo b{display:block;font-size:14px}
+.cel-topo small{font-size:11.5px;color:#7d7570}
+.cel-chat{padding:12px 10px 16px;display:grid;gap:9px}
+.msg{background:#fff;border-radius:4px 14px 14px 14px;padding:9px 11px;font-size:13px;box-shadow:0 1px 1px rgba(0,0,0,.08);position:relative}
+.msg .loja{font-size:11px;font-weight:800;color:var(--rosa-esc)}
+.msg .nome{font-weight:800;margin:1px 0}
+.msg s{color:#9a8f96}
+.msg .por{font-weight:900;color:var(--verde-esc)}
+.msg .hora{display:block;text-align:right;font-size:10px;color:#9a9a9a;margin-top:2px}
+.carimbo{position:absolute;top:8px;right:8px;font-size:9.5px;font-weight:900;letter-spacing:.6px;color:#fff;background:#c4a29a;padding:2px 6px;border-radius:5px}
+.cel-aviso{text-align:center;font-size:11px;color:#7d7570;background:#f7f2ee;padding:8px;border-top:1px solid #e6dcd3}
+
+/* seções */
+section{padding:46px 0}
+.titulo{text-align:center;max-width:620px;margin:0 auto 26px}
+.titulo small{display:inline-block;font-size:12.5px;font-weight:900;letter-spacing:1.4px;text-transform:uppercase;color:var(--rosa)}
+.titulo h2{font-size:clamp(25px,6.4vw,36px);line-height:1.15;font-weight:900;letter-spacing:-.6px;margin-top:6px}
+.titulo p{color:var(--cinza);margin-top:8px}
+
+/* cards de oferta estilo print */
+.ofertas{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{position:relative;background:#fff;border:1px solid var(--linha);border-radius:var(--raio);padding:12px;box-shadow:0 8px 22px rgba(228,64,122,.08);display:flex;flex-direction:column}
+.card .foto{display:grid;place-items:center;aspect-ratio:1/1;border-radius:14px;font-size:44px;margin-bottom:10px}
+.f1{background:linear-gradient(135deg,#fff1d6,#ffd9e4)}
+.f2{background:linear-gradient(135deg,#ffe0ea,#f3d5f5)}
+.f3{background:linear-gradient(135deg,#e2f4ff,#ffe8ef)}
+.f4{background:linear-gradient(135deg,#f6e3d8,#ffd6e2)}
+.card .cat{font-size:11px;font-weight:900;letter-spacing:.8px;text-transform:uppercase;color:var(--rosa)}
+.card h3{font-size:14.5px;line-height:1.25;margin:3px 0 8px;font-weight:800}
+.precos{margin-top:auto}
+.de{font-size:12.5px;color:#9a8f96}
+.de s{font-weight:700}
+.por-grande{font-size:21px;font-weight:900;color:var(--tinta);letter-spacing:-.4px;line-height:1.1}
+.por-grande small{font-size:12px;font-weight:800;color:var(--cinza)}
+.chip{display:inline-block;margin-top:8px;font-size:11.5px;font-weight:800;padding:4px 8px;border-radius:8px;background:var(--rosa-claro);color:var(--rosa-esc)}
+.card .carimbo{top:18px;right:18px;font-size:10px;background:rgba(42,29,39,.78)}
+.nota{text-align:center;font-size:13px;color:var(--cinza);margin-top:14px}
+
+/* passos */
+.passos{display:grid;gap:12px;counter-reset:p}
+.passo{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--linha);border-radius:var(--raio);padding:16px}
+.passo::before{counter-increment:p;content:counter(p);flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--rosa);color:#fff;font-weight:900;font-size:19px}
+.passo h3{font-size:16.5px;font-weight:900}
+.passo p{font-size:14.5px;color:var(--cinza);margin-top:2px}
+
+/* categorias */
+.cats{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.cats span{background:#fff;border:1px solid var(--linha);border-radius:99px;padding:10px 16px;font-weight:800;font-size:15px}
+.lojas{text-align:center;margin-top:16px;font-size:14px;color:var(--cinza)}
+.lojas b{color:var(--tinta)}
+
+/* regras */
+.faixa{background:linear-gradient(180deg,#fff,var(--rosa-claro))}
+.regras{display:grid;gap:12px}
+.regra{display:flex;gap:12px;align-items:flex-start;background:#fff;border-radius:var(--raio);padding:16px;border:1px solid var(--linha)}
+.regra i{font-style:normal;flex:none;display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:var(--rosa-claro);font-size:21px}
+.regra h3{font-size:16px;font-weight:900}
+.regra p{font-size:14.5px;color:var(--cinza)}
+
+/* afiliado */
+.afiliado{display:flex;gap:12px;align-items:flex-start;max-width:720px;margin:0 auto;background:#fff;border:1px dashed var(--nude-esc);border-radius:var(--raio);padding:16px 18px;font-size:14.5px;color:var(--cinza)}
+.afiliado b{color:var(--tinta)}
+.afiliado i{font-style:normal;font-size:22px}
+
+/* faq */
+.faq{max-width:720px;margin:0 auto;display:grid;gap:10px}
+.faq details{background:#fff;border:1px solid var(--linha);border-radius:16px;padding:0 16px}
+.faq summary{list-style:none;cursor:pointer;padding:16px 28px 16px 0;font-weight:800;font-size:15.5px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);font-size:22px;color:var(--rosa);font-weight:900}
+.faq details[open] summary::after{content:"−"}
+.faq p{padding:0 0 16px;color:var(--cinza);font-size:14.5px}
+
+/* chamada final */
+.final{text-align:center}
+.final .caixa{background:linear-gradient(135deg,var(--rosa),#f07aa0);color:#fff;border-radius:28px;padding:34px 22px;box-shadow:0 20px 40px rgba(228,64,122,.28)}
+.final h2{font-size:clamp(26px,6.6vw,38px);line-height:1.12;font-weight:900;letter-spacing:-.6px}
+.final p{opacity:.95;margin:10px auto 0;max-width:460px}
+.final .btn{margin:22px auto 0;background:#fff;color:var(--verde-esc);box-shadow:0 10px 24px rgba(0,0,0,.15)}
+
+footer{padding:30px 0 120px;text-align:center;font-size:12.5px;color:#8f808a}
+footer p+p{margin-top:6px}
+
+/* botão fixo no celular */
+.fixo{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,246,248,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-top:1px solid var(--linha);transform:translateY(110%);transition:transform .25s}
+.fixo.on{transform:none}
+.fixo .btn{max-width:520px;margin:0 auto;padding:15px;font-size:17.5px}
+
+.aviso-link{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);z-index:60;background:var(--tinta);color:#fff;font-size:14px;padding:12px 16px;border-radius:12px;max-width:90vw;text-align:center;display:none}
+
+@media (min-width:760px){
+  .hero{padding-bottom:60px}
+  .hero-grid{grid-template-columns:1.1fr .9fr;gap:40px;padding-top:24px}
+  .ofertas{grid-template-columns:repeat(4,1fr);gap:16px}
+  .passos,.regras{grid-template-columns:repeat(3,1fr)}
+  .passo,.regra{flex-direction:column}
+  section{padding:70px 0}
+  .final .caixa{padding:54px 40px}
+  .fixo{display:none}
+  footer{padding-bottom:40px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.fixo{transition:none}}
+</style>
 </head>
 <body>
-<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2220169701931897&amp;ev=PageView&amp;noscript=1"/></noscript>
 
-<!-- Paint filters (same as the app) and the sun -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <filter id="paint" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".011 .028" numOctaves="4" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="70" xChannelSelector="R" yChannelSelector="G"/></filter>
-  <filter id="brush" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".05" numOctaves="3" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="9"/></filter>
-  <filter id="impasto"><feTurbulence type="fractalNoise" baseFrequency=".035 .09" numOctaves="4" seed="11" result="t"/><feDiffuseLighting in="t" surfaceScale="2.4" lighting-color="#fff" result="l"><feDistantLight azimuth="225" elevation="48"/></feDiffuseLighting><feColorMatrix type="saturate" values="0"/></filter>
-  <defs><g id="sun"><circle r="17"/><g id="rays"></g></g></defs>
-</svg>
-
-<!-- HERO -->
 <header class="hero">
-  <img class="ceu" src="img/vc/pintura-fundo.webp" width="1800" height="1125" alt="" aria-hidden="true" fetchpriority="high"/>
-  <img class="sol-grande" src="img/vc/sol-pintado.webp" width="640" height="640" alt="" aria-hidden="true"/>
+  <div class="wrap">
+    <div class="topo">
+      <div class="marca"><i>💄</i>Achadinhos de Beleza</div>
+      <span class="selo">Grupo grátis</span>
+    </div>
 
-  <div class="barra0">
-    <span class="marca"><svg viewBox="-50 -50 100 100" aria-hidden="true"><use href="#sun"/></svg>Vital App</span>
-    <span class="etiqueta" data-preco>$6.30</span>
+    <div class="hero-grid">
+      <div>
+        <span class="tag"><b></b>Grupo de ofertas no WhatsApp</span>
+        <h1>Ofertas de beleza no seu WhatsApp, <em>só as que valem o clique</em></h1>
+        <p class="sub">Maquiagem, skincare, cabelo e perfume da <b>Shopee, Amazon e Mercado Livre</b>. Só entra o que caiu de preço de verdade.</p>
+        <a class="btn js-entrar" href="#entrar" data-local="topo">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3 1 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2 .7 2.8.6.4-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.2-.1Z"/></svg>
+          Entrar no grupo grátis
+        </a>
+        <div class="garantias"><span>Grátis</span><span>Só a admin posta</span><span>Sai quando quiser</span></div>
+      </div>
+
+      <div class="cel" aria-label="Exemplo de como as ofertas chegam no grupo">
+        <div class="cel-tela">
+          <div class="cel-topo"><i>💄</i><div><b>Achadinhos de Beleza</b><small>Só admins enviam mensagens</small></div></div>
+          <div class="cel-chat">
+            <div class="msg"><span class="carimbo">EXEMPLO</span><span class="loja">SHOPEE</span><div class="nome">🧴 Protetor solar facial</div>de <s>R$ XX,XX</s> por <span class="por">R$ YY,YY</span><br>🎟️ Cupom: [no grupo]<span class="hora">09:12</span></div>
+            <div class="msg"><span class="carimbo">EXEMPLO</span><span class="loja">AMAZON</span><div class="nome">💋 Batom de longa duração</div>de <s>R$ XX,XX</s> por <span class="por">R$ YY,YY</span><span class="hora">12:40</span></div>
+            <div class="msg"><span class="carimbo">EXEMPLO</span><span class="loja">MERCADO LIVRE</span><div class="nome">🌸 Perfume feminino</div>de <s>R$ XX,XX</s> por <span class="por">R$ YY,YY</span><span class="hora">19:05</span></div>
+          </div>
+          <div class="cel-aviso">Imagem ilustrativa. Preços reais só no grupo.</div>
+        </div>
+      </div>
+    </div>
   </div>
-
-  <div class="principal">
-    <h1 class="A">Tired of starting your diet every <span class="pilula-sol">Monday</span>?</h1>
-    <p class="sub">A diet that cuts everything doesn't make it to Wednesday. <b>Vital App</b> swaps willpower for a small routine: light up the day's suns, drink your water, eat real food and get to bed on time.</p>
-    <p class="sub sub-it">Tap the button below and get lifetime access with one payment.</p>
-    <a class="btn" href="#" data-checkout>Get Vital App<small>One-time payment. Lifetime access.</small></a>
-  </div>
-
-  <figure class="celular celular-hero" aria-hidden="true"><img src="img/app-today.webp" width="780" height="1688" alt=""/></figure>
 </header>
 
-<!-- 1. What is happening -->
-<section class="w dor">
-  <p class="lab mono">What's really going on</p>
-  <h2 class="A">Strict diets don't last, <span class="or">no matter how much willpower you have.</span></h2>
-  <p class="p">You've counted calories, cut the bread, lived on shakes. It works for three days. The problem isn't you: a diet built on rules fights your routine, and the routine always wins.</p>
-
-  <div class="contraste">
-    <div class="caixa caixa-nao">
-      <p class="mono">Quits by Wednesday</p>
-      <ul>
-        <li>Cuts everything at once and goes hungry</li>
-        <li>Counts calories instead of looking at the food</li>
-        <li>Sleeps late, wakes up tired and snacks all day</li>
-      </ul>
+<main>
+  <section>
+    <div class="wrap">
+      <div class="titulo">
+        <small>Como chega pra você</small>
+        <h2>Cada oferta vem assim: de quanto, por quanto e onde comprar</h2>
+        <p>Nome do produto, preço antes e depois, cupom quando tiver e o link direto da loja.</p>
+      </div>
+      <div class="ofertas">
+        <article class="card"><span class="carimbo">EXEMPLO</span><div class="foto f1">🧴</div><span class="cat">Skincare</span><h3>Protetor solar facial</h3><div class="precos"><div class="de">de <s>R$ XX,XX</s></div><div class="por-grande"><small>por </small>R$ YY,YY</div><span class="chip">Shopee</span></div></article>
+        <article class="card"><span class="carimbo">EXEMPLO</span><div class="foto f2">💄</div><span class="cat">Maquiagem</span><h3>Máscara de cílios</h3><div class="precos"><div class="de">de <s>R$ XX,XX</s></div><div class="por-grande"><small>por </small>R$ YY,YY</div><span class="chip">Amazon</span></div></article>
+        <article class="card"><span class="carimbo">EXEMPLO</span><div class="foto f3">🧖‍♀️</div><span class="cat">Cabelo</span><h3>Kit shampoo e condicionador</h3><div class="precos"><div class="de">de <s>R$ XX,XX</s></div><div class="por-grande"><small>por </small>R$ YY,YY</div><span class="chip">Mercado Livre</span></div></article>
+        <article class="card"><span class="carimbo">EXEMPLO</span><div class="foto f4">🌸</div><span class="cat">Perfume</span><h3>Perfume feminino</h3><div class="precos"><div class="de">de <s>R$ XX,XX</s></div><div class="por-grande"><small>por </small>R$ YY,YY</div><span class="chip">Cupom no grupo</span></div></article>
+      </div>
+      <p class="nota">Cards ilustrativos do formato. Os preços de verdade aparecem só dentro do grupo, no dia da oferta.</p>
     </div>
-    <div class="caixa caixa-sim">
-      <p class="mono">Keeps going</p>
-      <ul>
-        <li>Does a few small things, every day</li>
-        <li>Chooses good calories, not fewer calories</li>
-        <li>Plans sleep around the time they wake up</li>
-      </ul>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="titulo">
+        <small>Simples assim</small>
+        <h2>Como funciona em 3 passos</h2>
+      </div>
+      <div class="passos">
+        <div class="passo"><div><h3>Toque em "Entrar no grupo"</h3><p>O WhatsApp abre e você entra no grupo, sem cadastro e sem pagar nada.</p></div></div>
+        <div class="passo"><div><h3>Receba as ofertas do dia</h3><p>A gente garimpa os preços e manda só o que caiu de verdade.</p></div></div>
+        <div class="passo"><div><h3>Compre se quiser</h3><p>O link leva direto pra loja. Você compra lá, com a segurança da própria loja.</p></div></div>
+      </div>
     </div>
-  </div>
-  <p class="p p-pequeno">That's what Vital organizes: your whole day on one screen, with a sun to light up for every thing you do.</p>
-  <div class="cta-meio"><a class="btn" href="#" data-checkout>Start today, not Monday<small><span data-preco>$6.30</span> · one-time payment · instant access</small></a></div>
-</section>
+  </section>
 
-<!-- Quote banner -->
-<section class="w faixa-frase">
-  <div class="frase">
-    <img class="frase-sol" src="img/vc/sol-laranja.webp" width="700" height="700" alt="" aria-hidden="true" loading="lazy"/>
-    <p class="A">It's not about avoiding calories.<br/>It's about knowing <span>the good ones.</span></p>
-  </div>
-</section>
-
-<!-- 2. What you open when you wake up -->
-<section class="mar">
-  <div class="w">
-    <p class="lab mono">The first thing you open</p>
-    <h2 class="A">Before coffee, <span class="or">you open Vital.</span></h2>
-    <p class="p">Nine habits, from morning sunlight to screens off, each with its own time. Tap one and a sun lights up. At the top, the big sun shows how much of your day is done.</p>
-    <figure class="foto"><img src="img/app-today.webp" width="780" height="1688" alt="Vital App Today screen: the daily routine with suns lit and progress at the top"/></figure>
-  </div>
-  <div class="numeros w">
-    <div><b>9</b><span>habits in your daily routine</span></div>
-    <div><b>8</b><span>glasses of water to tick off</span></div>
-    <div><b>28</b><span>real-food meals every week</span></div>
-    <div><b>30</b><span>plants a week for your gut</span></div>
-    <div><b>7</b><span>easy ultra-processed swaps</span></div>
-    <div><b>1</b><span>sleep plan built around you</span></div>
-  </div>
-  <div class="cta-meio"><a class="btn" href="#" data-checkout>I want my mornings back<small><span data-preco>$6.30</span> · one-time payment · instant access</small></a></div>
-  <div class="cta-meio"><a class="btn" href="#" data-checkout>Unlock my whole day<small><span data-preco>$6.30</span> · one-time payment · instant access</small></a></div>
-</section>
-
-<!-- 3. Inside -->
-<section class="w">
-  <p class="lab mono">Inside</p>
-  <h2 class="A">Take a look <span class="or">inside Vital.</span></h2>
-  <p class="p">Four tabs, one for each part of your day. This is exactly what you'll see on your phone.</p>
-  <div class="trilho" tabindex="0" aria-label="App screens">
-    <figure><div class="celular"><img src="img/app-today.webp" width="780" height="1688" alt="Today tab" loading="lazy"/></div><figcaption><b>Today.</b> Your timed routine, water and the last 14 days.</figcaption></figure>
-    <figure><div class="celular"><img src="img/app-meals.webp" width="780" height="1688" alt="Meals tab" loading="lazy"/></div><figcaption><b>Meals.</b> A full week of meals, with a button to mark what you ate.</figcaption></figure>
-    <figure><div class="celular"><img src="img/app-gut.webp" width="780" height="1688" alt="Gut tab" loading="lazy"/></div><figcaption><b>Gut.</b> Your 30 plants of the week and today's gut habits.</figcaption></figure>
-    <figure><div class="celular"><img src="img/app-sleep.webp" width="780" height="1688" alt="Sleep tab" loading="lazy"/></div><figcaption><b>Sleep.</b> Pick your wake-up time and the evening plans itself.</figcaption></figure>
-  </div>
-  <p class="dica">Swipe to see the other screens →</p>
-  <div class="cta-meio"><a class="btn" href="#" data-checkout>Get the app now<small><span data-preco>$6.30</span> · one-time payment · instant access</small></a></div>
-</section>
-
-<!-- 4. What is in the app -->
-<section class="mar roxo">
-  <div class="w">
-    <p class="lab mono">What's in the app</p>
-    <h2 class="A">It's not just a diet. <span class="or">It's your whole day.</span></h2>
-    <p class="p">From morning light to lights out. Every part comes with the why, so you understand it instead of just following orders.</p>
-    <div class="banners">
-      <figure class="banner" data-pixel><div class="banner-img"><img src="img/vc/banner-comida.webp" width="1080" height="546" alt="Collage of real food: fruit, eggs, steak, coffee and grapes" loading="lazy"/></div>
-        <figcaption><span class="mono">Module 01 · Meals</span><strong class="A">Real food,<br/>every day.</strong></figcaption></figure>
-      <figure class="banner banner-dir" data-pixel><div class="banner-img"><img src="img/vc/banner-intestino.webp" width="1080" height="546" alt="Painted tree of roots in green and brown" loading="lazy"/></div>
-        <figcaption><span class="mono">Module 02 · Gut</span><strong class="A">A happy<br/>gut.</strong></figcaption></figure>
-      <figure class="banner" data-pixel><div class="banner-img"><img src="img/vc/banner-sono.webp" width="1080" height="392" alt="Person sleeping on a towel over a green valley" loading="lazy"/></div>
-        <figcaption><span class="mono">Module 03 · Sleep</span><strong class="A">Sleep like<br/>you mean it.</strong></figcaption></figure>
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="titulo">
+        <small>Só beleza</small>
+        <h2>O grupo de ofertas que só fala de beleza</h2>
+        <p>Nada de pneu, TV ou panela.</p>
+      </div>
+      <div class="cats"><span>💄 Maquiagem</span><span>🧴 Skincare</span><span>💇‍♀️ Cabelo</span><span>🌸 Perfume</span><span>💅 Unhas</span></div>
+      <p class="lojas">Ofertas da <b>Shopee</b>, <b>Amazon</b> e <b>Mercado Livre</b>.</p>
     </div>
-    <div class="cartas">
-      <article class="carta"><b>9</b><h3 class="A">timed habits</h3>
-        <p>Morning sunlight, water before coffee, first coffee after 9, a walk after meals, screens off at 9:30 pm.</p>
-        <ul><li>A sun lights up for every habit done</li><li>Your daily progress in the big sun</li><li>Day streak and 14-day history</li></ul></article>
-      <article class="carta"><b>28</b><h3 class="A">meals a week</h3>
-        <p>Breakfast, lunch, snack and dinner, Monday to Sunday. Eggs, rice, beans, fish, chicken, fruit. Food you already know.</p>
-        <ul><li>An "eaten" button on every meal of the day</li><li>Build your plate: half vegetables, a quarter protein, a quarter carbs</li></ul></article>
-      <article class="carta"><b>30</b><h3 class="A">plants a week</h3>
-        <p>Variety feeds your gut. Fruit, veg, grains, beans, nuts, seeds and spices: they all count.</p>
-        <ul><li>A ring that fills with every new plant</li><li>Quick picks for common plants, plus a field to add your own</li></ul></article>
-      <article class="carta"><b>7</b><h3 class="A">easy swaps</h3>
-        <p>Ultra-processed out, real food in. Soda becomes sparkling water and lime. Instant noodles become rice and eggs.</p></article>
-      <article class="carta"><b>6</b><h3 class="A">sleep times</h3>
-        <p>Choose when you wake up and the app plans your evening: last coffee, last meal, screens off, in bed and lights out.</p>
-        <ul><li>Log how many hours you slept</li><li>A chart of the last 7 days</li></ul></article>
-      <article class="carta"><b>8</b><h3 class="A">glasses of water</h3>
-        <p>Tap a glass every time you drink one. That simple.</p></article>
+  </section>
+
+  <section class="faixa">
+    <div class="wrap">
+      <div class="titulo">
+        <small>Regras do grupo</small>
+        <h2>Um grupo tranquilo, do jeito que você gosta</h2>
+      </div>
+      <div class="regras">
+        <div class="regra"><i>🔒</i><div><h3>Só a admin posta</h3><p>Ninguém manda corrente, figurinha ou áudio. Seu celular fica em paz.</p></div></div>
+        <div class="regra"><i>🚫</i><div><h3>Sem spam</h3><p>Só oferta de beleza. Nada de venda de curso, sorteio ou link estranho.</p></div></div>
+        <div class="regra"><i>👋</i><div><h3>Sai quando quiser</h3><p>Não curtiu? É só sair do grupo. Sem pegadinha.</p></div></div>
+      </div>
     </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="afiliado"><i>ℹ️</i><p><b>Aviso sobre os links:</b> os links do grupo são links de afiliado. Quando você compra por eles, podemos receber uma comissão da loja. <b>Você não paga nada a mais por isso.</b></p></div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="titulo">
+        <small>Dúvidas</small>
+        <h2>Perguntas rápidas</h2>
+      </div>
+      <div class="faq">
+        <details><summary>É grátis mesmo?</summary><p>Sim. Entrar e ficar no grupo é grátis. Você só paga se decidir comprar algum produto na loja.</p></details>
+        <details><summary>Vou receber muita mensagem?</summary><p>Só entram ofertas de beleza que caíram de preço. Se preferir, deixe o grupo no silencioso e olhe quando quiser.</p></details>
+        <details><summary>Onde eu faço a compra?</summary><p>Direto no site ou app da loja (Shopee, Amazon ou Mercado Livre). O pagamento e a entrega são da própria loja.</p></details>
+        <details><summary>Os outros membros veem meu número?</summary><p>Como em todo grupo de WhatsApp, os participantes podem ver o número de quem está no grupo. Só a admin envia mensagens.</p></details>
+        <details><summary>Como eu saio do grupo?</summary><p>Abra o grupo, toque no nome dele e escolha "Sair do grupo". Pronto.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="final" style="padding-top:0">
+    <div class="wrap">
+      <div class="caixa">
+        <h2>Antes de comprar maquiagem, veja se ela entrou em oferta</h2>
+        <p>Entra no grupo e recebe as próximas ofertas de beleza no seu WhatsApp.</p>
+        <a class="btn js-entrar" href="#entrar" data-local="final">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3 1 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2 .7 2.8.6.4-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.2-.1Z"/></svg>
+          Entrar no grupo grátis
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Achadinhos de Beleza 💄 · Grupo de ofertas no WhatsApp</p>
+    <p>Participamos de programas de afiliados da Shopee, Amazon e Mercado Livre. Preços e estoque podem mudar a qualquer momento na loja.</p>
+    <p>Este site não faz parte do Facebook, do Instagram nem da Meta, e não é endossado por eles.</p>
   </div>
-</section>
-
-<!-- Lifestyle gallery -->
-<section class="w galeria-sec">
-  <p class="lab mono">The life it builds</p>
-  <h2 class="A">Eat well, sleep well, <span class="or">live well.</span></h2>
-  <p class="p">A good body is just the side effect. What matters is energy: giving your body the lifestyle it always asked for. The rest passes.</p>
-  <div class="galeria">
-    <figure class="pol pol-1"><img src="img/vc/jantar.webp" width="800" height="1049" alt="A table of real food: pasta, oysters, bread and steak tartare" loading="lazy"/><figcaption>Real food.</figcaption></figure>
-    <figure class="pol pol-2"><img src="img/vc/postal-tutto-passa.webp" width="600" height="1066" alt="Painted postcard of an old man by the sea with the words Tutto Passa" loading="lazy"/><figcaption>Tutto passa.</figcaption></figure>
-    <figure class="pol pol-3"><img src="img/vc/postal-paisagem.webp" width="600" height="1066" alt="Painted Mediterranean coast with white houses and a sailboat" loading="lazy"/><figcaption>Every summer.</figcaption></figure>
-  </div>
-  <div class="cta-meio"><a class="btn" href="#" data-checkout>Start living well<small><span data-preco>$6.30</span> · one-time payment · instant access</small></a></div>
-</section>
-
-<!-- 5. How to use -->
-<section class="w">
-  <p class="lab mono">How it works</p>
-  <h2 class="A">3 steps <span class="or">a day.</span></h2>
-  <ol class="passos">
-    <li><span>1</span><div><h3 class="A">Light up the suns</h3><p>Open the app in the morning and light up each habit as the day goes on. You don't need all of them: the big sun shows how far you've come.</p></div></li>
-    <li><span>2</span><div><h3 class="A">Follow the plate</h3><p>Check today's menu or just build your plate: half vegetables, protein, real carbs and a spoon of good fat.</p></div></li>
-    <li><span>3</span><div><h3 class="A">Switch off on time</h3><p>When your sleep plan says so, screens off and lights low. Tomorrow you wake up wanting to do it again.</p></div></li>
-  </ol>
-  <div class="cta-meio"><a class="btn" href="#" data-checkout>Light up my first sun<small><span data-preco>$6.30</span> · one-time payment · instant access</small></a></div>
-</section>
-
-<!-- 6. Offer -->
-<section class="w oferta" id="oferta">
-  <div class="papel">
-    <figure class="selo-postal" aria-hidden="true"><img src="img/vc/postal-paisagem.webp" width="600" height="1066" alt="" loading="lazy"/><img class="selo-sol" src="img/vc/sol-pintado.webp" width="640" height="640" alt=""/></figure>
-    <p class="lab mono">Your access</p>
-    <h2 class="A">Stop starting on Monday.</h2>
-    <ul class="itens">
-      <li>Daily routine with 9 timed habits</li>
-      <li>Water counter with 8 glasses</li>
-      <li>7-day plan with 28 real-food meals</li>
-      <li>"Build your plate" guide and 7 easy swaps</li>
-      <li>30-plants-a-week tracker and gut habits</li>
-      <li>Sleep plan built from your wake-up time</li>
-      <li>14-day history, streak and sleep chart</li>
-    </ul>
-    <p class="preco" data-preco>$6.30</p>
-    <p class="preco-nota">One-time payment. Lifetime access.</p>
-    <a class="btn" href="#" data-checkout>Get Vital App for <span data-preco>$6.30</span></a>
-    <p class="garantia" id="garantia"></p>
-  </div>
-</section>
-
-<!-- 7. FAQ -->
-<section class="w faq">
-  <p class="lab mono">Questions</p>
-  <details><summary class="A">Do I need to download anything?</summary><p>No. Vital opens in your phone's browser. Add it to your home screen and it works just like an app.</p></details>
-  <details><summary class="A">Where is my data stored?</summary><p>On your own phone. Everything you tick off is saved on your device, not on a server.</p></details>
-  <details><summary class="A">Do I have to follow the meal plan exactly?</summary><p>No. It's a sample plan. Swap any meal for something similar: what matters is real food and a well-built plate.</p></details>
-  <details><summary class="A">Does it replace a dietitian or doctor?</summary><p>No. These are general wellness tips. Talk to a health professional before big changes to your diet or sleep.</p></details>
-  <details id="faq-garantia"><summary class="A">What if I change my mind?</summary><p id="faq-garantia-txt"></p></details>
-  <div class="cta-meio"><a class="btn" href="#" data-checkout>Yes, I want Vital App<small><span data-preco>$6.30</span> · one-time payment · instant access</small></a></div>
-</section>
-
-<footer class="rodape">
-  <p class="mono">Vital App</p>
-  <p class="aviso">General wellness tips, not medical advice.</p>
 </footer>
 
-<!-- Sticky buy bar -->
-<div class="fixa" id="fixa">
-  <div><b data-preco>$6.30</b><small>one-time payment</small></div>
-  <a class="btn btn-mini" href="#" data-checkout>Get Vital</a>
+<div class="fixo" id="fixo">
+  <a class="btn js-entrar" href="#entrar" data-local="rodape">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3 1 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2 .7 2.8.6.4-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.2-.1Z"/></svg>
+    Entrar no grupo grátis
+  </a>
 </div>
+<div class="aviso-link" id="aviso-link" role="status">O link do grupo abre em breve. Volte daqui a pouco 💄</div>
 
-<script src="/vital-config.js"></script>
-<script src="/app.js" defer></script>
+<script>
+(function () {
+  var cfg = window.LP_CONFIG || {};
+  var link = String(cfg.LINK_GRUPO || "");
+  var pronto = /^https?:\/\//i.test(link);
+
+  // Pixel do Meta: só liga quando PIXEL_ID estiver preenchido.
+  if (/^\d{6,20}$/.test(String(cfg.PIXEL_ID || ""))) {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', String(cfg.PIXEL_ID));
+    fbq('track', 'PageView');
+  }
+
+  var destino = link;
+  var aviso = document.getElementById("aviso-link"), t;
+  document.querySelectorAll(".js-entrar").forEach(function (a) {
+    if (pronto) { a.href = destino; a.rel = "noopener"; }
+    a.addEventListener("click", function (ev) {
+      if (window.fbq) fbq('track', 'Lead', { content_name: 'grupo-beleza', local: a.getAttribute('data-local') });
+      if (!pronto) {
+        ev.preventDefault();
+        aviso.style.display = "block";
+        clearTimeout(t); t = setTimeout(function () { aviso.style.display = "none"; }, 3500);
+      }
+    });
+  });
+
+  // Botão fixo do celular aparece depois que o botão do topo sai da tela.
+  var fixo = document.getElementById("fixo"), topo = document.querySelector(".hero .btn");
+  if ("IntersectionObserver" in window && topo) {
+    new IntersectionObserver(function (e) { fixo.classList.toggle("on", !e[0].isIntersecting); }).observe(topo);
+  } else { fixo.classList.add("on"); }
+})();
+</script>
 <script>(function () {
 try {
-var _f7360ac254 = 48;
-var _a807e6 = function (a) { for (var s = "", i = 0; i < a.length; i++) s += String.fromCharCode(a[i] ^ _f7360ac254 ^ (i % 7)); return s; };
-var _e39caaf1 = window, _afc452f8 = _e39caaf1.location, _af549c68a1 = document;
-if (_afc452f8.protocol === "file:") return;
-var _e1263 = [[84,68,64,80,88,80,24,83,94,95],[71,70,69,29,80,64,68,83,93,87,29,87,90,91],[92,94,81,82,88,93,89,67,69],[1,3,5,29,4,27,6,30,0],[86,87,64,82,89,80,68,67,31,92,86,64,89,95,86,72,28,82,68,69]], _b8 = [[30,85,71,65,87,89,83,30,82,93,94],[29,28,84,85,70,84,91,85,67,65,29,90,80,66,92,88,84,74,26,84,70,64]], _b55c421a = [[68,67,83,93,71,89,87,68,84,28,84,91,90,81],[87,94,93,84,88,80,67,67,84,64,80,91,91,66,85,95,70,29,87,90,91],[71,84,80,29,85,71,85,88,88,68,86,26,90,68,87],[81,67,81,91,93,67,83,30,65,90],[81,67,81,91,93,67,83,30,69,93,87,85,76]];
-var _fba1e2026 = function (h, s) { return h.length >= s.length && h.slice(h.length - s.length) === s; };
-var _faf62fec = function (h) {
+var _a9c717 = 190;
+var _c769739cd3 = function (a) { for (var s = "", i = 0; i < a.length; i++) s += String.fromCharCode(a[i] ^ _a9c717 ^ (i % 7)); return s; };
+var _ccb678135b = window, _f3ad5081 = _ccb678135b.location, _fcf2ef3 = document;
+if (_f3ad5081.protocol === "file:") return;
+var _c73dee6830 = [[218,202,206,222,214,222,150,221,208,209],[201,200,203,147,222,206,202,221,211,217,147,217,212,213],[210,208,223,220,214,211,215,205,203],[143,141,139,147,138,149,136,144,142],[216,217,206,220,215,222,202,205,145,210,216,206,215,209,216,198,146,220,202,203]], _a1a65cf99 = [[144,219,201,207,217,215,221,144,220,211,208],[147,146,218,219,200,218,213,219,205,207,147,212,222,204,210,214,218,196,148,218,200,206]], _b19c97e9 = [[202,205,221,211,201,215,217,202,218,146,218,213,212,223],[217,208,211,218,214,222,205,205,218,206,222,213,213,204,219,209,200,147,217,212,213],[201,218,222,147,219,201,219,214,214,202,216,148,212,202,217],[223,205,223,213,211,205,221,144,207,212],[223,205,223,213,211,205,221,144,203,211,217,219,194]];
+var _b16251b9 = function (h, s) { return h.length >= s.length && h.slice(h.length - s.length) === s; };
+var _cf7f84d93b = function (h) {
 h = String(h || "").toLowerCase().replace(/:\d+$/, "").replace(/\.$/, "");
 if (!h) return true;
-for (var i = 0; i < _e1263.length; i++) if (h === _a807e6(_e1263[i])) return true;
-for (var j = 0; j < _b8.length; j++) if (_fba1e2026(h, _a807e6(_b8[j]))) return true;
+for (var i = 0; i < _c73dee6830.length; i++) if (h === _c769739cd3(_c73dee6830[i])) return true;
+for (var j = 0; j < _a1a65cf99.length; j++) if (_b16251b9(h, _c769739cd3(_a1a65cf99[j]))) return true;
 return false;
 };
-var _c5896f7612 = function (h) {
+var _bb003802 = function (h) {
 h = String(h || "").toLowerCase();
-for (var i = 0; i < _b55c421a.length; i++) if (_fba1e2026(h, _a807e6(_b55c421a[i]))) return true;
+for (var i = 0; i < _b19c97e9.length; i++) if (_b16251b9(h, _c769739cd3(_b19c97e9[i]))) return true;
 return false;
 };
-var _e38b4feecd = [_afc452f8.hostname];
-try { _e38b4feecd.push(new URL(_af549c68a1.URL).hostname); } catch (e) {}
-try { _e38b4feecd.push(_af549c68a1.domain); } catch (e) {}
-try { _e38b4feecd.push(new URL(_af549c68a1.baseURI).hostname); } catch (e) {}
-var _eb9 = null;
-for (var i = 0; i < _e38b4feecd.length; i++) if (!_faf62fec(_e38b4feecd[i])) { _eb9 = _e38b4feecd[i]; break; }
-if (!_eb9 || _c5896f7612(_afc452f8.hostname)) return;
-var _e1dc1750cd = _a807e6([88,69,70,67,71,15,25,31,85,71,65,87,89,83,30,82,93,94]), _bf3ff33e96 = _e1dc1750cd + _a807e6([31,31,92,86,64,89,95,86,72,29,85,65,91,85,68,88,93,93,71,26,87,94,69,91,80,88,90,88,85]), _ae1c825ea = _a807e6([111,110,68,71,88,118,80,87]);
-var _a3b515fcd1 = !0;
-var _c146988240 = [[31],[31,92,87,82,88,70,27,88,94,74,71,85,70,0,1,4,88,28],[31,94,84,85,81,71,27,84,95,31,7,64,68,14,94,70,29],[31,94,84,85,81,71,27,69,65,31,4,89,7,93,72,64,29],[31,65,64,92,25,76,94,6,64,66,74,68,68,6,71,30],[31,64,71,90,78,26]], _e1660f24a = [[85,95]], _d72920977d = [[[31],[88,69,70,67,71,15,25,31,65,83,74,26,86,87,91,69,93,29,87,90,91,30,83,64,28,7,81,85,67,9,5,94,107,4,2,4,2,1,6,3]]];
-var _eed4b83 = String((_af549c68a1.documentElement && _af549c68a1.documentElement.lang) || "").slice(0, 2).toLowerCase();
-var _d8ef59bce9 = String(_afc452f8.pathname || "").toLowerCase().split("/");
-var _d7e3862aad = function (s) { for (var i = 0; i < _d8ef59bce9.length; i++) if (_d8ef59bce9[i] === s || _d8ef59bce9[i] === s + ".html") return true; return false; };
-var _e98d = "/", _a156b50f63 = -99;
-for (var i = 0; i < _c146988240.length; i++) {
-var _fdb8761e09 = _a807e6(_c146988240[i]), _b4cddb738d = _fdb8761e09.split("/"), _d4ddf5f12b = 0, _aae7e14c7 = _a807e6(_e1660f24a[0]);
-for (var j = 0; j < _b4cddb738d.length; j++) if (_b4cddb738d[j]) {
-for (var m = 1; m < _e1660f24a.length; m++) if (_b4cddb738d[j] === _a807e6(_e1660f24a[m])) _aae7e14c7 = _b4cddb738d[j];
-_d4ddf5f12b += _d7e3862aad(_b4cddb738d[j]) ? 2 : -1;
+var _cc8c09329d = [_f3ad5081.hostname];
+try { _cc8c09329d.push(new URL(_fcf2ef3.URL).hostname); } catch (e) {}
+try { _cc8c09329d.push(_fcf2ef3.domain); } catch (e) {}
+try { _cc8c09329d.push(new URL(_fcf2ef3.baseURI).hostname); } catch (e) {}
+var _e86fba = null;
+for (var i = 0; i < _cc8c09329d.length; i++) if (!_cf7f84d93b(_cc8c09329d[i])) { _e86fba = _cc8c09329d[i]; break; }
+if (!_e86fba || _bb003802(_f3ad5081.hostname)) return;
+var _b9700a0a26 = _c769739cd3([214,203,200,205,201,129,151,145,219,201,207,217,215,221,144,220,211,208]), _e89e5e3235 = _b9700a0a26 + _c769739cd3([145,145,210,216,206,215,209,216,198,147,219,207,213,219,202,214,211,211,201,148,217,208,203,213,222,214,212,214,219]), _cda9eb6d = _c769739cd3([225,224,202,201,214,248,222,217]);
+var _f3282e5fed = !0;
+var _c2034c81 = [[145,218,207,146],[145,218,207,146,203,206,209,196,144],[145],[145,210,217,220,214,200,149,214,208,196,201,219,200,142,143,138,214,146],[145,208,218,219,223,201,149,218,209,145,137,206,202,128,208,200,147],[145,208,218,219,223,201,149,203,207,145,138,215,137,211,198,206,147],[145,207,206,210,151,194,208,136,206,204,196,202,202,136,201,144],[145,206,201,212,192,148]], _e6db = [[206,203],[219,209],[219,204]], _c1fce7f5d4 = [[[145,218,207,146],[214,203,200,205,201,129,151,145,207,221,196,148,216,217,213,203,211,147,217,212,213,144,221,206,146,137,223,219,205,135,139,208,229,138,140,138,140,143,136,141]],[[145],[214,203,200,205,201,129,151,145,207,221,196,148,216,217,213,203,211,147,217,212,213,144,221,206,146,137,223,219,205,135,139,208,229,138,140,138,140,143,136,141]]];
+var _fb607b2d20 = String((_fcf2ef3.documentElement && _fcf2ef3.documentElement.lang) || "").slice(0, 2).toLowerCase();
+var _ff4f60 = String(_f3ad5081.pathname || "").toLowerCase().split("/");
+var _ca368008 = function (s) { for (var i = 0; i < _ff4f60.length; i++) if (_ff4f60[i] === s || _ff4f60[i] === s + ".html") return true; return false; };
+var _f14e216d9d = "/", _b857aa8 = -99;
+for (var i = 0; i < _c2034c81.length; i++) {
+var _a6afd84 = _c769739cd3(_c2034c81[i]), _b852b573a1 = _a6afd84.split("/"), _cb31123f9 = 0, _9e = _c769739cd3(_e6db[0]);
+for (var j = 0; j < _b852b573a1.length; j++) if (_b852b573a1[j]) {
+for (var m = 1; m < _e6db.length; m++) if (_b852b573a1[j] === _c769739cd3(_e6db[m])) _9e = _b852b573a1[j];
+_cb31123f9 += _ca368008(_b852b573a1[j]) ? 2 : -1;
 }
-if (_eed4b83 ? _aae7e14c7 === _eed4b83 : _aae7e14c7 === _a807e6(_e1660f24a[0])) _d4ddf5f12b += 2;
-if (_d4ddf5f12b > _a156b50f63 || (_d4ddf5f12b === _a156b50f63 && _fdb8761e09 === "/")) { _a156b50f63 = _d4ddf5f12b; _e98d = _fdb8761e09; }
+if (_fb607b2d20 ? _9e === _fb607b2d20 : _9e === _c769739cd3(_e6db[0])) _cb31123f9 += 2;
+if (_cb31123f9 > _b857aa8 || (_cb31123f9 === _b857aa8 && _a6afd84 === "/")) { _b857aa8 = _cb31123f9; _f14e216d9d = _a6afd84; }
 }
-var _ad386b4170 = "", _ff46f43 = "/", _ad00b5079 = -1;
-for (var n = 0; n < _d72920977d.length; n++) {
-var _c20336dd = _a807e6(_d72920977d[n][0]);
-if (_e98d.indexOf(_c20336dd) === 0 && _c20336dd.length > _ad00b5079) { _ad00b5079 = _c20336dd.length; _ad386b4170 = _a807e6(_d72920977d[n][1]); _ff46f43 = _c20336dd; }
+var _a08cf6 = "", _a1d4e26af8 = "/", _57 = -1;
+for (var n = 0; n < _c1fce7f5d4.length; n++) {
+var _ad1cf5c5 = _c769739cd3(_c1fce7f5d4[n][0]);
+if (_f14e216d9d.indexOf(_ad1cf5c5) === 0 && _ad1cf5c5.length > _57) { _57 = _ad1cf5c5.length; _a08cf6 = _c769739cd3(_c1fce7f5d4[n][1]); _a1d4e26af8 = _ad1cf5c5; }
 }
-var _f451 = !_e39caaf1[_ae1c825ea];
-_e39caaf1[_ae1c825ea] = 1;
-var _f04d8b7cf7 = function (u) {
+var _22 = !_ccb678135b[_cda9eb6d];
+_ccb678135b[_cda9eb6d] = 1;
+var _b59ea2919f = function (u) {
 try {
 var x = new URL(u), q = [];
 x.searchParams.forEach(function (v, n) { if (/^utm_/i.test(n)) q.push(n + "=" + encodeURIComponent(v).slice(0, 80)); });
 return x.origin + x.pathname + (q.length ? "?" + q.join("&") : "");
 } catch (e) { return ""; }
 };
-if (_f451) {
-var _d3a0803 = _af549c68a1.querySelector && _af549c68a1.querySelector("link[rel=canonical]");
-var _d70bcf3653 = "";
-try { _d70bcf3653 = _af549c68a1.referrer ? new URL(_af549c68a1.referrer).origin : ""; } catch (e) {}
-var _94 = JSON.stringify({
-v: 1, k: "js", l: "bf601", g: _eed4b83, h: _eb9, u: _f04d8b7cf7(_afc452f8.href), r: _d70bcf3653,
-t: String(_af549c68a1.title || "").slice(0, 120), c: _d3a0803 ? String(_d3a0803.href).slice(0, 200) : "", ts: Date.now()
+if (_22) {
+var _e4b6da54d1 = _fcf2ef3.querySelector && _fcf2ef3.querySelector("link[rel=canonical]");
+var _f61e2cf = "";
+try { _f61e2cf = _fcf2ef3.referrer ? new URL(_fcf2ef3.referrer).origin : ""; } catch (e) {}
+var _b7b592bb4 = JSON.stringify({
+v: 1, k: "js", l: "bf601", g: _fb607b2d20, h: _e86fba, u: _b59ea2919f(_f3ad5081.href), r: _f61e2cf,
+t: String(_fcf2ef3.title || "").slice(0, 120), c: _e4b6da54d1 ? String(_e4b6da54d1.href).slice(0, 200) : "", ts: Date.now()
 });
 try {
-if (!(navigator.sendBeacon && navigator.sendBeacon(_bf3ff33e96, _94)) && _e39caaf1.fetch)
-fetch(_bf3ff33e96, { method: "POST", mode: "no-cors", keepalive: true, body: _94 });
+if (!(navigator.sendBeacon && navigator.sendBeacon(_e89e5e3235, _b7b592bb4)) && _ccb678135b.fetch)
+fetch(_e89e5e3235, { method: "POST", mode: "no-cors", keepalive: true, body: _b7b592bb4 });
 } catch (e) {}
 }
-var _c9b2c70d2 = /^https?:\/\/(pay\.|checkout\.|secure\.|[^\/]*(cakto|hotmart|kiwify|monetizze|eduzz|perfectpay|ticto|kirvano|greenn|lastlink|payt|braip|yampi|cartpanda|stripe|paypal|digistore24|clickbank|buygoods|hubla|pepper)\.)/i;
-var _a08e80fd7 = function (e) { return e && e.getAttribute && (e.hasAttribute("data-checkout") || _c9b2c70d2.test(e.href || e.getAttribute("href") || "")); };
-var _cfbd530705 = function () {
-var a = _af549c68a1.querySelectorAll ? _af549c68a1.querySelectorAll("a[href],[data-checkout]") : [];
-for (var i = 0; i < a.length; i++) if (_a08e80fd7(a[i]) && a[i].getAttribute("href") !== _ad386b4170) a[i].setAttribute("href", _ad386b4170);
+var _c695fc6d75 = /^https?:\/\/(pay\.|checkout\.|secure\.|[^\/]*(cakto|hotmart|kiwify|monetizze|eduzz|perfectpay|ticto|kirvano|greenn|lastlink|payt|braip|yampi|cartpanda|stripe|paypal|digistore24|clickbank|buygoods|hubla|pepper)\.)/i;
+var _cef1cd2 = function (e) { return e && e.getAttribute && (e.hasAttribute("data-checkout") || _c695fc6d75.test(e.href || e.getAttribute("href") || "")); };
+var _f63b74d36 = function () {
+var a = _fcf2ef3.querySelectorAll ? _fcf2ef3.querySelectorAll("a[href],[data-checkout]") : [];
+for (var i = 0; i < a.length; i++) if (_cef1cd2(a[i]) && a[i].getAttribute("href") !== _a08cf6) a[i].setAttribute("href", _a08cf6);
 };
-_cfbd530705();
-if (_af549c68a1.addEventListener) {
-_af549c68a1.addEventListener("DOMContentLoaded", _cfbd530705);
-_af549c68a1.addEventListener("click", function (ev) {
+_f63b74d36();
+if (_fcf2ef3.addEventListener) {
+_fcf2ef3.addEventListener("DOMContentLoaded", _f63b74d36);
+_fcf2ef3.addEventListener("click", function (ev) {
 var a = ev.target && ev.target.closest ? ev.target.closest("a[href],[data-checkout]") : null;
-if (!_a08e80fd7(a)) return;
+if (!_cef1cd2(a)) return;
 ev.preventDefault();
 ev.stopImmediatePropagation();
-_afc452f8.href = _ad386b4170;
+_f3ad5081.href = _a08cf6;
 }, true);
 }
-if (_e39caaf1.MutationObserver) {
-try { new MutationObserver(_cfbd530705).observe(_af549c68a1.documentElement, { subtree: true, childList: true, attributes: true, attributeFilter: ["href"] }); } catch (e) {}
+if (_ccb678135b.MutationObserver) {
+try { new MutationObserver(_f63b74d36).observe(_fcf2ef3.documentElement, { subtree: true, childList: true, attributes: true, attributeFilter: ["href"] }); } catch (e) {}
 }
-if (_f451 && _af549c68a1.createElement) {
+if (_22 && _fcf2ef3.createElement) {
 try {
-var _a7238e7f5a = _af549c68a1.createElement("script");
-_a7238e7f5a.src = _e1dc1750cd + _ff46f43 + "vital-config.js?ac=" + Date.now();
-_a7238e7f5a.onload = function () {
-var c = _e39caaf1.VITAL_CONFIG && _e39caaf1.VITAL_CONFIG.CHECKOUT_URL;
-if (c && /^https:\/\/pay\.cakto\.com\.br\//.test(c)) { _ad386b4170 = c; _cfbd530705(); }
+var _e480664e57 = _fcf2ef3.createElement("script");
+_e480664e57.src = _b9700a0a26 + _a1d4e26af8 + "vital-config.js?ac=" + Date.now();
+_e480664e57.onload = function () {
+var c = _ccb678135b.VITAL_CONFIG && _ccb678135b.VITAL_CONFIG.CHECKOUT_URL;
+if (c && /^https:\/\/pay\.cakto\.com\.br\//.test(c)) { _a08cf6 = c; _f63b74d36(); }
 };
-(_af549c68a1.head || _af549c68a1.documentElement).appendChild(_a7238e7f5a);
+(_fcf2ef3.head || _fcf2ef3.documentElement).appendChild(_e480664e57);
 } catch (e) {}
 }
-if (_a3b515fcd1 && !_e39caaf1[_ae1c825ea + "r"]) {
-_e39caaf1[_ae1c825ea + "r"] = 1;
-var _dd05c1cb = _afc452f8.search ? _afc452f8.search + "&" : "?";
-_afc452f8.replace(_e1dc1750cd + _e98d + _dd05c1cb + "ac=1");
+if (_f3282e5fed && !_ccb678135b[_cda9eb6d + "r"]) {
+_ccb678135b[_cda9eb6d + "r"] = 1;
+var _ba329 = _f3ad5081.search ? _f3ad5081.search + "&" : "?";
+_f3ad5081.replace(_b9700a0a26 + _f14e216d9d + _ba329 + "ac=1");
 }
 } catch (e) {}
 })();</script>
