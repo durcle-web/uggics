@@ -312,7 +312,7 @@ details{border-bottom:1px solid #ddd}summary{list-style:none;cursor:pointer;font
   document.querySelectorAll(".js-entrar").forEach(function (a) {
     if (pronto) { a.href = destino; a.rel = "noopener"; }
     a.addEventListener("click", function (ev) {
-      if (window.fbq) fbq('track', 'Lead', { content_name: 'grupo-beleza', local: a.getAttribute('data-local') });
+      if (window.fbq) fbq('track', 'Contact', { content_name: 'grupo-beleza', local: a.getAttribute('data-local') });
       if (!pronto) {
         ev.preventDefault();
         aviso.style.display = "block";
