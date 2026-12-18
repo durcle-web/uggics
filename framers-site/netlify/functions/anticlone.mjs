@@ -27,12 +27,15 @@ const corta = (s, n) => String(s ?? "").replace(/[\u0000-\u001f]/g, " ").slice(0
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const hostDe = (u) => { try { return new URL(u).hostname.toLowerCase().replace(/\.$/, ""); } catch { return ""; } };
 
+// Nomes do projeto na Netlify (o antigo fica só durante a troca).
+const NOMES = ["achadinhosdebeleza", "fframers"];
+
 function oficial(h, site) {
   if (!h) return true;
   const hosts = env("ANTICLONE_HOSTS", "durcle.com,www.durcle.com").split(",").map((s) => s.trim().toLowerCase()).filter(Boolean);
   if (["localhost", "127.0.0.1"].includes(h) || hosts.includes(h)) return true;
   if (hosts.some((o) => h.endsWith("." + o.replace(/^www\./, "")))) return true;
-  if (site && (h === `${site}.netlify.app` || h.endsWith(`--${site}.netlify.app`))) return true;
+  if ([site, ...NOMES].some((n) => n && (h === `${n}.netlify.app` || h.endsWith(`--${n}.netlify.app`)))) return true;
   return IGNORA.some((s) => h.endsWith(s));
 }
 
